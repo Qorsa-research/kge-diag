@@ -238,18 +238,18 @@ def main():
     print(f"- All {t[0]} nodes have the builder's fallback type and no entity record. {t[1]} of them are the target of a parsed relation "
           f"record ({t[3]} records in all); they are the source of {t[2]}.")
     print(f"- Behind the {sum(r['admission_opus'] in FRAGMENT for r in ro.values())} clause-fragment or junk nodes: {t[4]} relation records. "
-          f"The source is an emitted entity name in {t[6]}; the field after the target (the keywords slot) is one in {t[5]}; "
+          f"The source is an emitted entity name in {t[6]}; the keywords field (the one after the target) is one in {t[5]}; "
           f"both in {F['fragment records, source and next field both entity names']}.")
     pf = [r for r in tgt if norm(r["target"]) == "plays for"]
     F["plays for"] = (len(pf), len({r["article_id"] for r in pf}), sum(r["field4_is_entity_record"] == "1" for r in pf))
-    print(f"- Example, \"plays for\": target of {F['plays for'][0]} records in {F['plays for'][1]} articles; the next field is an emitted entity name in {F['plays for'][2]}.")
+    print(f"- Example, \"plays for\": target of {F['plays for'][0]} records in {F['plays for'][1]} articles; the keywords field is an emitted entity name in {F['plays for'][2]}.")
     for b in BUILDS:
         pb = [r for r in R if r["build"] == b]
         ok = [r for r in pb if r["parsed_as_relation"] == "1"]
         F["relations", b] = (len(pb), len(ok), sum(r["target_is_entity_record"] == "0" for r in ok), sum(r["source_is_entity_record"] == "0" for r in ok))
         print(f"- {b}, whole graph: {F['relations', b][0]} relation records, {F['relations', b][1]} parsed with five fields "
               f"(the builder uses no other; {F['relations', b][0] - F['relations', b][1]} are left out of the comparison); "
-              f"target not an emitted entity name in {pct(F['relations', b][2], F['relations', b][1])}, source in {pct(F['relations', b][3], F['relations', b][1])}.")
+              f"target matches no emitted entity name in {pct(F['relations', b][2], F['relations', b][1])}, source in {pct(F['relations', b][3], F['relations', b][1])}.")
 
     print("\n## 12. \"Created only as a relation endpoint\" used as a filter (qwen graph, Opus labels)\n")
     fl = [r for r in q if r["creation_path"] == "relation-only"]
