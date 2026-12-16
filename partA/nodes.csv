@@ -1,0 +1,842 @@
+build,node,builder_type,degree,n_articles,articles,identity_deepseek,admission_deepseek,identity_opus,admission_opus,identity_gpt,admission_gpt,sample_id,stratum,stratum_N,stratum_n,sampling_p,identity_human,admission_human,human_seconds,context_exact,surface_rule,creation_path
+qwen,Tottenham,organization,18,4,doc-00 doc-12 doc-23 doc-38,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Chelsea,organization,27,3,doc-00 doc-12 doc-23,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Mauricio Pochettino,person,11,3,doc-00 doc-12 doc-23,SAME,SPC,SAME,SPC,SAME,SPC,A137,SAME,374,30,0.0802,,,,1,SAME,entity
+qwen,Raheem Sterling,person,4,2,doc-00 doc-12,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Cole Palmer,person,5,2,doc-00 doc-12,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Stamford Bridge,location,1,2,doc-00 doc-12,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Premier League,organization,5,5,doc-00 doc-12 doc-23 doc-33 doc-38,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,VAR,concept,2,2,doc-00 doc-12,SAME,GEN,GENERIC,GEN,,,,,,,,,,,1,REVIEW,entity
+qwen,Red Card,event,1,2,doc-00 doc-25,SAME,SPC,GENERIC,GEN,,,,,,,,,,,0,SAME,entity
+qwen,Yellow Card,event,2,2,doc-00 doc-25,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,SAME,entity
+qwen,Penalty,event,4,9,doc-00 doc-05 doc-11 doc-12 doc-22 doc-26 doc-30 doc-35 doc-37,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,REVIEW,entity
+qwen,Match,event,12,5,doc-00 doc-07 doc-25 doc-35 doc-37,GENERIC,GEN,GENERIC,GEN,GENERIC,GEN,A118,GENERIC,117,25,0.2137,,,,1,REVIEW,entity
+qwen,James,person,2,2,doc-00 doc-23,HOMONYM,SPC,SAME,SPC,SAME,SPC,A100,IDENTITY_ERR,28,28,1.0,,,,1,REVIEW,entity
+qwen,Jackson,person,1,2,doc-00 doc-11,HOMONYM,SPC,HOMONYM,SPC,HOMONYM,SPC,A004,IDENTITY_ERR,28,28,1.0,,,,1,REVIEW,entity
+qwen,Palmer,person,4,2,doc-00 doc-12,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Sterling,person,3,2,doc-00 doc-12,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Pochettino,person,1,3,doc-00 doc-12 doc-23,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Manchester City,organization,4,4,doc-00 doc-23 doc-36 doc-44,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Reece James,person,8,3,doc-00 doc-12 doc-23,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Malo Gusto,person,0,2,doc-00 doc-23,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Hail Mary,concept,9,2,doc-01 doc-21,GENERIC,GEN,GENERIC,GEN,GENERIC,GEN,A031,GENERIC,117,25,0.2137,,,,1,SAME,entity
+qwen,Defence,method,2,2,doc-01 doc-12,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,REVIEW,entity
+qwen,Turnover,data,3,3,doc-01 doc-29 doc-37,GENERIC,GEN,GENERIC,GEN,GENERIC,GEN,A020,GENERIC,117,25,0.2137,,,,1,REVIEW,entity
+qwen,Injury,event,6,9,doc-01 doc-03 doc-12 doc-13 doc-15 doc-25 doc-31 doc-33 doc-42,GENERIC,GEN,GENERIC,GEN,GENERIC,GEN,A127,GENERIC,117,25,0.2137,,,,0,REVIEW,entity
+qwen,Rebound,event,1,2,doc-01 doc-25,HOMONYM,GEN,GENERIC,GEN,GENERIC,GEN,A027,IDENTITY_ERR,28,28,1.0,,,,1,REVIEW,entity
+qwen,Team performance,concept,3,3,doc-01 doc-06 doc-36,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,0,SAME,entity
+qwen,Miller,person,2,5,doc-01 doc-07 doc-25 doc-35 doc-37,HOMONYM,SPC,MIXED,SPC,MIXED,SPC,A023,IDENTITY_ERR,28,28,1.0,MIXED,SPC,170,1,REVIEW,entity
+qwen,Phoenix,location,12,3,doc-01 doc-04 doc-31,HOMONYM,SPC,HOMONYM,SPC,HOMONYM,SPC,A025,IDENTITY_ERR,28,28,1.0,,,,0,REVIEW,entity
+qwen,First Quarter,event,1,2,doc-01 doc-11,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,0,SAME,entity
+qwen,Third Quarter,event,4,5,doc-01 doc-05 doc-11 doc-29 doc-48,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,SAME,entity
+qwen,Team Performance,concept,4,2,doc-01 doc-45,GENERIC,GEN,GENERIC,GEN,GENERIC,GEN,A073,GENERIC,117,25,0.2137,,,,0,SAME,entity
+qwen,Golden State Warriors,organization,2,2,doc-01 doc-17,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,England,organization,22,4,doc-02 doc-08 doc-16 doc-26,SAME,SPC,MIXED,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,India,location,9,3,doc-02 doc-08 doc-33,SAME,SPC,METONYMY,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Australia,location,10,4,doc-02 doc-06 doc-08 doc-33,SAME,SPC,METONYMY,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,New Zealand,location,9,4,doc-02 doc-08 doc-22 doc-33,SAME,SPC,METONYMY,SPC,,,,,,,,,,,1,SAME,entity
+qwen,South Africa,organization,10,3,doc-02 doc-08 doc-30,SAME,SPC,METONYMY,SPC,,,,,,,,,,,1,SAME,entity
+qwen,World Cup,event,7,7,doc-02 doc-10 doc-22 doc-30 doc-32 doc-39 doc-44,SAME,SPC,MIXED,SPC,,,,,,,,,,,1,SAME,entity
+qwen,defeated,UNKNOWN,2,2,doc-02 doc-08,GENERIC,CLS,ARTIFACT,CLS,,,,,,,,,,,1,ARTIFACT,relation-only
+qwen,Christian McCaffrey,person,8,4,doc-03 doc-09 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Austin Ekeler,person,4,2,doc-03 doc-28,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Kyren Williams,person,2,2,doc-03 doc-42,SAME,SPC,SAME,SPC,SAME,SPC,A094,SAME,374,30,0.0802,,,,1,SAME,entity
+qwen,David Montgomery,person,2,2,doc-03 doc-29,SAME,SPC,SAME,SPC,SAME,SPC,A026,SAME,374,30,0.0802,,,,1,SAME,entity
+qwen,Jahmyr Gibbs,person,6,2,doc-03 doc-29,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Raheem Mostert,person,5,4,doc-03 doc-15 doc-28 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,De'Von Achane,person,3,2,doc-03 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Breece Hall,person,4,3,doc-03 doc-13 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Derrick Henry,person,8,3,doc-03 doc-13 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Washington Commanders,organization,2,4,doc-03 doc-13 doc-20 doc-41,SAME,SPC,SAME,SPC,SAME,SPC,A099,SAME,374,30,0.0802,,,,0,SAME,entity
+qwen,Arizona Cardinals,organization,2,3,doc-03 doc-13 doc-20,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,Seattle Seahawks,organization,3,4,doc-03 doc-19 doc-20 doc-42,SAME,SPC,SAME,SPC,SAME,SPC,A033,SAME,374,30,0.0802,,,,0,SAME,entity
+qwen,Denver Broncos,organization,12,4,doc-03 doc-05 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,Cleveland Browns,organization,4,3,doc-03 doc-21 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,Chicago Bears,organization,38,6,doc-03 doc-14 doc-20 doc-21 doc-40 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,Tennessee Titans,organization,4,3,doc-03 doc-13 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,Houston Texans,organization,5,3,doc-03 doc-13 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,Carolina Panthers,organization,15,4,doc-03 doc-20 doc-40 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,Green Bay Packers,organization,5,5,doc-03 doc-13 doc-19 doc-20 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,Sleepers,concept,1,2,doc-03 doc-13,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,REVIEW,entity
+qwen,Busts,concept,1,2,doc-03 doc-13,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,REVIEW,entity
+qwen,Projections,concept,1,2,doc-03 doc-13,GENERIC,GEN,ARTIFACT,JNK,,,,,,,,,,,1,REVIEW,entity
+qwen,Start-sit,concept,1,2,doc-03 doc-13,GENERIC,GEN,ARTIFACT,JNK,,,,,,,,,,,1,REVIEW,entity
+qwen,Detroit Lions,organization,25,4,doc-03 doc-20 doc-29 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,Miami Dolphins,organization,8,4,doc-03 doc-13 doc-15 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,Rams,organization,3,4,doc-03 doc-13 doc-14 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Indy,location,0,2,doc-03 doc-28,SAME,SPC,SAME,SPC,SAME,SPC,A130,SAME,374,30,0.0802,,,,1,REVIEW,entity
+qwen,Cleveland,location,1,2,doc-03 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Chicago,location,4,4,doc-03 doc-18 doc-21 doc-39,MIXED,SPC,METONYMY,SPC,METONYMY,SPC,A042,IDENTITY_ERR,28,28,1.0,,,,1,REVIEW,entity
+qwen,Houston,location,0,2,doc-03 doc-41,HOMONYM,SPC,SAME,SPC,SAME,SPC,A048,IDENTITY_ERR,28,28,1.0,,,,1,REVIEW,entity
+qwen,Pittsburgh,location,4,3,doc-03 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,James Conner,person,4,2,doc-03 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Lamar Jackson,person,7,4,doc-03 doc-09 doc-41 doc-49,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Roschon Johnson,person,3,2,doc-03 doc-14,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Zach Charbonnet,person,2,2,doc-03 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Jerome Ford,person,1,2,doc-03 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Kareem Hunt,person,1,2,doc-03 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Chuba Hubbard,person,2,2,doc-03 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Miles Sanders,person,1,2,doc-03 doc-40,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,D'Andre Swift,person,4,3,doc-03 doc-15 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Kenneth Gainwell,person,2,2,doc-03 doc-15,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Boston Scott,person,2,2,doc-03 doc-15,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Jonathan Taylor,person,1,2,doc-03 doc-28,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Zack Moss,person,4,3,doc-03 doc-28 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Kenneth Walker III,person,1,2,doc-03 doc-28,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,D'Onta Foreman,person,1,2,doc-03 doc-14,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Travis Etienne,person,1,2,doc-03 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Alvin Kamara,person,2,2,doc-03 doc-20,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Tony Pollard,person,2,2,doc-03 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Bijan Robinson,person,3,3,doc-03 doc-13 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Los Angeles Rams,organization,5,5,doc-03 doc-13 doc-20 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,San Francisco 49ers,organization,18,6,doc-03 doc-09 doc-13 doc-20 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,Kansas City Chiefs,organization,7,4,doc-03 doc-09 doc-13 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,New England Patriots,organization,1,3,doc-03 doc-13 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,Philadelphia Eagles,organization,15,6,doc-03 doc-09 doc-15 doc-20 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,Jacksonville Jaguars,organization,7,3,doc-03 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,New Orleans Saints,organization,4,3,doc-03 doc-13 doc-20,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,Indianapolis Colts,organization,5,3,doc-03 doc-40 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,San Diego Chargers,organization,0,2,doc-03 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,Dallas Cowboys,organization,3,4,doc-03 doc-20 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,Tampa Bay Buccaneers,organization,4,4,doc-03 doc-13 doc-19 doc-20,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,New York Jets,organization,2,3,doc-03 doc-13 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,Baltimore Ravens,organization,8,3,doc-03 doc-09 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,Atlanta Falcons,organization,2,2,doc-03 doc-20,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,Josh Jacobs,person,4,2,doc-03 doc-29,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Rachaad White,person,5,4,doc-03 doc-13 doc-19 doc-42,SAME,SPC,SAME,SPC,SAME,SPC,A114,SAME,374,30,0.0802,,,,1,SAME,entity
+qwen,Joe Mixon,person,2,2,doc-03 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Javonte Williams,person,3,2,doc-03 doc-05,SAME,SPC,SAME,SPC,SAME,SPC,A062,SAME,374,30,0.0802,,,,1,SAME,entity
+qwen,Jaylen Warren,person,3,2,doc-03 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Alexander Mattison,person,7,3,doc-03 doc-05 doc-20,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Najee Harris,person,3,2,doc-03 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Tyler Allgeier,person,1,2,doc-03 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Devin Singletary,person,1,2,doc-03 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Royce Freeman,person,0,2,doc-03 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Ty Chandler,person,1,3,doc-03 doc-05 doc-20,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Khalil Herbert,person,1,2,doc-03 doc-14,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Samaje Perine,person,0,2,doc-03 doc-05,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Dolphins,organization,14,5,doc-03 doc-15 doc-28 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Titans,organization,3,2,doc-03 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Jets,organization,3,3,doc-03 doc-13 doc-28,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Lions,organization,9,3,doc-03 doc-29 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Bears,organization,4,2,doc-03 doc-14,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Saints,organization,3,3,doc-03 doc-14 doc-28,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Panthers,organization,1,2,doc-03 doc-28,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Giants,organization,4,5,doc-03 doc-04 doc-28 doc-41 doc-42,HOMONYM,SPC,MIXED,SPC,MIXED,SPC,A078,IDENTITY_ERR,28,28,1.0,,,,1,REVIEW,entity
+qwen,Packers,organization,3,3,doc-03 doc-14 doc-21,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Cowboys,organization,3,4,doc-03 doc-28 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Falcons,organization,2,2,doc-03 doc-28,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Raiders,organization,8,3,doc-03 doc-28 doc-29,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Steelers,organization,5,2,doc-03 doc-42,SAME,SPC,SAME,SPC,SAME,SPC,A001,SAME,374,30,0.0802,,,,1,REVIEW,entity
+qwen,Patriots,organization,3,2,doc-03 doc-28,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Bills,organization,2,2,doc-03 doc-28,SAME,SPC,SAME,SPC,SAME,SPC,A019,SAME,374,30,0.0802,,,,1,REVIEW,entity
+qwen,Chiefs,organization,8,4,doc-03 doc-13 doc-28 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Colts,organization,8,3,doc-03 doc-28 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Broncos,organization,3,2,doc-03 doc-05,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Ravens,organization,5,5,doc-03 doc-13 doc-28 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,49ers,organization,1,3,doc-03 doc-13 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Buccaneers,organization,4,3,doc-03 doc-13 doc-19,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Bengals,organization,3,3,doc-03 doc-28 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Eagles,organization,33,4,doc-03 doc-15 doc-28 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Seahawks,organization,5,2,doc-03 doc-28,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Vikings,organization,11,7,doc-03 doc-05 doc-14 doc-20 doc-21 doc-28 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Shohei Ohtani,person,11,2,doc-04 doc-27,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Arizona Diamondbacks,organization,14,3,doc-04 doc-31 doc-43,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,San Diego Padres,organization,9,2,doc-04 doc-27,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,Los Angeles Angels,organization,5,2,doc-04 doc-27,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,ESPN,organization,8,3,doc-04 doc-14 doc-29,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,The Athletic,organization,2,2,doc-04 doc-39,SAME,SPC,SAME,SPC,,,,,,,,,,,1,GENERIC,entity
+qwen,Detroit,location,1,3,doc-04 doc-28 doc-29,SAME,SPC,METONYMY,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Baltimore,location,1,3,doc-04 doc-13 doc-41,SAME,SPC,METONYMY,SPC,,,,,,,,,,,0,REVIEW,entity
+qwen,Free Agency,concept,2,2,doc-04 doc-46,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,SAME,entity
+qwen,Ken Rosenthal,person,3,2,doc-04 doc-31,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,2024 season,event,3,2,doc-04 doc-34,SAME,SPC,HOMONYM,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Houston Astros,organization,8,2,doc-04 doc-27,SAME,SPC,SAME,SPC,SAME,SPC,A058,SAME,374,30,0.0802,,,,0,SAME,entity
+qwen,Texas Rangers,organization,6,3,doc-04 doc-31 doc-43,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,Milwaukee Brewers,organization,2,2,doc-04 doc-27,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,San Francisco Giants,organization,4,2,doc-04 doc-27,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,Cleveland Guardians,organization,6,2,doc-04 doc-27,SAME,SPC,SAME,SPC,SAME,SPC,A043,SAME,374,30,0.0802,,,,0,SAME,entity
+qwen,Sunday Night Football,event,2,2,doc-05 doc-15,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Joshua Dobbs,person,15,2,doc-05 doc-14,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Russell Wilson,person,8,4,doc-05 doc-28 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Courtland Sutton,person,2,2,doc-05 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Greg Joseph,person,5,2,doc-05 doc-14,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Kevin O'Connell,person,0,2,doc-05 doc-14,SAME,SPC,SAME,SPC,SAME,SPC,A126,SAME,374,30,0.0802,,,,1,SAME,entity
+qwen,The Sporting News,organization,5,7,doc-05 doc-07 doc-15 doc-25 doc-29 doc-31 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,GENERIC,entity
+qwen,Final Score,data,4,4,doc-05 doc-14 doc-25 doc-29,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,SAME,entity
+qwen,Field goal,content,1,2,doc-05 doc-41,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,SAME,entity
+qwen,Sean Payton,person,1,2,doc-05 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Minnesota Vikings,organization,33,4,doc-05 doc-14 doc-20 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,Field Goal,artifact,11,7,doc-05 doc-11 doc-14 doc-15 doc-21 doc-29 doc-48,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,SAME,entity
+qwen,Interception,event,3,7,doc-05 doc-11 doc-14 doc-20 doc-21 doc-29 doc-48,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,0,REVIEW,entity
+qwen,Fumble,event,4,4,doc-05 doc-14 doc-15 doc-29,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,REVIEW,entity
+qwen,Touchdown,artifact,6,6,doc-05 doc-11 doc-14 doc-15 doc-29 doc-48,GENERIC,GEN,GENERIC,GEN,GENERIC,GEN,A057,GENERIC,117,25,0.2137,SAME,GEN,40,1,REVIEW,entity
+qwen,Fourth Quarter,event,4,4,doc-05 doc-11 doc-14 doc-21,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,SAME,entity
+qwen,First Half,event,4,5,doc-05 doc-11 doc-25 doc-29 doc-37,GENERIC,GEN,GENERIC,GEN,GENERIC,GEN,A107,GENERIC,117,25,0.2137,,,,1,SAME,entity
+qwen,Second Half,event,4,5,doc-05 doc-11 doc-25 doc-35 doc-37,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,0,SAME,entity
+qwen,Minnesota,organization,6,2,doc-05 doc-14,METONYMY,SPC,SAME,SPC,SAME,SPC,A067,IDENTITY_ERR,28,28,1.0,,,,1,REVIEW,entity
+qwen,Punt,event,5,4,doc-05 doc-11 doc-15 doc-29,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,REVIEW,entity
+qwen,Sack,event,3,5,doc-05 doc-11 doc-14 doc-15 doc-42,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,REVIEW,entity
+qwen,Holding Penalty,event,1,3,doc-05 doc-11 doc-15,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,SAME,entity
+qwen,Timeout,event,1,3,doc-05 doc-11 doc-41,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,REVIEW,entity
+qwen,Brandon Powell,person,3,2,doc-05 doc-14,SAME,SPC,SAME,SPC,SAME,SPC,A123,SAME,374,30,0.0802,,,,1,SAME,entity
+qwen,Justin Jefferson,person,2,3,doc-05 doc-14 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,NBC,organization,5,4,doc-05 doc-11 doc-15 doc-29,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Fubo,organization,11,9,doc-05 doc-11 doc-14 doc-15 doc-25 doc-29 doc-31 doc-33 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,DAZN,organization,4,4,doc-05 doc-14 doc-15 doc-29,SAME,SPC,SAME,SPC,SAME,SPC,A045,SAME,374,30,0.0802,,,,1,REVIEW,entity
+qwen,Mike Tirico,person,2,2,doc-05 doc-15,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Cris Collinsworth,person,2,2,doc-05 doc-15,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Melissa Stark,person,3,2,doc-05 doc-15,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Eddie Jones,person,6,3,doc-06 doc-08 doc-10,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Wallabies,organization,10,2,doc-06 doc-10,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Fiji,organization,4,2,doc-06 doc-08,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Rugby World Cup,event,14,3,doc-06 doc-08 doc-22,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Stan Sport,organization,4,3,doc-06 doc-08 doc-10,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Bonus Point,data,2,2,doc-06 doc-30,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,SAME,entity
+qwen,Rugby,concept,3,2,doc-06 doc-22,GENERIC,GEN,SAME,GEN,,,,,,,,,,,1,REVIEW,entity
+qwen,France,organization,27,4,doc-06 doc-08 doc-30 doc-33,SAME,SPC,METONYMY,SPC,,,,,,,,,,,0,REVIEW,entity
+qwen,Team,concept,8,3,doc-06 doc-16 doc-36,GENERIC,GEN,GENERIC,REF,,,,,,,,,,,1,GENERIC,entity
+qwen,Stephen Eustaquio,person,3,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Shamar Nicholson,person,5,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Jonathan David,person,8,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Cyle Larin,person,4,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Leon Bailey,person,14,2,doc-07 doc-35,SAME,SPC,SAME,SPC,SAME,SPC,A121,SAME,374,30,0.0802,,,,1,SAME,entity
+qwen,Steven Vitoria,person,2,2,doc-07 doc-35,SAME,SPC,SAME,SPC,SAME,SPC,A135,SAME,374,30,0.0802,SAME,SPC,10,1,SAME,entity
+qwen,Alphonso Davies,person,10,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,CONCACAF Nations League,event,3,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Copa America 2024,event,3,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,USA,location,4,3,doc-07 doc-08 doc-33,SAME,SPC,METONYMY,SPC,METONYMY,SPC,A091,SAME,374,30,0.0802,,,,1,REVIEW,entity
+qwen,Trinidad and Tobago,organization,1,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Starting lineups,content,2,2,doc-07 doc-35,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,SAME,entity
+qwen,Score,data,4,3,doc-07 doc-35 doc-43,HOMONYM,GEN,GENERIC,GEN,GENERIC,GEN,A068,IDENTITY_ERR,28,28,1.0,,,,1,REVIEW,entity
+qwen,Hamstring injury,data,2,3,doc-07 doc-20 doc-32,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,0,SAME,entity
+qwen,Canada,organization,43,4,doc-07 doc-08 doc-33 doc-35,SAME,SPC,METONYMY,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Jamaica,organization,27,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Andre Blake,person,7,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Goal,event,8,6,doc-07 doc-12 doc-25 doc-32 doc-35 doc-37,GENERIC,GEN,GENERIC,GEN,GENERIC,GEN,A090,GENERIC,117,25,0.2137,GENERIC,GEN,120,1,REVIEW,entity
+qwen,Substitution,method,2,4,doc-07 doc-25 doc-26 doc-37,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,0,REVIEW,entity
+qwen,Penalty area,location,0,2,doc-07 doc-37,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,SAME,entity
+qwen,Halftime,event,0,3,doc-07 doc-25 doc-35,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,REVIEW,entity
+qwen,Trivante Stewart,person,3,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Ismael Kone,person,3,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Michail Antonio,person,3,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Corner,event,3,3,doc-07 doc-12 doc-37,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,REVIEW,entity
+qwen,Penalty Area,location,3,2,doc-07 doc-25,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,SAME,entity
+qwen,Social Media Post,content,3,2,doc-07 doc-15,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,0,SAME,entity
+qwen,Cross,method,4,3,doc-07 doc-12 doc-35,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,REVIEW,entity
+qwen,Offside,concept,3,2,doc-07 doc-35,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,REVIEW,entity
+qwen,Tackle,method,0,3,doc-07 doc-22 doc-48,HOMONYM,GEN,GENERIC,GEN,GENERIC,GEN,A063,IDENTITY_ERR,28,28,1.0,,,,0,REVIEW,entity
+qwen,Lineup,method,1,2,doc-07 doc-25,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,REVIEW,entity
+qwen,FIFA World Cup,event,1,2,doc-07 doc-37,SAME,SPC,HOMONYM,SPC,,,,,,,,,,,0,SAME,entity
+qwen,Rain,naturalobject,2,2,doc-07 doc-25,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,REVIEW,entity
+qwen,Kickoff,event,5,6,doc-07 doc-11 doc-25 doc-35 doc-37 doc-41,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,0,REVIEW,entity
+qwen,OneSoccer,organization,2,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Cory Burke,person,2,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Borjan,person,4,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Laryea,person,0,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Buchanan,person,1,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Larin,person,0,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,David,person,3,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Blake,person,0,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Leigh,person,1,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Pinnock,person,1,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Bernard,person,1,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Lembikisa,person,1,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Latibeaudiere,person,1,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Johnson,person,2,3,doc-07 doc-14 doc-35,HOMONYM,SPC,MIXED,SPC,MIXED,SPC,A144,IDENTITY_ERR,28,28,1.0,MIXED,SPC,10,1,REVIEW,entity
+qwen,Bailey,person,0,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Nicholson,person,1,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Paramount+,organization,1,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Social media post,content,0,2,doc-07 doc-37,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,0,SAME,entity
+qwen,affected,UNKNOWN,2,2,doc-07 doc-15,GENERIC,JNK,ARTIFACT,CLS,,,,,,,,,,,0,ARTIFACT,relation-only
+qwen,has,UNKNOWN,7,3,doc-07 doc-24 doc-25,GENERIC,JNK,ARTIFACT,CLS,ARTIFACT,CLS,A046,GENERIC,117,25,0.2137,,,,0,ARTIFACT,relation-only
+qwen,scores,UNKNOWN,5,3,doc-07 doc-08 doc-25,GENERIC,GEN,ARTIFACT,CLS,,,,,,,,,,,0,ARTIFACT,relation-only
+qwen,is scored by,UNKNOWN,3,4,doc-07 doc-29 doc-35 doc-37,GENERIC,CLS,ARTIFACT,CLS,ARTIFACT,CLS,A035,GENERIC,117,25,0.2137,,,,0,ARTIFACT,relation-only
+qwen,plays for,UNKNOWN,24,4,doc-07 doc-15 doc-42 doc-44,ARTIFACT,CLS,ARTIFACT,CLS,ARTIFACT,CLS,A084,ARTIFACT,10,10,1.0,,,,0,ARTIFACT,relation-only
+qwen,hosts,UNKNOWN,3,3,doc-07 doc-35 doc-37,GENERIC,ROLE,GENERIC,REF,,,,,,,,,,,0,ARTIFACT,relation-only
+qwen,affect,UNKNOWN,2,2,doc-07 doc-42,ARTIFACT,JNK,ARTIFACT,CLS,ARTIFACT,CLS,A081,ARTIFACT,10,10,1.0,,,,0,ARTIFACT,relation-only
+qwen,involves,UNKNOWN,4,4,doc-07 doc-31 doc-37 doc-43,GENERIC,JNK,ARTIFACT,CLS,,,,,,,,,,,0,ARTIFACT,relation-only
+qwen,emphasized,UNKNOWN,2,2,doc-07 doc-32,GENERIC,REF,ARTIFACT,CLS,ARTIFACT,CLS,A082,GENERIC,117,25,0.2137,ARTIFACT,GEN,10,0,ARTIFACT,relation-only
+qwen,Stade de France,location,3,2,doc-08 doc-22,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Peacock,organization,5,3,doc-08 doc-11 doc-15,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,All Blacks,organization,10,3,doc-08 doc-22 doc-30,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Ireland,organization,18,3,doc-08 doc-22 doc-30,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Argentina,organization,15,3,doc-08 doc-22 doc-33,SAME,SPC,MIXED,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Scotland,organization,3,3,doc-08 doc-30 doc-44,SAME,SPC,METONYMY,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Singapore,location,0,2,doc-08 doc-33,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Malaysia,location,1,2,doc-08 doc-33,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Hong Kong,location,0,2,doc-08 doc-33,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,replaces,UNKNOWN,4,2,doc-08 doc-35,GENERIC,ROLE,ARTIFACT,CLS,,,,,,,,,,,0,ARTIFACT,relation-only
+qwen,beats,UNKNOWN,2,2,doc-08 doc-24,GENERIC,CLS,ARTIFACT,CLS,,,,,,,,,,,0,ARTIFACT,relation-only
+qwen,includes,UNKNOWN,9,6,doc-08 doc-29 doc-33 doc-37 doc-43 doc-44,GENERIC,GEN,ARTIFACT,CLS,ARTIFACT,CLS,A136,GENERIC,117,25,0.2137,,,,0,ARTIFACT,relation-only
+qwen,Patrick Mahomes,person,6,4,doc-09 doc-28 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Maxx Crosby,person,2,2,doc-09 doc-29,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Aidan O'Connell,person,2,3,doc-09 doc-28 doc-29,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,Travis Kelce,person,3,3,doc-09 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,Jalen Hurts,person,10,4,doc-09 doc-15 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Brock Purdy,person,5,3,doc-09 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Las Vegas Raiders,organization,11,3,doc-09 doc-29 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,New York Giants,organization,5,4,doc-09 doc-13 doc-20 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Passing Yards,data,1,3,doc-09 doc-14 doc-42,GENERIC,GEN,GENERIC,GEN,GENERIC,GEN,A109,GENERIC,117,25,0.2137,,,,0,SAME,entity
+qwen,Rushing Yards,data,1,2,doc-09 doc-42,GENERIC,GEN,GENERIC,GEN,GENERIC,GEN,A145,GENERIC,117,25,0.2137,,,,0,SAME,entity
+qwen,Sacks,data,0,2,doc-09 doc-42,GENERIC,GEN,GENERIC,GEN,GENERIC,GEN,A030,GENERIC,117,25,0.2137,,,,1,REVIEW,entity
+qwen,Rushing Defense,method,1,2,doc-09 doc-34,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,0,SAME,entity
+qwen,Passer Rating,concept,1,2,doc-09 doc-19,GENERIC,GEN,GENERIC,GEN,GENERIC,GEN,A116,GENERIC,117,25,0.2137,,,,1,SAME,entity
+qwen,Tush Push,concept,1,2,doc-09 doc-41,SAME,SPC,SAME,GEN,,,,,,,,,,,1,SAME,entity
+qwen,Lincoln Financial Field,location,2,2,doc-09 doc-15,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,NBA,organization,1,2,doc-09 doc-17,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,NFL,organization,4,10,doc-09 doc-14 doc-15 doc-19 doc-20 doc-21 doc-28 doc-29 doc-40 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,0,REVIEW,entity
+qwen,Mark Andrews,person,1,2,doc-09 doc-42,SAME,SPC,SAME,SPC,SAME,SPC,A117,SAME,374,30,0.0802,SAME,SPC,5,1,SAME,entity
+qwen,has struggled,UNKNOWN,2,2,doc-09 doc-20,ARTIFACT,CLS,ARTIFACT,CLS,ARTIFACT,CLS,A065,ARTIFACT,10,10,1.0,ARTIFACT,CLS,60,0,ARTIFACT,relation-only
+qwen,leads,UNKNOWN,5,3,doc-09 doc-25 doc-37,HOMONYM,GEN,ARTIFACT,CLS,ARTIFACT,CLS,A079,IDENTITY_ERR,28,28,1.0,,,,0,ARTIFACT,relation-only
+qwen,will play,UNKNOWN,2,2,doc-09 doc-29,GENERIC,CLS,ARTIFACT,CLS,,,,,,,,,,,0,ARTIFACT,relation-only
+qwen,allows,UNKNOWN,5,2,doc-09 doc-42,GENERIC,CLS,ARTIFACT,CLS,,,,,,,,,,,0,ARTIFACT,relation-only
+qwen,Third Down,event,3,2,doc-11 doc-14,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,SAME,entity
+qwen,Quarterback,person,2,4,doc-11 doc-40 doc-42 doc-49,GENERIC,ROLE,GENERIC,ROLE,,,,,,,,,,,1,GENERIC,entity
+qwen,Washington,organization,5,3,doc-11 doc-34 doc-45,HOMONYM,SPC,MIXED,SPC,MIXED,SPC,A017,IDENTITY_ERR,28,28,1.0,,,,1,REVIEW,entity
+qwen,First Down,event,4,3,doc-11 doc-14 doc-29,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,SAME,entity
+qwen,Defense,concept,5,2,doc-11 doc-13,GENERIC,GEN,GENERIC,GEN,GENERIC,GEN,A134,GENERIC,117,25,0.2137,,,,1,GENERIC,entity
+qwen,End Zone,location,1,2,doc-11 doc-14,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,0,SAME,entity
+qwen,Pass Interference,event,0,2,doc-11 doc-29,GENERIC,GEN,GENERIC,GEN,GENERIC,GEN,A092,GENERIC,117,25,0.2137,SAME,GEN,40,1,SAME,entity
+qwen,Return,method,1,2,doc-11 doc-15,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,REVIEW,entity
+qwen,Pass,method,1,2,doc-11 doc-12,HOMONYM,GEN,GENERIC,GEN,GENERIC,GEN,A096,IDENTITY_ERR,28,28,1.0,,,,1,REVIEW,entity
+qwen,Field,location,0,3,doc-11 doc-14 doc-31,HOMONYM,GEN,GENERIC,GEN,GENERIC,GEN,A055,IDENTITY_ERR,28,28,1.0,,,,1,REVIEW,entity
+qwen,Game,event,0,2,doc-11 doc-31,HOMONYM,GEN,GENERIC,GEN,GENERIC,REF,A049,IDENTITY_ERR,28,28,1.0,,,,0,GENERIC,entity
+qwen,Game Score,data,1,2,doc-11 doc-15,GENERIC,GEN,ARTIFACT,GEN,,,,,,,,,,,0,SAME,entity
+qwen,Time,event,1,2,doc-11 doc-37,GENERIC,JNK,GENERIC,GEN,,,,,,,,,,,1,REVIEW,entity
+qwen,United States,location,1,3,doc-11 doc-33 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,Jon Dahl Tomasson,person,2,2,doc-12 doc-44,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Darwin Núñez,person,2,2,doc-12 doc-38,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,West Ham,organization,2,2,doc-12 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Fulham,organization,2,3,doc-12 doc-23 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Carabao Cup,event,3,2,doc-12 doc-23,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Old Trafford,location,2,2,doc-12 doc-36,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Anfield,location,2,2,doc-12 doc-38,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Save,method,1,2,doc-12 doc-25,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,REVIEW,entity
+qwen,Newcastle,organization,3,2,doc-12 doc-23,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Matthew Stafford,person,4,2,doc-13 doc-42,SAME,SPC,SAME,SPC,SAME,SPC,A044,SAME,374,30,0.0802,,,,1,SAME,entity
+qwen,Deebo Samuel,person,2,3,doc-13 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Puka Nacua,person,2,2,doc-13 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Rashee Rice,person,7,3,doc-13 doc-28 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Fantasy Football,concept,20,2,doc-13 doc-42,SAME,GEN,GENERIC,GEN,,,,,,,,,,,1,SAME,entity
+qwen,FanDuel,organization,8,2,doc-13 doc-49,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Fantasy Points,data,3,2,doc-13 doc-42,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,SAME,entity
+qwen,Will Levis,person,1,2,doc-13 doc-42,SAME,SPC,SAME,SPC,SAME,SPC,A060,SAME,374,30,0.0802,,,,1,SAME,entity
+qwen,Jayden Reed,person,2,2,doc-13 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Christian Watson,person,3,3,doc-13 doc-20 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Jordan Love,person,6,2,doc-13 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,SuperDraft,organization,3,2,doc-13 doc-28,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Tyler Conklin,person,2,2,doc-13 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Matchup,concept,6,2,doc-13 doc-42,GENERIC,GEN,GENERIC,GEN,GENERIC,GEN,A029,GENERIC,117,25,0.2137,,,,1,REVIEW,entity
+qwen,Player Performance,UNKNOWN,5,2,doc-13 doc-42,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,0,ARTIFACT,relation-only
+qwen,has_defensive_strength,UNKNOWN,2,2,doc-13 doc-42,ARTIFACT,CLS,ARTIFACT,CLS,ARTIFACT,CLS,A128,ARTIFACT,10,10,1.0,ARTIFACT,CLS,10,0,ARTIFACT,relation-only
+qwen,Justin Fields,person,6,2,doc-14 doc-21,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Monday Night Football,event,7,2,doc-14 doc-29,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,NFLPlus,content,3,2,doc-14 doc-15,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Mattison,person,2,2,doc-14 doc-20,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Murphy,person,2,2,doc-14 doc-25,HOMONYM,SPC,HOMONYM,SPC,HOMONYM,SPC,A080,IDENTITY_ERR,28,28,1.0,,,,1,REVIEW,entity
+qwen,Santos,person,2,2,doc-14 doc-25,HOMONYM,SPC,HOMONYM,SPC,HOMONYM,SPC,A075,IDENTITY_ERR,28,28,1.0,HOMONYM,SPC,60,1,REVIEW,entity
+qwen,ABC,organization,1,2,doc-14 doc-29,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Red Zone,location,6,4,doc-14 doc-15 doc-29 doc-42,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,SAME,entity
+qwen,Fourth Down,event,2,2,doc-14 doc-15,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,SAME,entity
+qwen,T.J. Hockenson,person,2,2,doc-14 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Joe Buck,person,2,2,doc-14 doc-29,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Troy Aikman,person,2,2,doc-14 doc-29,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Lisa Salters,person,2,2,doc-14 doc-29,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,A.J. Brown,person,4,3,doc-15 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Jaylen Waddle,person,3,2,doc-15 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Pick-six,concept,1,2,doc-15 doc-20,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,REVIEW,entity
+qwen,Tyreek Hill,person,8,4,doc-15 doc-28 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Hurts,person,2,2,doc-15 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,DeVonta Smith,person,3,3,doc-15 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Jaelan Phillips,person,2,2,doc-15 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Dallas Goedert,person,2,2,doc-15 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Tua Tagovailoa,person,4,3,doc-15 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Jake Elliott,person,1,2,doc-15 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,featured,UNKNOWN,2,2,doc-15 doc-31,GENERIC,GEN,ARTIFACT,CLS,ARTIFACT,CLS,A037,GENERIC,117,25,0.2137,,,,0,ARTIFACT,relation-only
+qwen,ended with,UNKNOWN,2,2,doc-15 doc-31,GENERIC,CLS,ARTIFACT,CLS,ARTIFACT,CLS,A008,GENERIC,117,25,0.2137,ARTIFACT,JNK,40,0,ARTIFACT,relation-only
+qwen,is associated with,UNKNOWN,28,2,doc-15 doc-35,GENERIC,CLS,ARTIFACT,CLS,ARTIFACT,CLS,A007,GENERIC,117,25,0.2137,,,,0,ARTIFACT,relation-only
+qwen,occurs during,UNKNOWN,8,3,doc-15 doc-35 doc-37,ARTIFACT,JNK,ARTIFACT,CLS,ARTIFACT,CLS,A064,ARTIFACT,10,10,1.0,ARTIFACT,CLS,50,0,ARTIFACT,relation-only
+qwen,is used to,UNKNOWN,2,2,doc-15 doc-43,ARTIFACT,JNK,ARTIFACT,CLS,ARTIFACT,CLS,A051,ARTIFACT,10,10,1.0,,,,0,ARTIFACT,relation-only
+qwen,is made by,UNKNOWN,2,2,doc-15 doc-29,ARTIFACT,CLS,ARTIFACT,CLS,ARTIFACT,CLS,A041,ARTIFACT,10,10,1.0,ARTIFACT,CLS,30,0,ARTIFACT,relation-only
+qwen,Paris,location,0,2,doc-16 doc-22,METONYMY,SPC,METONYMY,SPC,METONYMY,SPC,A111,IDENTITY_ERR,28,28,1.0,METONYMY,SPC,40,1,REVIEW,entity
+qwen,Wembley,location,0,2,doc-16 doc-44,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Ella Toone,person,1,2,doc-16 doc-26,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Chloe Kelly,person,1,2,doc-16 doc-26,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Georgia Stanway,person,1,2,doc-16 doc-26,SAME,SPC,SAME,SPC,SAME,SPC,A097,SAME,374,30,0.0802,,,,1,SAME,entity
+qwen,Alessia Russo,person,1,2,doc-16 doc-26,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Mary Earps,person,1,2,doc-16 doc-26,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Jess Carter,person,1,2,doc-16 doc-26,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Esme Morgan,person,1,2,doc-16 doc-26,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Alex Greenwood,person,2,2,doc-16 doc-26,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Sarina Wiegman,person,2,3,doc-16 doc-26 doc-39,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Kyle Larson,person,6,2,doc-18 doc-47,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Cup Series,organization,2,2,doc-18 doc-47,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Baker Mayfield,person,23,2,doc-19 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,NFC South,location,4,3,doc-19 doc-20 doc-40,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Chris Godwin,person,2,2,doc-19 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Mike Evans,person,2,2,doc-19 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Kirk Cousins,person,3,2,doc-19 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,DaRon Bland,person,1,2,doc-20 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Daniel Jones,person,2,2,doc-20 doc-28,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Kyler Murray,person,3,2,doc-20 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Cooper Kupp,person,8,2,doc-20 doc-42,SAME,SPC,SAME,SPC,SAME,SPC,A106,SAME,374,30,0.0802,SAME,SPC,10,1,SAME,entity
+qwen,Kyle Shanahan,person,3,2,doc-20 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Geno Smith,person,4,3,doc-20 doc-28 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Desmond Ridder,person,3,2,doc-20 doc-41,SAME,SPC,SAME,SPC,SAME,SPC,A047,SAME,374,30,0.0802,,,,0,SAME,entity
+qwen,Super Bowl,event,13,2,doc-20 doc-41,GENERIC,GEN,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,David Tepper,person,4,2,doc-20 doc-40,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Joe Flacco,person,3,2,doc-21 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Myles Garrett,person,2,2,doc-21 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Playoff,event,4,2,doc-21 doc-45,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,REVIEW,entity
+qwen,Try,method,1,2,doc-22 doc-30,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,REVIEW,entity
+qwen,Chelsea FC,organization,3,2,doc-23 doc-39,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,Aston Villa,organization,2,3,doc-23 doc-35 doc-38,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Burnley,organization,2,2,doc-23 doc-38,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Hamstring Injury,naturalobject,1,2,doc-23 doc-25,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,0,SAME,entity
+qwen,Brentford,organization,2,2,doc-23 doc-36,SAME,SPC,SAME,SPC,SAME,SPC,A143,SAME,374,30,0.0802,,,,1,REVIEW,entity
+qwen,Brighton,location,3,2,doc-23 doc-38,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Manchester United,organization,12,2,doc-23 doc-36,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Michigan,organization,18,4,doc-24 doc-34 doc-45 doc-48,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Jim Harbaugh,person,2,2,doc-24 doc-48,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Ohio State,organization,4,4,doc-24 doc-34 doc-45 doc-48,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Penn State,organization,3,3,doc-24 doc-34 doc-48,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Sherrone Moore,person,3,2,doc-24 doc-48,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Blake Corum,person,3,2,doc-24 doc-48,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,J.J. McCarthy,person,2,2,doc-24 doc-48,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Conor Stallions,person,1,2,doc-24 doc-48,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,College Football Playoff,concept,11,4,doc-24 doc-34 doc-45 doc-48,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Big Ten Conference,organization,4,2,doc-24 doc-34,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,Marvin Harrison Jr.,person,2,2,doc-24 doc-48,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Fox,organization,5,3,doc-24 doc-29 doc-31,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Harbaugh,person,8,2,doc-24 doc-48,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Georgia,organization,4,3,doc-24 doc-39 doc-45,HOMONYM,SPC,METONYMY,SPC,METONYMY,SPC,A125,IDENTITY_ERR,28,28,1.0,,,,1,REVIEW,entity
+qwen,Big Ten,organization,3,2,doc-24 doc-34,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,plays,UNKNOWN,3,2,doc-24 doc-35,GENERIC,CLS,ARTIFACT,CLS,,,,,,,,,,,0,ARTIFACT,relation-only
+qwen,uses,UNKNOWN,3,2,doc-24 doc-42,GENERIC,GEN,ARTIFACT,CLS,,,,,,,,,,,0,ARTIFACT,relation-only
+qwen,Inter Miami,organization,41,3,doc-25 doc-33 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,FC Cincinnati,organization,25,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Lionel Messi,person,20,3,doc-25 doc-33 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Drake Callender,person,6,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,CF Montreal,organization,4,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,MLS,organization,1,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Starting Lineup,content,2,2,doc-25 doc-33,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,SAME,entity
+qwen,Counter-Attack,method,2,2,doc-25 doc-35,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,REVIEW,entity
+qwen,Tomas Aviles,person,3,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Josef Martinez,person,2,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Robert Taylor,person,2,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,DeAndre Yedlin,person,0,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Major League Soccer,organization,3,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Free-kick,method,0,2,doc-25 doc-26,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,REVIEW,entity
+qwen,Counter-attack,method,0,2,doc-25 doc-26,GENERIC,GEN,GENERIC,GEN,GENERIC,GEN,A077,GENERIC,117,25,0.2137,,,,1,REVIEW,entity
+qwen,Playoff race,concept,1,2,doc-25 doc-37,GENERIC,GEN,SAME,GEN,,,,,,,,,,,1,SAME,entity
+qwen,Facundo Farias,person,1,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Sergio Busquets,person,1,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Free Kick,event,1,2,doc-25 doc-35,SAME,GEN,GENERIC,GEN,,,,,,,,,,,1,SAME,entity
+qwen,Miami Herald,organization,1,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Chicago Fire,organization,17,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Charlotte FC,organization,3,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Michelle Kaufman,person,2,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Callender,person,2,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Yedlin,person,2,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Gregore,person,2,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Jordi Alba,person,3,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Leonardo Campana,person,2,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Gerardo Martino,person,3,2,doc-25 doc-37,SAME,SPC,SAME,SPC,SAME,SPC,A052,SAME,374,30,0.0802,,,,1,SAME,entity
+qwen,Moreno,person,0,2,doc-25 doc-43,HOMONYM,SPC,HOMONYM,SPC,HOMONYM,SPC,A003,IDENTITY_ERR,28,28,1.0,,,,1,REVIEW,entity
+qwen,Kryvtsov,person,1,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Allen,person,1,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Busquets,person,1,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Cremaschi,person,1,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Farias,person,1,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Martinez,person,1,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Dos Santos,person,1,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Sailor,person,1,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Taylor,person,1,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Arroyo,person,1,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Ulloa,person,1,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Stefanelli,person,0,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Sports Interaction,organization,1,2,doc-25 doc-33,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Apple TV+,organization,2,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,takes,UNKNOWN,2,2,doc-25 doc-35,GENERIC,ROLE,ARTIFACT,CLS,,,,,,,,,,,1,ARTIFACT,relation-only
+qwen,misses,UNKNOWN,3,2,doc-25 doc-35,GENERIC,CLS,ARTIFACT,CLS,,,,,,,,,,,0,ARTIFACT,relation-only
+qwen,faces,UNKNOWN,4,3,doc-25 doc-42 doc-43,GENERIC,CLS,ARTIFACT,CLS,,,,,,,,,,,0,ARTIFACT,relation-only
+qwen,creates,UNKNOWN,2,2,doc-25 doc-43,ARTIFACT,JNK,ARTIFACT,CLS,ARTIFACT,CLS,A138,ARTIFACT,10,10,1.0,,,,0,ARTIFACT,relation-only
+qwen,gets,UNKNOWN,2,2,doc-25 doc-43,GENERIC,JNK,ARTIFACT,CLS,,,,,,,,,,,1,ARTIFACT,relation-only
+qwen,attempts,UNKNOWN,2,2,doc-25 doc-37,GENERIC,CLS,ARTIFACT,CLS,,,,,,,,,,,0,ARTIFACT,relation-only
+qwen,Handball,event,1,3,doc-26 doc-35 doc-37,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,REVIEW,entity
+qwen,Millie Bright,person,2,2,doc-26 doc-39,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,St. Louis Cardinals,organization,1,2,doc-27 doc-49,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Commanders,organization,3,2,doc-28 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Caesars,organization,7,2,doc-28 doc-49,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Bryce Young,person,3,2,doc-28 doc-40,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Gardner Minshew,person,2,3,doc-28 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,DK Metcalf,person,5,2,doc-28 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Germany,organization,4,2,doc-28 doc-32,HOMONYM,SPC,METONYMY,SPC,METONYMY,SPC,A088,IDENTITY_ERR,28,28,1.0,,,,1,REVIEW,entity
+qwen,Week 9,event,4,3,doc-28 doc-29 doc-40,SAME,SPC,MIXED,JNK,,,,,,,,,,,1,SAME,entity
+qwen,Spread,data,2,2,doc-28 doc-41,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,REVIEW,entity
+qwen,Jahan Dotson,person,3,2,doc-28 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Terry McLaurin,person,2,2,doc-28 doc-42,SAME,SPC,SAME,SPC,SAME,SPC,A002,SAME,374,30,0.0802,,,,1,SAME,entity
+qwen,Jimmy Garoppolo,person,2,2,doc-28 doc-29,SAME,SPC,SAME,SPC,SAME,SPC,A104,SAME,374,30,0.0802,,,,1,SAME,entity
+qwen,Over/Under,concept,5,2,doc-28 doc-49,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,REVIEW,entity
+qwen,Bettor,UNKNOWN,2,2,doc-28 doc-49,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,ARTIFACT,relation-only
+qwen,Jared Goff,person,1,2,doc-29 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Adam Schefter,person,3,2,doc-29 doc-40,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,plays against,UNKNOWN,5,3,doc-29 doc-37 doc-44,GENERIC,CLS,ARTIFACT,CLS,,,,,,,,,,,0,ARTIFACT,relation-only
+qwen,Italy,organization,12,2,doc-30 doc-44,SAME,SPC,METONYMY,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,World Series,event,17,2,doc-31 doc-43,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Max Scherzer,person,9,2,doc-31 doc-43,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Game 3,event,4,2,doc-31 doc-43,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Brandon Pfaadt,person,7,2,doc-31 doc-43,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Single,artifact,0,2,doc-31 doc-43,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,REVIEW,entity
+qwen,Rangers,organization,12,2,doc-31 doc-43,SAME,SPC,SAME,SPC,SAME,SPC,A124,SAME,374,30,0.0802,,,,1,REVIEW,entity
+qwen,Diamondbacks,organization,9,2,doc-31 doc-43,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Arizona,location,8,4,doc-31 doc-42 doc-43 doc-49,SAME,SPC,MIXED,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Gregg Berhalter,person,2,2,doc-32 doc-39,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Midfield,location,2,2,doc-32 doc-37,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,REVIEW,entity
+qwen,Berhalter,person,2,2,doc-32 doc-39,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Paraguay,organization,8,2,doc-33 doc-44,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,New York Red Bulls,organization,2,2,doc-33 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,is used in,UNKNOWN,2,2,doc-33 doc-35,GENERIC,JNK,ARTIFACT,CLS,ARTIFACT,CLS,A015,GENERIC,117,25,0.2137,,,,0,ARTIFACT,relation-only
+qwen,AP Top 25,event,1,2,doc-34 doc-49,SAME,SPC,SAME,SPC,SAME,SPC,A061,SAME,374,30,0.0802,,,,1,SAME,entity
+qwen,Contract Extension,method,2,2,doc-34 doc-41,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,SAME,entity
+qwen,Lowe,person,2,2,doc-35 doc-43,HOMONYM,SPC,HOMONYM,SPC,HOMONYM,SPC,A070,IDENTITY_ERR,28,28,1.0,,,,1,REVIEW,entity
+qwen,Deflection,method,1,2,doc-35 doc-37,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,0,REVIEW,entity
+qwen,Kamal Miller,person,2,2,doc-35 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,is used by,UNKNOWN,2,2,doc-35 doc-37,GENERIC,CLS,ARTIFACT,CLS,,,,,,,,,,,0,ARTIFACT,relation-only
+qwen,is involved in,UNKNOWN,9,2,doc-35 doc-43,GENERIC,CLS,ARTIFACT,CLS,,,,,,,,,,,0,ARTIFACT,relation-only
+qwen,passes to,UNKNOWN,2,2,doc-35 doc-37,GENERIC,CLS,ARTIFACT,CLS,,,,,,,,,,,0,ARTIFACT,relation-only
+qwen,broadcasts,UNKNOWN,5,2,doc-35 doc-37,GENERIC,GEN,ARTIFACT,CLS,ARTIFACT,CLS,A034,GENERIC,117,25,0.2137,,,,0,ARTIFACT,relation-only
+qwen,Champions League,event,2,2,doc-36 doc-39,SAME,SPC,HOMONYM,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Derby,event,3,2,doc-36 doc-38,GENERIC,GEN,GENERIC,GEN,,,,,,,,,,,1,REVIEW,entity
+qwen,Eastern Conference,location,1,2,doc-37 doc-46,SAME,GEN,HOMONYM,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Cristiano Ronaldo,person,1,2,doc-37 doc-44,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,emphasizes,UNKNOWN,2,2,doc-37 doc-42,ARTIFACT,JNK,ARTIFACT,CLS,ARTIFACT,CLS,A129,ARTIFACT,10,10,1.0,,,,0,ARTIFACT,relation-only
+qwen,has managed,UNKNOWN,2,2,doc-37 doc-44,GENERIC,CLS,ARTIFACT,CLS,,,,,,,,,,,0,ARTIFACT,relation-only
+qwen,Atlanta,UNKNOWN,2,2,doc-39 doc-41,HOMONYM,SPC,METONYMY,SPC,METONYMY,SPC,A139,IDENTITY_ERR,28,28,1.0,METONYMY,SPC,10,1,ARTIFACT,relation-only
+qwen,Matt Rhule,person,1,2,doc-40 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Adam Thielen,person,2,2,doc-40 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,Offensive line,organization,3,2,doc-40 doc-41,GENERIC,ROLE,GENERIC,GEN,,,,,,,,,,,1,SAME,entity
+qwen,Postseason,event,2,2,doc-40 doc-41,SAME,GEN,GENERIC,GEN,,,,,,,,,,,1,REVIEW,entity
+qwen,BetMGM,organization,7,2,doc-41 doc-49,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Jaguars,organization,1,2,doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+qwen,Cincinnati Bengals,organization,8,3,doc-41 doc-42 doc-49,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,Cincinnati,location,0,2,doc-41 doc-42,METONYMY,SPC,SAME,SPC,SAME,SPC,A140,IDENTITY_ERR,28,28,1.0,SAME,SPC,10,1,REVIEW,entity
+qwen,Josh Allen,person,1,2,doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+qwen,influences,UNKNOWN,2,2,doc-42 doc-43,ARTIFACT,JNK,ARTIFACT,CLS,ARTIFACT,CLS,A039,ARTIFACT,10,10,1.0,ARTIFACT,CLS,180,0,ARTIFACT,relation-only
+qwen,Texas,organization,3,2,doc-43 doc-45,HOMONYM,SPC,HOMONYM,SPC,METONYMY,SPC,A103,IDENTITY_ERR,28,28,1.0,,,,1,REVIEW,entity
+qwen,Kane,person,4,2,doc-44 doc-46,HOMONYM,SPC,HOMONYM,SPC,HOMONYM,SPC,A010,IDENTITY_ERR,28,28,1.0,,,,1,REVIEW,entity
+qwen,Ohio State Buckeyes,organization,6,2,doc-45 doc-48,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+qwen,National Championship,event,0,2,doc-45 doc-48,SAME,SPC,GENERIC,GEN,,,,,,,,,,,1,SAME,entity
+deepseek,Tottenham,organization,9,3,doc-00 doc-23 doc-38,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+deepseek,Chelsea,organization,43,4,doc-00 doc-12 doc-23 doc-39,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+deepseek,Nicolas Jackson,person,7,2,doc-00 doc-12,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Raheem Sterling,person,3,2,doc-00 doc-12,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Mauricio Pochettino,person,6,3,doc-00 doc-12 doc-23,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Cole Palmer,person,5,2,doc-00 doc-12,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Reece James,person,5,3,doc-00 doc-12 doc-23,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Premier League,organization,2,2,doc-00 doc-38,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,James,person,3,2,doc-00 doc-23,HOMONYM,SPC,SAME,SPC,SAME,SPC,A040,NOT_SAME,8,8,1.0,,,,1,REVIEW,entity
+deepseek,Manchester City,organization,5,5,doc-00 doc-12 doc-23 doc-36 doc-44,SAME,SPC,SAME,SPC,SAME,SPC,A053,SAME,304,44,0.1447,,,,1,SAME,entity
+deepseek,Stamford Bridge,location,2,3,doc-00 doc-12 doc-23,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Christian McCaffrey,person,4,4,doc-03 doc-09 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Austin Ekeler,person,5,3,doc-03 doc-28 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Kyren Williams,person,3,2,doc-03 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,David Montgomery,person,3,3,doc-03 doc-29 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Jahmyr Gibbs,person,4,3,doc-03 doc-29 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Raheem Mostert,person,4,4,doc-03 doc-15 doc-28 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,De'Von Achane,person,3,2,doc-03 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Breece Hall,person,3,4,doc-03 doc-13 doc-28 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Alvin Kamara,person,3,3,doc-03 doc-20 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Derrick Henry,person,2,3,doc-03 doc-13 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Rhamondre Stevenson,person,2,2,doc-03 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,James Conner,person,2,2,doc-03 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Antonio Gibson,person,1,2,doc-03 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Seattle Seahawks,organization,15,3,doc-03 doc-20 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Denver Broncos,organization,23,5,doc-03 doc-05 doc-28 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Cleveland Browns,organization,9,3,doc-03 doc-21 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Baltimore Ravens,organization,7,4,doc-03 doc-09 doc-29 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Chicago Bears,organization,26,6,doc-03 doc-14 doc-20 doc-21 doc-28 doc-40,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Tennessee Titans,organization,7,4,doc-03 doc-13 doc-42 doc-49,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Houston Texans,organization,11,3,doc-03 doc-13 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Carolina Panthers,organization,12,5,doc-03 doc-20 doc-40 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Green Bay Packers,organization,12,6,doc-03 doc-13 doc-14 doc-19 doc-20 doc-21,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Miami Dolphins,organization,33,6,doc-03 doc-13 doc-15 doc-28 doc-41 doc-42,SAME,SPC,SAME,SPC,SAME,SPC,A018,SAME,304,44,0.1447,SAME,SPC,200,0,SAME,entity
+deepseek,Detroit Lions,organization,26,5,doc-03 doc-20 doc-29 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Los Angeles Rams,organization,8,5,doc-03 doc-13 doc-14 doc-20 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Pittsburgh Steelers,organization,5,2,doc-03 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Arizona Cardinals,organization,6,4,doc-03 doc-13 doc-20 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Washington Commanders,organization,13,5,doc-03 doc-13 doc-20 doc-28 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Lamar Jackson,person,4,4,doc-03 doc-09 doc-41 doc-49,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Roschon Johnson,person,2,2,doc-03 doc-14,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Khalil Herbert,person,1,2,doc-03 doc-14,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Zach Charbonnet,person,1,2,doc-03 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Jerome Ford,person,2,2,doc-03 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Chuba Hubbard,person,2,2,doc-03 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Miles Sanders,person,1,2,doc-03 doc-40,SAME,SPC,SAME,SPC,SAME,SPC,A085,SAME,304,44,0.1447,,,,1,SAME,entity
+deepseek,D'Andre Swift,person,3,3,doc-03 doc-15 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Kenneth Gainwell,person,1,2,doc-03 doc-15,SAME,SPC,SAME,SPC,SAME,SPC,A119,SAME,304,44,0.1447,,,,1,SAME,entity
+deepseek,Boston Scott,person,1,2,doc-03 doc-15,SAME,SPC,SAME,SPC,SAME,SPC,A028,SAME,304,44,0.1447,,,,1,SAME,entity
+deepseek,Jonathan Taylor,person,2,3,doc-03 doc-28 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Zack Moss,person,2,3,doc-03 doc-28 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Kenneth Walker III,person,2,2,doc-03 doc-28,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Travis Etienne,person,2,2,doc-03 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Tony Pollard,person,1,2,doc-03 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Bijan Robinson,person,1,3,doc-03 doc-13 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Josh Jacobs,person,1,2,doc-03 doc-29,SAME,SPC,SAME,SPC,SAME,SPC,A131,SAME,304,44,0.1447,,,,1,SAME,entity
+deepseek,Rachaad White,person,3,4,doc-03 doc-13 doc-19 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Joe Mixon,person,2,2,doc-03 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Javonte Williams,person,1,3,doc-03 doc-05 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Jaylen Warren,person,3,2,doc-03 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Alexander Mattison,person,4,4,doc-03 doc-05 doc-14 doc-20,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Najee Harris,person,1,2,doc-03 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Dameon Pierce,person,2,2,doc-03 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Tyler Allgeier,person,1,2,doc-03 doc-42,SAME,SPC,SAME,SPC,SAME,SPC,A083,SAME,304,44,0.1447,,,,1,SAME,entity
+deepseek,Devin Singletary,person,2,2,doc-03 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Buffalo Bills,organization,7,3,doc-03 doc-15 doc-41,SAME,SPC,SAME,SPC,SAME,SPC,A142,SAME,304,44,0.1447,SAME,SPC,10,0,SAME,entity
+deepseek,New England Patriots,organization,8,5,doc-03 doc-13 doc-15 doc-28 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Philadelphia Eagles,organization,27,5,doc-03 doc-09 doc-15 doc-20 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Indianapolis Colts,organization,7,5,doc-03 doc-40 doc-41 doc-42 doc-49,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,San Francisco 49ers,organization,11,5,doc-03 doc-09 doc-13 doc-20 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Los Angeles Chargers,organization,3,2,doc-03 doc-28,SAME,SPC,SAME,SPC,SAME,SPC,A021,SAME,304,44,0.1447,SAME,SPC,150,0,SAME,entity
+deepseek,Jacksonville Jaguars,organization,3,2,doc-03 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,New York Jets,organization,8,5,doc-03 doc-13 doc-28 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,New Orleans Saints,organization,15,6,doc-03 doc-13 doc-14 doc-20 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,New York Giants,organization,9,8,doc-03 doc-09 doc-13 doc-20 doc-28 doc-29 doc-41 doc-42,SAME,SPC,SAME,SPC,SAME,SPC,A066,SAME,304,44,0.1447,SAME,SPC,40,0,SAME,entity
+deepseek,Dallas Cowboys,organization,13,4,doc-03 doc-20 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Atlanta Falcons,organization,9,5,doc-03 doc-13 doc-20 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Las Vegas Raiders,organization,20,4,doc-03 doc-09 doc-28 doc-29,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Tampa Bay Buccaneers,organization,9,5,doc-03 doc-13 doc-19 doc-20 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Cincinnati Bengals,organization,6,3,doc-03 doc-41 doc-49,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Minnesota Vikings,organization,27,6,doc-03 doc-05 doc-14 doc-20 doc-21 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Kansas City Chiefs,organization,10,5,doc-03 doc-09 doc-13 doc-28 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Shohei Ohtani,person,11,2,doc-04 doc-27,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Arizona Diamondbacks,organization,20,3,doc-04 doc-31 doc-43,SAME,SPC,SAME,SPC,SAME,SPC,A108,SAME,304,44,0.1447,SAME,SPC,20,0,SAME,entity
+deepseek,San Diego Padres,organization,7,2,doc-04 doc-27,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Ken Rosenthal,person,4,2,doc-04 doc-31,SAME,SPC,SAME,SPC,SAME,SPC,A054,SAME,304,44,0.1447,,,,1,SAME,entity
+deepseek,New York Mets,organization,4,2,doc-04 doc-27,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Rangers,organization,6,2,doc-04 doc-43,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+deepseek,Texas Rangers,organization,19,3,doc-04 doc-31 doc-43,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Cincinnati Reds,organization,2,2,doc-04 doc-49,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Bob Nightengale,person,1,2,doc-04 doc-27,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,San Francisco Giants,organization,3,2,doc-04 doc-27,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Los Angeles Angels,organization,8,2,doc-04 doc-27,SAME,SPC,METONYMY,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Milwaukee Brewers,organization,4,2,doc-04 doc-27,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Cleveland Guardians,organization,5,2,doc-04 doc-27,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Russell Wilson,person,7,4,doc-05 doc-28 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Courtland Sutton,person,3,2,doc-05 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Joshua Dobbs,person,12,2,doc-05 doc-14,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Ty Chandler,person,3,3,doc-05 doc-14 doc-20,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Greg Joseph,person,1,2,doc-05 doc-14,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Kevin O'Connell,person,2,2,doc-05 doc-14,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,The Sporting News,organization,8,5,doc-05 doc-11 doc-14 doc-31 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,GENERIC,entity
+deepseek,NFL,organization,4,6,doc-05 doc-09 doc-14 doc-15 doc-19 doc-29,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+deepseek,Jerry Jeudy,person,2,2,doc-05 doc-42,SAME,SPC,SAME,SPC,SAME,SPC,A059,SAME,304,44,0.1447,,,,1,SAME,entity
+deepseek,Jordan Addison,person,3,2,doc-05 doc-14,SAME,SPC,SAME,SPC,SAME,SPC,A036,SAME,304,44,0.1447,,,,1,SAME,entity
+deepseek,Brandon Powell,person,2,2,doc-05 doc-14,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,D.J. Wonnum,person,2,2,doc-05 doc-14,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Sean Payton,person,4,2,doc-05 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Justin Jefferson,person,3,3,doc-05 doc-14 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Mike Tirico,person,2,2,doc-05 doc-15,SAME,SPC,SAME,SPC,SAME,SPC,A072,SAME,304,44,0.1447,,,,1,SAME,entity
+deepseek,Cris Collinsworth,person,1,2,doc-05 doc-15,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Melissa Stark,person,2,2,doc-05 doc-15,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,NBC,organization,10,3,doc-05 doc-11 doc-15,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+deepseek,Fubo,organization,9,7,doc-05 doc-11 doc-15 doc-29 doc-31 doc-33 doc-35,SAME,SPC,SAME,SPC,SAME,SPC,A038,SAME,304,44,0.1447,,,,1,REVIEW,entity
+deepseek,DAZN,organization,4,3,doc-05 doc-15 doc-29,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+deepseek,Wallabies,organization,11,2,doc-06 doc-10,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+deepseek,Rugby World Cup 2023,event,0,2,doc-06 doc-08,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Eddie Jones,person,4,3,doc-06 doc-08 doc-10,SAME,SPC,SAME,SPC,SAME,SPC,A105,SAME,304,44,0.1447,,,,1,SAME,entity
+deepseek,Jamaica,organization,24,2,doc-07 doc-35,SAME,SPC,SAME,SPC,METONYMY,SPC,A110,SAME,304,44,0.1447,,,,1,REVIEW,entity
+deepseek,Canada,organization,31,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+deepseek,Stephen Eustaquio,person,3,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Jonathan David,person,3,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Shamar Nicholson,person,5,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,CONCACAF Nations League,event,8,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Copa America 2024,event,3,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,BMO Field,location,5,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Cyle Larin,person,3,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Leon Bailey,person,4,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Michail Antonio,person,2,2,doc-07 doc-35,SAME,SPC,SAME,SPC,SAME,SPC,A016,SAME,304,44,0.1447,,,,1,SAME,entity
+deepseek,Alphonso Davies,person,6,2,doc-07 doc-35,SAME,SPC,SAME,SPC,SAME,SPC,A098,SAME,304,44,0.1447,,,,1,SAME,entity
+deepseek,Steven Vitoria,person,1,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Andre Blake,person,4,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Trivante Stewart,person,1,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Bobby De Cordova-Reid,person,2,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Ismael Kone,person,3,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,OneSoccer,organization,4,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+deepseek,Sportsnet,organization,2,2,doc-07 doc-31,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+deepseek,Cory Burke,person,2,2,doc-07 doc-35,SAME,SPC,SAME,SPC,SAME,SPC,A069,SAME,304,44,0.1447,,,,1,SAME,entity
+deepseek,Paramount+,organization,2,2,doc-07 doc-35,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+deepseek,Peacock,organization,6,3,doc-08 doc-11 doc-15,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+deepseek,South Africa Rugby Team,organization,7,2,doc-08 doc-22,SAME,SPC,SAME,SPC,SAME,SPC,A132,SAME,304,44,0.1447,,,,0,SAME,entity
+deepseek,France Rugby Team,organization,2,2,doc-08 doc-22,SAME,SPC,METONYMY,SPC,UNS,SPC,A133,SAME,304,44,0.1447,,,,0,SAME,entity
+deepseek,Thomas Ramos,person,3,2,doc-08 doc-30,SAME,SPC,SAME,SPC,SAME,SPC,A087,SAME,304,44,0.1447,,,,1,SAME,entity
+deepseek,All Blacks,organization,9,2,doc-08 doc-22,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Patrick Mahomes,person,4,4,doc-09 doc-28 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Maxx Crosby,person,4,2,doc-09 doc-29,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Aidan O'Connell,person,1,3,doc-09 doc-28 doc-29,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Travis Kelce,person,2,4,doc-09 doc-13 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Jalen Hurts,person,13,4,doc-09 doc-15 doc-41 doc-42,SAME,SPC,SAME,SPC,SAME,SPC,A022,SAME,304,44,0.1447,,,,1,SAME,entity
+deepseek,Brock Purdy,person,5,3,doc-09 doc-41 doc-42,SAME,SPC,SAME,SPC,SAME,SPC,A012,SAME,304,44,0.1447,SAME,SPC,180,1,SAME,entity
+deepseek,Mark Andrews,person,2,2,doc-09 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Jackson,person,3,2,doc-11 doc-12,HOMONYM,SPC,HOMONYM,SPC,HOMONYM,SPC,A024,NOT_SAME,8,8,1.0,,,,1,REVIEW,entity
+deepseek,Jon Dahl Tomasson,person,2,2,doc-12 doc-44,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Carabao Cup,event,2,2,doc-12 doc-23,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Todd Boehly,person,1,2,doc-12 doc-39,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Newcastle United,organization,7,2,doc-12 doc-33,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Liverpool,organization,17,3,doc-12 doc-23 doc-38,SAME,SPC,SAME,SPC,SAME,SPC,A089,SAME,304,44,0.1447,,,,1,REVIEW,entity
+deepseek,Everton,organization,5,2,doc-12 doc-38,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+deepseek,Fulham,organization,2,2,doc-12 doc-23,SAME,SPC,SAME,SPC,SAME,SPC,A101,SAME,304,44,0.1447,,,,1,REVIEW,entity
+deepseek,Darwin Núñez,person,1,2,doc-12 doc-38,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Manchester United,organization,9,3,doc-12 doc-23 doc-36,SAME,SPC,MIXED,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Arsenal,organization,3,2,doc-12 doc-23,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+deepseek,Bournemouth,organization,2,2,doc-12 doc-38,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+deepseek,FanDuel,organization,1,2,doc-13 doc-49,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+deepseek,Matthew Stafford,person,5,2,doc-13 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Deebo Samuel,person,2,3,doc-13 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Puka Nacua,person,3,2,doc-13 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Rashee Rice,person,3,3,doc-13 doc-28 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Will Levis,person,2,2,doc-13 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Jayden Reed,person,4,2,doc-13 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Christian Watson,person,3,3,doc-13 doc-20 doc-42,SAME,SPC,SAME,SPC,SAME,SPC,A071,SAME,304,44,0.1447,,,,1,SAME,entity
+deepseek,Jordan Love,person,3,2,doc-13 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Derek Carr,person,1,2,doc-13 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,SuperDraft,organization,0,2,doc-13 doc-28,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+deepseek,Tyler Conklin,person,1,2,doc-13 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Monday Night Football,event,1,2,doc-14 doc-29,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Justin Fields,person,7,2,doc-14 doc-21,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,T.J. Hockenson,person,3,2,doc-14 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,NFC North,location,4,2,doc-14 doc-20,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Matt Eberflus,person,1,3,doc-14 doc-20 doc-21,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Darnell Mooney,person,3,2,doc-14 doc-21,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Joe Buck,person,2,2,doc-14 doc-29,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Troy Aikman,person,2,2,doc-14 doc-29,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Lisa Salters,person,2,2,doc-14 doc-29,SAME,SPC,SAME,SPC,SAME,SPC,A141,SAME,304,44,0.1447,,,,1,SAME,entity
+deepseek,Adam Schefter,person,5,3,doc-14 doc-29 doc-40,SAME,SPC,SAME,SPC,SAME,SPC,A095,SAME,304,44,0.1447,,,,1,SAME,entity
+deepseek,A.J. Brown,person,2,3,doc-15 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Tua Tagovailoa,person,7,3,doc-15 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,DeVonta Smith,person,2,3,doc-15 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Jaylen Waddle,person,1,2,doc-15 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Dallas Goedert,person,2,2,doc-15 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Mike McDaniel,person,2,2,doc-15 doc-28,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Tyreek Hill,person,3,4,doc-15 doc-28 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Jaelan Phillips,person,2,2,doc-15 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Jake Elliott,person,1,2,doc-15 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,England Women's National Football Team,organization,23,2,doc-16 doc-26,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Ella Toone,person,3,2,doc-16 doc-26,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Chloe Kelly,person,2,2,doc-16 doc-26,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Georgia Stanway,person,2,2,doc-16 doc-26,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Alessia Russo,person,3,2,doc-16 doc-26,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Jess Carter,person,2,2,doc-16 doc-26,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Esme Morgan,person,1,2,doc-16 doc-26,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Alex Greenwood,person,3,2,doc-16 doc-26,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Mary Earps,person,1,2,doc-16 doc-26,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Sarina Wiegman,person,2,3,doc-16 doc-26 doc-39,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Netherlands Women's National Football Team,organization,3,2,doc-16 doc-26,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Wembley Stadium,location,1,2,doc-16 doc-26,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Paris,location,0,2,doc-16 doc-22,METONYMY,SPC,METONYMY,SPC,METONYMY,SPC,A113,NOT_SAME,8,8,1.0,METONYMY,SPC,5,1,REVIEW,entity
+deepseek,Kyle Larson,person,5,2,doc-18 doc-47,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Baker Mayfield,person,18,2,doc-19 doc-42,SAME,SPC,SAME,SPC,SAME,SPC,A006,SAME,304,44,0.1447,,,,1,SAME,entity
+deepseek,NFC South,location,2,2,doc-19 doc-20,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Chris Godwin,person,1,2,doc-19 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Kirk Cousins,person,2,2,doc-19 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Mike Evans,person,1,2,doc-19 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,DaRon Bland,person,2,2,doc-20 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Daniel Jones,person,1,2,doc-20 doc-28,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Kyler Murray,person,1,2,doc-20 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Cooper Kupp,person,2,2,doc-20 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Kyle Shanahan,person,2,2,doc-20 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Geno Smith,person,3,3,doc-20 doc-28 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Desmond Ridder,person,2,2,doc-20 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,David Tepper,person,5,2,doc-20 doc-40,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,David Njoku,person,4,2,doc-21 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Joe Flacco,person,5,2,doc-21 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Myles Garrett,person,2,2,doc-21 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Rugby World Cup,event,2,2,doc-22 doc-30,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Aston Villa,organization,2,2,doc-23 doc-38,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Burnley,organization,2,2,doc-23 doc-38,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+deepseek,Brentford,organization,2,2,doc-23 doc-36,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+deepseek,Newcastle,organization,2,2,doc-23 doc-38,HOMONYM,SPC,SAME,SPC,SAME,SPC,A056,NOT_SAME,8,8,1.0,SAME,SPC,30,1,REVIEW,entity
+deepseek,Brighton,organization,2,2,doc-23 doc-38,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+deepseek,Michigan Wolverines,organization,23,3,doc-24 doc-45 doc-48,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Jim Harbaugh,person,7,2,doc-24 doc-48,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Penn State Nittany Lions,organization,3,2,doc-24 doc-48,SAME,SPC,MIXED,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Sherrone Moore,person,4,2,doc-24 doc-48,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Ohio State Buckeyes,organization,13,3,doc-24 doc-45 doc-48,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Conor Stallions,person,2,2,doc-24 doc-48,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Big Ten Conference,organization,7,3,doc-24 doc-34 doc-48,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Blake Corum,person,3,2,doc-24 doc-48,SAME,SPC,SAME,SPC,SAME,SPC,A122,SAME,304,44,0.1447,,,,1,SAME,entity
+deepseek,J.J. McCarthy,person,2,2,doc-24 doc-48,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Marvin Harrison Jr.,person,1,2,doc-24 doc-48,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,The Game,event,3,2,doc-24 doc-48,SAME,SPC,SAME,SPC,,,,,,,,,,,1,GENERIC,entity
+deepseek,NCAA,organization,2,2,doc-24 doc-48,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+deepseek,College Football Playoff Committee,organization,3,2,doc-24 doc-45,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Georgia Bulldogs,organization,3,2,doc-24 doc-45,SAME,SPC,SAME,SPC,SAME,SPC,A009,SAME,304,44,0.1447,,,,0,SAME,entity
+deepseek,Inter Miami,organization,39,3,doc-25 doc-33 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,FC Cincinnati,organization,24,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Lionel Messi,person,8,3,doc-25 doc-33 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Drake Callender,person,2,2,doc-25 doc-37,SAME,SPC,SAME,SPC,SAME,SPC,A102,SAME,304,44,0.1447,,,,1,SAME,entity
+deepseek,CF Montreal,organization,2,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Josef Martinez,person,3,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Robert Taylor,person,1,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,DeAndre Yedlin,person,2,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Tomas Aviles,person,3,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Gerardo Martino,person,6,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Major League Soccer,organization,2,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,MLS Playoff Race,event,2,2,doc-25 doc-37,GENERIC,GEN,SAME,SPC,SAME,SPC,A076,NOT_SAME,8,8,1.0,SAME,GEN,20,1,SAME,entity
+deepseek,Facundo Farias,person,3,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Benja Cremaschi,person,1,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Sergio Busquets,person,3,2,doc-25 doc-37,SAME,SPC,SAME,SPC,SAME,SPC,A005,SAME,304,44,0.1447,,,,1,SAME,entity
+deepseek,Noah Allen,person,2,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Inter Miami CF,organization,4,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Michelle Kaufman,person,2,2,doc-25 doc-37,SAME,SPC,SAME,SPC,SAME,SPC,A013,SAME,304,44,0.1447,,,,1,SAME,entity
+deepseek,Franco Panizo,person,0,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Chicago Fire,organization,17,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Charlotte FC,organization,1,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Jordi Alba,person,1,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Leonardo Campana,person,1,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Gregore,person,1,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+deepseek,MLS Season Pass,content,4,2,doc-25 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Millie Bright,person,1,2,doc-26 doc-39,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,St. Louis Cardinals,organization,2,2,doc-27 doc-49,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Chiefs,organization,7,2,doc-28 doc-42,SAME,SPC,SAME,SPC,SAME,SPC,A014,SAME,304,44,0.1447,,,,1,REVIEW,entity
+deepseek,Seahawks,organization,6,2,doc-28 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,0,REVIEW,entity
+deepseek,Ravens,organization,3,2,doc-28 doc-42,SAME,SPC,SAME,SPC,SAME,SPC,A074,SAME,304,44,0.1447,,,,1,REVIEW,entity
+deepseek,Bryce Young,person,4,3,doc-28 doc-40 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Gardner Minshew,person,2,3,doc-28 doc-41 doc-42,SAME,SPC,SAME,SPC,SAME,SPC,A115,SAME,304,44,0.1447,,,,1,SAME,entity
+deepseek,DK Metcalf,person,3,2,doc-28 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Caesars Sportsbook,organization,2,2,doc-28 doc-49,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Germany,organization,6,2,doc-28 doc-32,HOMONYM,SPC,METONYMY,SPC,METONYMY,SPC,A050,NOT_SAME,8,8,1.0,METONYMY,SPC,50,1,REVIEW,entity
+deepseek,Jahan Dotson,person,2,2,doc-28 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Jimmy Garoppolo,person,5,2,doc-28 doc-29,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Justin Herbert,person,4,2,doc-28 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Curtis Samuel,person,1,2,doc-28 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Terry McLaurin,person,1,2,doc-28 doc-42,SAME,SPC,SAME,SPC,SAME,SPC,A112,SAME,304,44,0.1447,SAME,SPC,20,1,SAME,entity
+deepseek,Jared Goff,person,6,3,doc-29 doc-41 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Amon-Ra St. Brown,person,2,2,doc-29 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Alex Anzalone,person,1,2,doc-29 doc-42,SAME,SPC,SAME,SPC,SAME,SPC,A032,SAME,304,44,0.1447,,,,1,SAME,entity
+deepseek,Sam LaPorta,person,2,2,doc-29 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Max Scherzer,person,9,2,doc-31 doc-43,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Emmanuel Rivera,person,2,2,doc-31 doc-43,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Andrew Saalfrank,person,3,2,doc-31 doc-43,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Ketel Marte,person,3,2,doc-31 doc-43,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Pavin Smith,person,2,2,doc-31 doc-43,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Brandon Pfaadt,person,9,2,doc-31 doc-43,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,2023 World Series,event,14,2,doc-31 doc-43,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Gregg Berhalter,person,5,2,doc-32 doc-39,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,New York Red Bulls,organization,2,2,doc-33 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,College Football Playoff,event,3,3,doc-34 doc-45 doc-48,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Ohio State,organization,2,2,doc-34 doc-45,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Lowe,person,2,2,doc-35 doc-43,HOMONYM,SPC,HOMONYM,SPC,HOMONYM,SPC,A086,NOT_SAME,8,8,1.0,,,,1,REVIEW,entity
+deepseek,Kamal Miller,person,2,2,doc-35 doc-37,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Cristiano Ronaldo,person,4,2,doc-37 doc-44,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Olympics,event,2,2,doc-39 doc-44,SAME,SPC,HOMONYM,SPC,,,,,,,,,,,1,REVIEW,entity
+deepseek,Matt Rhule,person,2,2,doc-40 doc-41,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Thomas Brown,person,4,2,doc-40 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Adam Thielen,person,2,2,doc-40 doc-42,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,BetMGM,organization,1,2,doc-41 doc-49,SAME,SPC,SAME,SPC,,,,,,,,,,,1,REVIEW,entity
+deepseek,Joe Burrow,person,1,2,doc-41 doc-49,SAME,SPC,SAME,SPC,,,,,,,,,,,1,SAME,entity
+deepseek,Josh Allen,person,2,2,doc-41 doc-42,HOMONYM,SPC,SAME,SPC,SAME,SPC,A093,NOT_SAME,8,8,1.0,,,,1,SAME,entity
+deepseek,Ja'Marr Chase,person,2,2,doc-42 doc-49,SAME,SPC,SAME,SPC,SAME,SPC,A120,SAME,304,44,0.1447,,,,1,SAME,entity
+deepseek,Louisville Cardinals,organization,4,2,doc-45 doc-49,SAME,SPC,SAME,SPC,,,,,,,,,,,0,SAME,entity
+deepseek,Georgia,organization,2,2,doc-45 doc-48,SAME,SPC,SAME,SPC,SAME,SPC,A011,SAME,304,44,0.1447,,,,1,REVIEW,entity

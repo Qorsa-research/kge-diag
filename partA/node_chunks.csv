@@ -1,0 +1,2936 @@
+build,node,chunk_id
+qwen,Tottenham,doc-00-chunk-000
+qwen,Tottenham,doc-00-chunk-001
+qwen,Tottenham,doc-12-chunk-000
+qwen,Tottenham,doc-23-chunk-001
+qwen,Tottenham,doc-38-chunk-001
+qwen,Chelsea,doc-00-chunk-000
+qwen,Chelsea,doc-00-chunk-001
+qwen,Chelsea,doc-12-chunk-000
+qwen,Chelsea,doc-12-chunk-001
+qwen,Chelsea,doc-23-chunk-001
+qwen,Mauricio Pochettino,doc-00-chunk-000
+qwen,Mauricio Pochettino,doc-12-chunk-000
+qwen,Mauricio Pochettino,doc-23-chunk-000
+qwen,Raheem Sterling,doc-00-chunk-000
+qwen,Raheem Sterling,doc-00-chunk-001
+qwen,Raheem Sterling,doc-12-chunk-000
+qwen,Cole Palmer,doc-00-chunk-000
+qwen,Cole Palmer,doc-00-chunk-001
+qwen,Cole Palmer,doc-12-chunk-000
+qwen,Stamford Bridge,doc-00-chunk-000
+qwen,Stamford Bridge,doc-00-chunk-001
+qwen,Stamford Bridge,doc-12-chunk-000
+qwen,Premier League,doc-00-chunk-000
+qwen,Premier League,doc-12-chunk-000
+qwen,Premier League,doc-23-chunk-000
+qwen,Premier League,doc-33-chunk-000
+qwen,Premier League,doc-38-chunk-000
+qwen,VAR,doc-00-chunk-000
+qwen,VAR,doc-12-chunk-000
+qwen,Red Card,doc-00-chunk-000
+qwen,Red Card,doc-25-chunk-004
+qwen,Yellow Card,doc-00-chunk-000
+qwen,Yellow Card,doc-25-chunk-000
+qwen,Penalty,doc-00-chunk-000
+qwen,Penalty,doc-05-chunk-001
+qwen,Penalty,doc-11-chunk-002
+qwen,Penalty,doc-12-chunk-000
+qwen,Penalty,doc-22-chunk-001
+qwen,Penalty,doc-26-chunk-000
+qwen,Penalty,doc-30-chunk-000
+qwen,Penalty,doc-35-chunk-000
+qwen,Penalty,doc-37-chunk-001
+qwen,Penalty,doc-37-chunk-002
+qwen,Match,doc-00-chunk-000
+qwen,Match,doc-07-chunk-004
+qwen,Match,doc-25-chunk-001
+qwen,Match,doc-25-chunk-002
+qwen,Match,doc-35-chunk-001
+qwen,Match,doc-37-chunk-004
+qwen,Match,doc-37-chunk-000
+qwen,James,doc-00-chunk-001
+qwen,James,doc-23-chunk-001
+qwen,Jackson,doc-00-chunk-001
+qwen,Jackson,doc-11-chunk-001
+qwen,Palmer,doc-00-chunk-001
+qwen,Palmer,doc-12-chunk-001
+qwen,Sterling,doc-00-chunk-001
+qwen,Sterling,doc-12-chunk-001
+qwen,Pochettino,doc-00-chunk-001
+qwen,Pochettino,doc-12-chunk-001
+qwen,Pochettino,doc-23-chunk-001
+qwen,Manchester City,doc-00-chunk-001
+qwen,Manchester City,doc-23-chunk-001
+qwen,Manchester City,doc-36-chunk-000
+qwen,Manchester City,doc-44-chunk-001
+qwen,Reece James,doc-00-chunk-001
+qwen,Reece James,doc-12-chunk-000
+qwen,Reece James,doc-23-chunk-000
+qwen,Malo Gusto,doc-00-chunk-001
+qwen,Malo Gusto,doc-23-chunk-000
+qwen,Hail Mary,doc-01-chunk-000
+qwen,Hail Mary,doc-21-chunk-000
+qwen,Defence,doc-01-chunk-000
+qwen,Defence,doc-12-chunk-000
+qwen,Turnover,doc-01-chunk-000
+qwen,Turnover,doc-29-chunk-000
+qwen,Turnover,doc-37-chunk-002
+qwen,Injury,doc-01-chunk-000
+qwen,Injury,doc-01-chunk-003
+qwen,Injury,doc-03-chunk-000
+qwen,Injury,doc-12-chunk-000
+qwen,Injury,doc-13-chunk-001
+qwen,Injury,doc-15-chunk-001
+qwen,Injury,doc-25-chunk-000
+qwen,Injury,doc-31-chunk-000
+qwen,Injury,doc-31-chunk-001
+qwen,Injury,doc-33-chunk-001
+qwen,Injury,doc-42-chunk-002
+qwen,Rebound,doc-01-chunk-000
+qwen,Rebound,doc-25-chunk-001
+qwen,Team performance,doc-01-chunk-000
+qwen,Team performance,doc-06-chunk-001
+qwen,Team performance,doc-36-chunk-000
+qwen,Miller,doc-01-chunk-001
+qwen,Miller,doc-07-chunk-005
+qwen,Miller,doc-25-chunk-004
+qwen,Miller,doc-35-chunk-000
+qwen,Miller,doc-37-chunk-004
+qwen,Phoenix,doc-01-chunk-001
+qwen,Phoenix,doc-04-chunk-000
+qwen,Phoenix,doc-31-chunk-002
+qwen,Phoenix,doc-31-chunk-003
+qwen,First Quarter,doc-01-chunk-003
+qwen,First Quarter,doc-11-chunk-004
+qwen,Third Quarter,doc-01-chunk-003
+qwen,Third Quarter,doc-05-chunk-001
+qwen,Third Quarter,doc-11-chunk-001
+qwen,Third Quarter,doc-11-chunk-002
+qwen,Third Quarter,doc-29-chunk-001
+qwen,Third Quarter,doc-48-chunk-000
+qwen,Team Performance,doc-01-chunk-003
+qwen,Team Performance,doc-45-chunk-000
+qwen,Golden State Warriors,doc-01-chunk-004
+qwen,Golden State Warriors,doc-17-chunk-000
+qwen,England,doc-02-chunk-000
+qwen,England,doc-08-chunk-000
+qwen,England,doc-16-chunk-000
+qwen,England,doc-26-chunk-000
+qwen,India,doc-02-chunk-000
+qwen,India,doc-02-chunk-001
+qwen,India,doc-08-chunk-000
+qwen,India,doc-33-chunk-000
+qwen,Australia,doc-02-chunk-000
+qwen,Australia,doc-06-chunk-001
+qwen,Australia,doc-08-chunk-000
+qwen,Australia,doc-33-chunk-000
+qwen,New Zealand,doc-02-chunk-000
+qwen,New Zealand,doc-08-chunk-000
+qwen,New Zealand,doc-22-chunk-000
+qwen,New Zealand,doc-33-chunk-000
+qwen,South Africa,doc-02-chunk-000
+qwen,South Africa,doc-08-chunk-000
+qwen,South Africa,doc-30-chunk-000
+qwen,World Cup,doc-02-chunk-001
+qwen,World Cup,doc-10-chunk-000
+qwen,World Cup,doc-22-chunk-001
+qwen,World Cup,doc-30-chunk-000
+qwen,World Cup,doc-30-chunk-001
+qwen,World Cup,doc-32-chunk-000
+qwen,World Cup,doc-32-chunk-001
+qwen,World Cup,doc-39-chunk-000
+qwen,World Cup,doc-44-chunk-000
+qwen,defeated,doc-02-chunk-001
+qwen,defeated,doc-08-chunk-001
+qwen,Christian McCaffrey,doc-03-chunk-000
+qwen,Christian McCaffrey,doc-03-chunk-001
+qwen,Christian McCaffrey,doc-09-chunk-000
+qwen,Christian McCaffrey,doc-09-chunk-001
+qwen,Christian McCaffrey,doc-41-chunk-000
+qwen,Christian McCaffrey,doc-42-chunk-000
+qwen,Christian McCaffrey,doc-42-chunk-006
+qwen,Austin Ekeler,doc-03-chunk-000
+qwen,Austin Ekeler,doc-03-chunk-001
+qwen,Austin Ekeler,doc-28-chunk-001
+qwen,Kyren Williams,doc-03-chunk-000
+qwen,Kyren Williams,doc-03-chunk-001
+qwen,Kyren Williams,doc-03-chunk-002
+qwen,Kyren Williams,doc-42-chunk-005
+qwen,David Montgomery,doc-03-chunk-000
+qwen,David Montgomery,doc-03-chunk-001
+qwen,David Montgomery,doc-29-chunk-002
+qwen,Jahmyr Gibbs,doc-03-chunk-000
+qwen,Jahmyr Gibbs,doc-03-chunk-001
+qwen,Jahmyr Gibbs,doc-03-chunk-002
+qwen,Jahmyr Gibbs,doc-29-chunk-000
+qwen,Jahmyr Gibbs,doc-29-chunk-001
+qwen,Jahmyr Gibbs,doc-29-chunk-002
+qwen,Raheem Mostert,doc-03-chunk-000
+qwen,Raheem Mostert,doc-03-chunk-001
+qwen,Raheem Mostert,doc-03-chunk-002
+qwen,Raheem Mostert,doc-15-chunk-001
+qwen,Raheem Mostert,doc-28-chunk-001
+qwen,Raheem Mostert,doc-42-chunk-004
+qwen,De'Von Achane,doc-03-chunk-000
+qwen,De'Von Achane,doc-03-chunk-001
+qwen,De'Von Achane,doc-03-chunk-002
+qwen,De'Von Achane,doc-42-chunk-004
+qwen,Breece Hall,doc-03-chunk-000
+qwen,Breece Hall,doc-03-chunk-001
+qwen,Breece Hall,doc-03-chunk-002
+qwen,Breece Hall,doc-13-chunk-000
+qwen,Breece Hall,doc-42-chunk-003
+qwen,Derrick Henry,doc-03-chunk-000
+qwen,Derrick Henry,doc-03-chunk-001
+qwen,Derrick Henry,doc-03-chunk-002
+qwen,Derrick Henry,doc-13-chunk-001
+qwen,Derrick Henry,doc-42-chunk-003
+qwen,Washington Commanders,doc-03-chunk-000
+qwen,Washington Commanders,doc-13-chunk-000
+qwen,Washington Commanders,doc-20-chunk-000
+qwen,Washington Commanders,doc-41-chunk-001
+qwen,Arizona Cardinals,doc-03-chunk-000
+qwen,Arizona Cardinals,doc-03-chunk-001
+qwen,Arizona Cardinals,doc-13-chunk-000
+qwen,Arizona Cardinals,doc-20-chunk-000
+qwen,Seattle Seahawks,doc-03-chunk-000
+qwen,Seattle Seahawks,doc-03-chunk-001
+qwen,Seattle Seahawks,doc-19-chunk-001
+qwen,Seattle Seahawks,doc-20-chunk-000
+qwen,Seattle Seahawks,doc-42-chunk-000
+qwen,Seattle Seahawks,doc-42-chunk-001
+qwen,Denver Broncos,doc-03-chunk-000
+qwen,Denver Broncos,doc-03-chunk-001
+qwen,Denver Broncos,doc-05-chunk-001
+qwen,Denver Broncos,doc-41-chunk-001
+qwen,Denver Broncos,doc-41-chunk-003
+qwen,Denver Broncos,doc-42-chunk-001
+qwen,Cleveland Browns,doc-03-chunk-000
+qwen,Cleveland Browns,doc-03-chunk-001
+qwen,Cleveland Browns,doc-21-chunk-000
+qwen,Cleveland Browns,doc-42-chunk-005
+qwen,Chicago Bears,doc-03-chunk-000
+qwen,Chicago Bears,doc-03-chunk-001
+qwen,Chicago Bears,doc-14-chunk-000
+qwen,Chicago Bears,doc-14-chunk-001
+qwen,Chicago Bears,doc-14-chunk-002
+qwen,Chicago Bears,doc-14-chunk-003
+qwen,Chicago Bears,doc-20-chunk-000
+qwen,Chicago Bears,doc-21-chunk-000
+qwen,Chicago Bears,doc-40-chunk-000
+qwen,Chicago Bears,doc-41-chunk-001
+qwen,Tennessee Titans,doc-03-chunk-000
+qwen,Tennessee Titans,doc-03-chunk-001
+qwen,Tennessee Titans,doc-13-chunk-000
+qwen,Tennessee Titans,doc-13-chunk-001
+qwen,Tennessee Titans,doc-41-chunk-001
+qwen,Houston Texans,doc-03-chunk-000
+qwen,Houston Texans,doc-03-chunk-001
+qwen,Houston Texans,doc-13-chunk-000
+qwen,Houston Texans,doc-42-chunk-001
+qwen,Carolina Panthers,doc-03-chunk-000
+qwen,Carolina Panthers,doc-20-chunk-001
+qwen,Carolina Panthers,doc-40-chunk-000
+qwen,Carolina Panthers,doc-40-chunk-001
+qwen,Carolina Panthers,doc-41-chunk-003
+qwen,Green Bay Packers,doc-03-chunk-000
+qwen,Green Bay Packers,doc-03-chunk-001
+qwen,Green Bay Packers,doc-13-chunk-000
+qwen,Green Bay Packers,doc-19-chunk-000
+qwen,Green Bay Packers,doc-20-chunk-000
+qwen,Green Bay Packers,doc-41-chunk-001
+qwen,Sleepers,doc-03-chunk-000
+qwen,Sleepers,doc-13-chunk-000
+qwen,Busts,doc-03-chunk-000
+qwen,Busts,doc-13-chunk-000
+qwen,Projections,doc-03-chunk-000
+qwen,Projections,doc-13-chunk-000
+qwen,Start-sit,doc-03-chunk-000
+qwen,Start-sit,doc-13-chunk-000
+qwen,Detroit Lions,doc-03-chunk-000
+qwen,Detroit Lions,doc-03-chunk-001
+qwen,Detroit Lions,doc-20-chunk-000
+qwen,Detroit Lions,doc-29-chunk-000
+qwen,Detroit Lions,doc-29-chunk-002
+qwen,Detroit Lions,doc-29-chunk-003
+qwen,Detroit Lions,doc-41-chunk-001
+qwen,Detroit Lions,doc-41-chunk-004
+qwen,Miami Dolphins,doc-03-chunk-000
+qwen,Miami Dolphins,doc-13-chunk-000
+qwen,Miami Dolphins,doc-15-chunk-003
+qwen,Miami Dolphins,doc-41-chunk-001
+qwen,Rams,doc-03-chunk-000
+qwen,Rams,doc-03-chunk-002
+qwen,Rams,doc-13-chunk-001
+qwen,Rams,doc-14-chunk-000
+qwen,Rams,doc-42-chunk-001
+qwen,Indy,doc-03-chunk-000
+qwen,Indy,doc-28-chunk-000
+qwen,Cleveland,doc-03-chunk-000
+qwen,Cleveland,doc-41-chunk-000
+qwen,Chicago,doc-03-chunk-000
+qwen,Chicago,doc-18-chunk-000
+qwen,Chicago,doc-21-chunk-001
+qwen,Chicago,doc-39-chunk-000
+qwen,Houston,doc-03-chunk-000
+qwen,Houston,doc-41-chunk-002
+qwen,Pittsburgh,doc-03-chunk-000
+qwen,Pittsburgh,doc-41-chunk-002
+qwen,Pittsburgh,doc-42-chunk-002
+qwen,Pittsburgh,doc-42-chunk-003
+qwen,James Conner,doc-03-chunk-000
+qwen,James Conner,doc-42-chunk-003
+qwen,Lamar Jackson,doc-03-chunk-000
+qwen,Lamar Jackson,doc-03-chunk-001
+qwen,Lamar Jackson,doc-09-chunk-000
+qwen,Lamar Jackson,doc-41-chunk-001
+qwen,Lamar Jackson,doc-49-chunk-001
+qwen,Lamar Jackson,doc-49-chunk-002
+qwen,Roschon Johnson,doc-03-chunk-001
+qwen,Roschon Johnson,doc-03-chunk-002
+qwen,Roschon Johnson,doc-14-chunk-001
+qwen,Roschon Johnson,doc-14-chunk-003
+qwen,Zach Charbonnet,doc-03-chunk-001
+qwen,Zach Charbonnet,doc-03-chunk-002
+qwen,Zach Charbonnet,doc-42-chunk-000
+qwen,Jerome Ford,doc-03-chunk-001
+qwen,Jerome Ford,doc-03-chunk-002
+qwen,Jerome Ford,doc-42-chunk-005
+qwen,Kareem Hunt,doc-03-chunk-001
+qwen,Kareem Hunt,doc-03-chunk-002
+qwen,Kareem Hunt,doc-42-chunk-005
+qwen,Chuba Hubbard,doc-03-chunk-001
+qwen,Chuba Hubbard,doc-03-chunk-002
+qwen,Chuba Hubbard,doc-42-chunk-004
+qwen,Miles Sanders,doc-03-chunk-001
+qwen,Miles Sanders,doc-03-chunk-002
+qwen,Miles Sanders,doc-40-chunk-000
+qwen,D'Andre Swift,doc-03-chunk-001
+qwen,D'Andre Swift,doc-03-chunk-002
+qwen,D'Andre Swift,doc-15-chunk-000
+qwen,D'Andre Swift,doc-15-chunk-002
+qwen,D'Andre Swift,doc-42-chunk-006
+qwen,Kenneth Gainwell,doc-03-chunk-001
+qwen,Kenneth Gainwell,doc-03-chunk-002
+qwen,Kenneth Gainwell,doc-15-chunk-000
+qwen,Boston Scott,doc-03-chunk-001
+qwen,Boston Scott,doc-03-chunk-002
+qwen,Boston Scott,doc-15-chunk-002
+qwen,Jonathan Taylor,doc-03-chunk-001
+qwen,Jonathan Taylor,doc-28-chunk-000
+qwen,Zack Moss,doc-03-chunk-001
+qwen,Zack Moss,doc-03-chunk-002
+qwen,Zack Moss,doc-28-chunk-000
+qwen,Zack Moss,doc-42-chunk-003
+qwen,Kenneth Walker III,doc-03-chunk-001
+qwen,Kenneth Walker III,doc-03-chunk-002
+qwen,Kenneth Walker III,doc-28-chunk-000
+qwen,D'Onta Foreman,doc-03-chunk-001
+qwen,D'Onta Foreman,doc-03-chunk-002
+qwen,D'Onta Foreman,doc-14-chunk-003
+qwen,Travis Etienne,doc-03-chunk-001
+qwen,Travis Etienne,doc-42-chunk-006
+qwen,Alvin Kamara,doc-03-chunk-001
+qwen,Alvin Kamara,doc-03-chunk-002
+qwen,Alvin Kamara,doc-20-chunk-001
+qwen,Tony Pollard,doc-03-chunk-001
+qwen,Tony Pollard,doc-03-chunk-002
+qwen,Tony Pollard,doc-42-chunk-000
+qwen,Bijan Robinson,doc-03-chunk-001
+qwen,Bijan Robinson,doc-03-chunk-002
+qwen,Bijan Robinson,doc-13-chunk-001
+qwen,Bijan Robinson,doc-42-chunk-003
+qwen,Los Angeles Rams,doc-03-chunk-001
+qwen,Los Angeles Rams,doc-03-chunk-000
+qwen,Los Angeles Rams,doc-13-chunk-000
+qwen,Los Angeles Rams,doc-20-chunk-000
+qwen,Los Angeles Rams,doc-41-chunk-001
+qwen,Los Angeles Rams,doc-42-chunk-005
+qwen,San Francisco 49ers,doc-03-chunk-001
+qwen,San Francisco 49ers,doc-09-chunk-000
+qwen,San Francisco 49ers,doc-09-chunk-001
+qwen,San Francisco 49ers,doc-13-chunk-000
+qwen,San Francisco 49ers,doc-20-chunk-000
+qwen,San Francisco 49ers,doc-41-chunk-000
+qwen,San Francisco 49ers,doc-41-chunk-001
+qwen,San Francisco 49ers,doc-41-chunk-002
+qwen,San Francisco 49ers,doc-42-chunk-005
+qwen,Kansas City Chiefs,doc-03-chunk-001
+qwen,Kansas City Chiefs,doc-09-chunk-000
+qwen,Kansas City Chiefs,doc-13-chunk-000
+qwen,Kansas City Chiefs,doc-41-chunk-000
+qwen,Kansas City Chiefs,doc-41-chunk-001
+qwen,Kansas City Chiefs,doc-41-chunk-003
+qwen,New England Patriots,doc-03-chunk-001
+qwen,New England Patriots,doc-13-chunk-000
+qwen,New England Patriots,doc-41-chunk-001
+qwen,New England Patriots,doc-41-chunk-003
+qwen,Philadelphia Eagles,doc-03-chunk-001
+qwen,Philadelphia Eagles,doc-09-chunk-000
+qwen,Philadelphia Eagles,doc-15-chunk-003
+qwen,Philadelphia Eagles,doc-20-chunk-000
+qwen,Philadelphia Eagles,doc-41-chunk-000
+qwen,Philadelphia Eagles,doc-41-chunk-002
+qwen,Philadelphia Eagles,doc-42-chunk-005
+qwen,Jacksonville Jaguars,doc-03-chunk-001
+qwen,Jacksonville Jaguars,doc-41-chunk-001
+qwen,Jacksonville Jaguars,doc-41-chunk-002
+qwen,Jacksonville Jaguars,doc-42-chunk-006
+qwen,New Orleans Saints,doc-03-chunk-001
+qwen,New Orleans Saints,doc-13-chunk-001
+qwen,New Orleans Saints,doc-20-chunk-001
+qwen,Indianapolis Colts,doc-03-chunk-001
+qwen,Indianapolis Colts,doc-40-chunk-000
+qwen,Indianapolis Colts,doc-40-chunk-001
+qwen,Indianapolis Colts,doc-41-chunk-003
+qwen,Indianapolis Colts,doc-41-chunk-004
+qwen,San Diego Chargers,doc-03-chunk-001
+qwen,San Diego Chargers,doc-41-chunk-003
+qwen,Dallas Cowboys,doc-03-chunk-001
+qwen,Dallas Cowboys,doc-20-chunk-000
+qwen,Dallas Cowboys,doc-41-chunk-001
+qwen,Dallas Cowboys,doc-42-chunk-000
+qwen,Dallas Cowboys,doc-42-chunk-001
+qwen,Tampa Bay Buccaneers,doc-03-chunk-001
+qwen,Tampa Bay Buccaneers,doc-13-chunk-000
+qwen,Tampa Bay Buccaneers,doc-19-chunk-000
+qwen,Tampa Bay Buccaneers,doc-20-chunk-001
+qwen,New York Jets,doc-03-chunk-001
+qwen,New York Jets,doc-13-chunk-000
+qwen,New York Jets,doc-41-chunk-002
+qwen,Baltimore Ravens,doc-03-chunk-001
+qwen,Baltimore Ravens,doc-09-chunk-000
+qwen,Baltimore Ravens,doc-09-chunk-001
+qwen,Baltimore Ravens,doc-41-chunk-001
+qwen,Atlanta Falcons,doc-03-chunk-001
+qwen,Atlanta Falcons,doc-20-chunk-000
+qwen,Atlanta Falcons,doc-20-chunk-001
+qwen,Josh Jacobs,doc-03-chunk-002
+qwen,Josh Jacobs,doc-29-chunk-000
+qwen,Josh Jacobs,doc-29-chunk-001
+qwen,Josh Jacobs,doc-29-chunk-002
+qwen,Rachaad White,doc-03-chunk-002
+qwen,Rachaad White,doc-13-chunk-000
+qwen,Rachaad White,doc-13-chunk-001
+qwen,Rachaad White,doc-19-chunk-000
+qwen,Rachaad White,doc-42-chunk-004
+qwen,Joe Mixon,doc-03-chunk-002
+qwen,Joe Mixon,doc-42-chunk-006
+qwen,Javonte Williams,doc-03-chunk-002
+qwen,Javonte Williams,doc-05-chunk-001
+qwen,Jaylen Warren,doc-03-chunk-002
+qwen,Jaylen Warren,doc-42-chunk-003
+qwen,Jaylen Warren,doc-42-chunk-004
+qwen,Alexander Mattison,doc-03-chunk-002
+qwen,Alexander Mattison,doc-05-chunk-001
+qwen,Alexander Mattison,doc-05-chunk-002
+qwen,Alexander Mattison,doc-20-chunk-000
+qwen,Najee Harris,doc-03-chunk-002
+qwen,Najee Harris,doc-42-chunk-003
+qwen,Tyler Allgeier,doc-03-chunk-002
+qwen,Tyler Allgeier,doc-42-chunk-003
+qwen,Devin Singletary,doc-03-chunk-002
+qwen,Devin Singletary,doc-42-chunk-001
+qwen,Royce Freeman,doc-03-chunk-002
+qwen,Royce Freeman,doc-42-chunk-005
+qwen,Ty Chandler,doc-03-chunk-002
+qwen,Ty Chandler,doc-05-chunk-000
+qwen,Ty Chandler,doc-05-chunk-002
+qwen,Ty Chandler,doc-20-chunk-001
+qwen,Khalil Herbert,doc-03-chunk-002
+qwen,Khalil Herbert,doc-14-chunk-003
+qwen,Samaje Perine,doc-03-chunk-002
+qwen,Samaje Perine,doc-05-chunk-000
+qwen,Dolphins,doc-03-chunk-002
+qwen,Dolphins,doc-15-chunk-000
+qwen,Dolphins,doc-15-chunk-001
+qwen,Dolphins,doc-15-chunk-002
+qwen,Dolphins,doc-28-chunk-000
+qwen,Dolphins,doc-28-chunk-001
+qwen,Dolphins,doc-41-chunk-000
+qwen,Dolphins,doc-42-chunk-004
+qwen,Titans,doc-03-chunk-002
+qwen,Titans,doc-42-chunk-003
+qwen,Jets,doc-03-chunk-002
+qwen,Jets,doc-13-chunk-001
+qwen,Jets,doc-28-chunk-001
+qwen,Lions,doc-03-chunk-002
+qwen,Lions,doc-29-chunk-001
+qwen,Lions,doc-29-chunk-002
+qwen,Lions,doc-41-chunk-000
+qwen,Bears,doc-03-chunk-002
+qwen,Bears,doc-14-chunk-001
+qwen,Saints,doc-03-chunk-002
+qwen,Saints,doc-14-chunk-000
+qwen,Saints,doc-28-chunk-001
+qwen,Panthers,doc-03-chunk-002
+qwen,Panthers,doc-28-chunk-000
+qwen,Panthers,doc-28-chunk-001
+qwen,Giants,doc-03-chunk-002
+qwen,Giants,doc-04-chunk-000
+qwen,Giants,doc-04-chunk-001
+qwen,Giants,doc-28-chunk-000
+qwen,Giants,doc-28-chunk-001
+qwen,Giants,doc-41-chunk-000
+qwen,Giants,doc-42-chunk-003
+qwen,Packers,doc-03-chunk-002
+qwen,Packers,doc-14-chunk-000
+qwen,Packers,doc-21-chunk-001
+qwen,Cowboys,doc-03-chunk-002
+qwen,Cowboys,doc-28-chunk-001
+qwen,Cowboys,doc-41-chunk-000
+qwen,Cowboys,doc-42-chunk-003
+qwen,Falcons,doc-03-chunk-002
+qwen,Falcons,doc-28-chunk-001
+qwen,Raiders,doc-03-chunk-002
+qwen,Raiders,doc-28-chunk-000
+qwen,Raiders,doc-28-chunk-001
+qwen,Raiders,doc-29-chunk-001
+qwen,Raiders,doc-29-chunk-002
+qwen,Steelers,doc-03-chunk-002
+qwen,Steelers,doc-42-chunk-004
+qwen,Steelers,doc-42-chunk-006
+qwen,Steelers,doc-42-chunk-003
+qwen,Patriots,doc-03-chunk-002
+qwen,Patriots,doc-28-chunk-000
+qwen,Patriots,doc-28-chunk-001
+qwen,Bills,doc-03-chunk-002
+qwen,Bills,doc-28-chunk-001
+qwen,Chiefs,doc-03-chunk-002
+qwen,Chiefs,doc-13-chunk-001
+qwen,Chiefs,doc-28-chunk-000
+qwen,Chiefs,doc-28-chunk-001
+qwen,Chiefs,doc-42-chunk-006
+qwen,Colts,doc-03-chunk-002
+qwen,Colts,doc-28-chunk-000
+qwen,Colts,doc-28-chunk-001
+qwen,Colts,doc-42-chunk-003
+qwen,Broncos,doc-03-chunk-002
+qwen,Broncos,doc-05-chunk-000
+qwen,Broncos,doc-05-chunk-002
+qwen,Ravens,doc-03-chunk-002
+qwen,Ravens,doc-13-chunk-000
+qwen,Ravens,doc-28-chunk-000
+qwen,Ravens,doc-41-chunk-000
+qwen,Ravens,doc-42-chunk-004
+qwen,49ers,doc-03-chunk-002
+qwen,49ers,doc-13-chunk-001
+qwen,49ers,doc-42-chunk-006
+qwen,Buccaneers,doc-03-chunk-002
+qwen,Buccaneers,doc-13-chunk-001
+qwen,Buccaneers,doc-19-chunk-001
+qwen,Bengals,doc-03-chunk-002
+qwen,Bengals,doc-28-chunk-001
+qwen,Bengals,doc-41-chunk-000
+qwen,Eagles,doc-03-chunk-002
+qwen,Eagles,doc-15-chunk-000
+qwen,Eagles,doc-15-chunk-001
+qwen,Eagles,doc-15-chunk-002
+qwen,Eagles,doc-28-chunk-001
+qwen,Eagles,doc-42-chunk-006
+qwen,Seahawks,doc-03-chunk-002
+qwen,Seahawks,doc-28-chunk-000
+qwen,Vikings,doc-03-chunk-002
+qwen,Vikings,doc-05-chunk-000
+qwen,Vikings,doc-05-chunk-002
+qwen,Vikings,doc-14-chunk-001
+qwen,Vikings,doc-20-chunk-001
+qwen,Vikings,doc-21-chunk-001
+qwen,Vikings,doc-28-chunk-001
+qwen,Vikings,doc-41-chunk-000
+qwen,Shohei Ohtani,doc-04-chunk-000
+qwen,Shohei Ohtani,doc-04-chunk-002
+qwen,Shohei Ohtani,doc-04-chunk-003
+qwen,Shohei Ohtani,doc-04-chunk-004
+qwen,Shohei Ohtani,doc-27-chunk-000
+qwen,Arizona Diamondbacks,doc-04-chunk-000
+qwen,Arizona Diamondbacks,doc-31-chunk-000
+qwen,Arizona Diamondbacks,doc-43-chunk-000
+qwen,San Diego Padres,doc-04-chunk-000
+qwen,San Diego Padres,doc-04-chunk-003
+qwen,San Diego Padres,doc-04-chunk-004
+qwen,San Diego Padres,doc-27-chunk-000
+qwen,San Diego Padres,doc-27-chunk-001
+qwen,Los Angeles Angels,doc-04-chunk-000
+qwen,Los Angeles Angels,doc-27-chunk-000
+qwen,ESPN,doc-04-chunk-000
+qwen,ESPN,doc-04-chunk-001
+qwen,ESPN,doc-04-chunk-002
+qwen,ESPN,doc-14-chunk-000
+qwen,ESPN,doc-14-chunk-001
+qwen,ESPN,doc-14-chunk-002
+qwen,ESPN,doc-14-chunk-003
+qwen,ESPN,doc-29-chunk-003
+qwen,The Athletic,doc-04-chunk-000
+qwen,The Athletic,doc-04-chunk-001
+qwen,The Athletic,doc-04-chunk-002
+qwen,The Athletic,doc-39-chunk-000
+qwen,Detroit,doc-04-chunk-000
+qwen,Detroit,doc-28-chunk-000
+qwen,Detroit,doc-29-chunk-002
+qwen,Baltimore,doc-04-chunk-000
+qwen,Baltimore,doc-13-chunk-000
+qwen,Baltimore,doc-41-chunk-002
+qwen,Free Agency,doc-04-chunk-000
+qwen,Free Agency,doc-46-chunk-000
+qwen,Ken Rosenthal,doc-04-chunk-001
+qwen,Ken Rosenthal,doc-04-chunk-002
+qwen,Ken Rosenthal,doc-31-chunk-003
+qwen,2024 season,doc-04-chunk-001
+qwen,2024 season,doc-34-chunk-001
+qwen,Houston Astros,doc-04-chunk-001
+qwen,Houston Astros,doc-27-chunk-000
+qwen,Texas Rangers,doc-04-chunk-001
+qwen,Texas Rangers,doc-31-chunk-000
+qwen,Texas Rangers,doc-43-chunk-000
+qwen,Milwaukee Brewers,doc-04-chunk-001
+qwen,Milwaukee Brewers,doc-04-chunk-004
+qwen,Milwaukee Brewers,doc-27-chunk-001
+qwen,San Francisco Giants,doc-04-chunk-003
+qwen,San Francisco Giants,doc-04-chunk-004
+qwen,San Francisco Giants,doc-27-chunk-001
+qwen,Cleveland Guardians,doc-04-chunk-004
+qwen,Cleveland Guardians,doc-27-chunk-000
+qwen,Sunday Night Football,doc-05-chunk-000
+qwen,Sunday Night Football,doc-05-chunk-002
+qwen,Sunday Night Football,doc-15-chunk-000
+qwen,Sunday Night Football,doc-15-chunk-003
+qwen,Joshua Dobbs,doc-05-chunk-000
+qwen,Joshua Dobbs,doc-05-chunk-001
+qwen,Joshua Dobbs,doc-05-chunk-002
+qwen,Joshua Dobbs,doc-14-chunk-000
+qwen,Joshua Dobbs,doc-14-chunk-003
+qwen,Russell Wilson,doc-05-chunk-000
+qwen,Russell Wilson,doc-05-chunk-001
+qwen,Russell Wilson,doc-05-chunk-002
+qwen,Russell Wilson,doc-28-chunk-001
+qwen,Russell Wilson,doc-41-chunk-003
+qwen,Russell Wilson,doc-42-chunk-001
+qwen,Courtland Sutton,doc-05-chunk-000
+qwen,Courtland Sutton,doc-05-chunk-002
+qwen,Courtland Sutton,doc-42-chunk-000
+qwen,Courtland Sutton,doc-42-chunk-001
+qwen,Greg Joseph,doc-05-chunk-000
+qwen,Greg Joseph,doc-05-chunk-001
+qwen,Greg Joseph,doc-05-chunk-002
+qwen,Greg Joseph,doc-14-chunk-002
+qwen,Kevin O'Connell,doc-05-chunk-000
+qwen,Kevin O'Connell,doc-14-chunk-000
+qwen,The Sporting News,doc-05-chunk-000
+qwen,The Sporting News,doc-07-chunk-000
+qwen,The Sporting News,doc-15-chunk-000
+qwen,The Sporting News,doc-25-chunk-000
+qwen,The Sporting News,doc-29-chunk-000
+qwen,The Sporting News,doc-31-chunk-000
+qwen,The Sporting News,doc-31-chunk-001
+qwen,The Sporting News,doc-37-chunk-000
+qwen,Final Score,doc-05-chunk-000
+qwen,Final Score,doc-14-chunk-000
+qwen,Final Score,doc-25-chunk-000
+qwen,Final Score,doc-29-chunk-000
+qwen,Field goal,doc-05-chunk-000
+qwen,Field goal,doc-05-chunk-002
+qwen,Field goal,doc-41-chunk-002
+qwen,Sean Payton,doc-05-chunk-001
+qwen,Sean Payton,doc-41-chunk-003
+qwen,Minnesota Vikings,doc-05-chunk-001
+qwen,Minnesota Vikings,doc-14-chunk-000
+qwen,Minnesota Vikings,doc-14-chunk-001
+qwen,Minnesota Vikings,doc-14-chunk-002
+qwen,Minnesota Vikings,doc-14-chunk-003
+qwen,Minnesota Vikings,doc-20-chunk-000
+qwen,Minnesota Vikings,doc-41-chunk-003
+qwen,Minnesota Vikings,doc-41-chunk-004
+qwen,Field Goal,doc-05-chunk-001
+qwen,Field Goal,doc-11-chunk-000
+qwen,Field Goal,doc-11-chunk-001
+qwen,Field Goal,doc-11-chunk-002
+qwen,Field Goal,doc-11-chunk-003
+qwen,Field Goal,doc-11-chunk-004
+qwen,Field Goal,doc-14-chunk-000
+qwen,Field Goal,doc-14-chunk-001
+qwen,Field Goal,doc-14-chunk-002
+qwen,Field Goal,doc-15-chunk-002
+qwen,Field Goal,doc-21-chunk-000
+qwen,Field Goal,doc-29-chunk-000
+qwen,Field Goal,doc-29-chunk-002
+qwen,Field Goal,doc-48-chunk-000
+qwen,Field Goal,doc-48-chunk-001
+qwen,Interception,doc-05-chunk-001
+qwen,Interception,doc-11-chunk-003
+qwen,Interception,doc-14-chunk-001
+qwen,Interception,doc-14-chunk-002
+qwen,Interception,doc-20-chunk-000
+qwen,Interception,doc-21-chunk-000
+qwen,Interception,doc-29-chunk-002
+qwen,Interception,doc-48-chunk-000
+qwen,Fumble,doc-05-chunk-001
+qwen,Fumble,doc-05-chunk-002
+qwen,Fumble,doc-14-chunk-001
+qwen,Fumble,doc-15-chunk-002
+qwen,Fumble,doc-29-chunk-001
+qwen,Fumble,doc-29-chunk-002
+qwen,Touchdown,doc-05-chunk-001
+qwen,Touchdown,doc-05-chunk-002
+qwen,Touchdown,doc-11-chunk-001
+qwen,Touchdown,doc-11-chunk-002
+qwen,Touchdown,doc-11-chunk-003
+qwen,Touchdown,doc-11-chunk-004
+qwen,Touchdown,doc-14-chunk-000
+qwen,Touchdown,doc-14-chunk-001
+qwen,Touchdown,doc-15-chunk-001
+qwen,Touchdown,doc-15-chunk-002
+qwen,Touchdown,doc-29-chunk-001
+qwen,Touchdown,doc-48-chunk-001
+qwen,Fourth Quarter,doc-05-chunk-001
+qwen,Fourth Quarter,doc-11-chunk-000
+qwen,Fourth Quarter,doc-11-chunk-001
+qwen,Fourth Quarter,doc-11-chunk-002
+qwen,Fourth Quarter,doc-14-chunk-000
+qwen,Fourth Quarter,doc-21-chunk-000
+qwen,First Half,doc-05-chunk-001
+qwen,First Half,doc-11-chunk-002
+qwen,First Half,doc-11-chunk-003
+qwen,First Half,doc-25-chunk-000
+qwen,First Half,doc-29-chunk-001
+qwen,First Half,doc-37-chunk-001
+qwen,Second Half,doc-05-chunk-001
+qwen,Second Half,doc-11-chunk-002
+qwen,Second Half,doc-25-chunk-000
+qwen,Second Half,doc-35-chunk-001
+qwen,Second Half,doc-37-chunk-001
+qwen,Minnesota,doc-05-chunk-001
+qwen,Minnesota,doc-05-chunk-002
+qwen,Minnesota,doc-14-chunk-001
+qwen,Minnesota,doc-14-chunk-003
+qwen,Punt,doc-05-chunk-001
+qwen,Punt,doc-05-chunk-002
+qwen,Punt,doc-11-chunk-001
+qwen,Punt,doc-11-chunk-002
+qwen,Punt,doc-11-chunk-003
+qwen,Punt,doc-11-chunk-004
+qwen,Punt,doc-15-chunk-001
+qwen,Punt,doc-15-chunk-002
+qwen,Punt,doc-29-chunk-001
+qwen,Sack,doc-05-chunk-001
+qwen,Sack,doc-11-chunk-000
+qwen,Sack,doc-11-chunk-001
+qwen,Sack,doc-11-chunk-002
+qwen,Sack,doc-14-chunk-002
+qwen,Sack,doc-15-chunk-001
+qwen,Sack,doc-42-chunk-002
+qwen,Holding Penalty,doc-05-chunk-001
+qwen,Holding Penalty,doc-11-chunk-003
+qwen,Holding Penalty,doc-15-chunk-001
+qwen,Timeout,doc-05-chunk-001
+qwen,Timeout,doc-11-chunk-001
+qwen,Timeout,doc-11-chunk-002
+qwen,Timeout,doc-41-chunk-003
+qwen,Brandon Powell,doc-05-chunk-002
+qwen,Brandon Powell,doc-14-chunk-002
+qwen,Justin Jefferson,doc-05-chunk-002
+qwen,Justin Jefferson,doc-14-chunk-003
+qwen,Justin Jefferson,doc-41-chunk-004
+qwen,NBC,doc-05-chunk-002
+qwen,NBC,doc-11-chunk-004
+qwen,NBC,doc-11-chunk-005
+qwen,NBC,doc-15-chunk-001
+qwen,NBC,doc-15-chunk-002
+qwen,NBC,doc-15-chunk-003
+qwen,NBC,doc-29-chunk-003
+qwen,Fubo,doc-05-chunk-002
+qwen,Fubo,doc-11-chunk-000
+qwen,Fubo,doc-11-chunk-005
+qwen,Fubo,doc-14-chunk-003
+qwen,Fubo,doc-15-chunk-003
+qwen,Fubo,doc-25-chunk-004
+qwen,Fubo,doc-29-chunk-003
+qwen,Fubo,doc-31-chunk-000
+qwen,Fubo,doc-31-chunk-003
+qwen,Fubo,doc-33-chunk-000
+qwen,Fubo,doc-35-chunk-002
+qwen,DAZN,doc-05-chunk-002
+qwen,DAZN,doc-14-chunk-003
+qwen,DAZN,doc-15-chunk-003
+qwen,DAZN,doc-29-chunk-003
+qwen,Mike Tirico,doc-05-chunk-002
+qwen,Mike Tirico,doc-15-chunk-003
+qwen,Cris Collinsworth,doc-05-chunk-002
+qwen,Cris Collinsworth,doc-15-chunk-003
+qwen,Melissa Stark,doc-05-chunk-002
+qwen,Melissa Stark,doc-15-chunk-003
+qwen,Eddie Jones,doc-06-chunk-000
+qwen,Eddie Jones,doc-06-chunk-001
+qwen,Eddie Jones,doc-08-chunk-001
+qwen,Eddie Jones,doc-10-chunk-000
+qwen,Wallabies,doc-06-chunk-000
+qwen,Wallabies,doc-06-chunk-001
+qwen,Wallabies,doc-10-chunk-000
+qwen,Fiji,doc-06-chunk-000
+qwen,Fiji,doc-08-chunk-000
+qwen,Fiji,doc-08-chunk-001
+qwen,Rugby World Cup,doc-06-chunk-000
+qwen,Rugby World Cup,doc-08-chunk-000
+qwen,Rugby World Cup,doc-22-chunk-000
+qwen,Stan Sport,doc-06-chunk-000
+qwen,Stan Sport,doc-08-chunk-000
+qwen,Stan Sport,doc-10-chunk-001
+qwen,Bonus Point,doc-06-chunk-000
+qwen,Bonus Point,doc-30-chunk-000
+qwen,Rugby,doc-06-chunk-001
+qwen,Rugby,doc-22-chunk-001
+qwen,France,doc-06-chunk-001
+qwen,France,doc-08-chunk-000
+qwen,France,doc-08-chunk-001
+qwen,France,doc-30-chunk-000
+qwen,France,doc-33-chunk-000
+qwen,Team,doc-06-chunk-001
+qwen,Team,doc-16-chunk-001
+qwen,Team,doc-36-chunk-001
+qwen,Stephen Eustaquio,doc-07-chunk-000
+qwen,Stephen Eustaquio,doc-07-chunk-001
+qwen,Stephen Eustaquio,doc-35-chunk-000
+qwen,Shamar Nicholson,doc-07-chunk-000
+qwen,Shamar Nicholson,doc-07-chunk-001
+qwen,Shamar Nicholson,doc-35-chunk-000
+qwen,Shamar Nicholson,doc-35-chunk-001
+qwen,Jonathan David,doc-07-chunk-000
+qwen,Jonathan David,doc-07-chunk-002
+qwen,Jonathan David,doc-35-chunk-002
+qwen,Cyle Larin,doc-07-chunk-000
+qwen,Cyle Larin,doc-35-chunk-000
+qwen,Cyle Larin,doc-35-chunk-001
+qwen,Leon Bailey,doc-07-chunk-000
+qwen,Leon Bailey,doc-07-chunk-001
+qwen,Leon Bailey,doc-07-chunk-002
+qwen,Leon Bailey,doc-07-chunk-003
+qwen,Leon Bailey,doc-35-chunk-002
+qwen,Steven Vitoria,doc-07-chunk-000
+qwen,Steven Vitoria,doc-35-chunk-002
+qwen,Alphonso Davies,doc-07-chunk-000
+qwen,Alphonso Davies,doc-07-chunk-001
+qwen,Alphonso Davies,doc-07-chunk-002
+qwen,Alphonso Davies,doc-35-chunk-000
+qwen,Alphonso Davies,doc-35-chunk-001
+qwen,Alphonso Davies,doc-35-chunk-002
+qwen,CONCACAF Nations League,doc-07-chunk-000
+qwen,CONCACAF Nations League,doc-07-chunk-004
+qwen,CONCACAF Nations League,doc-07-chunk-005
+qwen,CONCACAF Nations League,doc-35-chunk-000
+qwen,CONCACAF Nations League,doc-35-chunk-002
+qwen,Copa America 2024,doc-07-chunk-000
+qwen,Copa America 2024,doc-07-chunk-001
+qwen,Copa America 2024,doc-35-chunk-000
+qwen,USA,doc-07-chunk-000
+qwen,USA,doc-08-chunk-000
+qwen,USA,doc-33-chunk-000
+qwen,Trinidad and Tobago,doc-07-chunk-000
+qwen,Trinidad and Tobago,doc-35-chunk-000
+qwen,Starting lineups,doc-07-chunk-000
+qwen,Starting lineups,doc-35-chunk-000
+qwen,Score,doc-07-chunk-000
+qwen,Score,doc-35-chunk-000
+qwen,Score,doc-43-chunk-001
+qwen,Hamstring injury,doc-07-chunk-000
+qwen,Hamstring injury,doc-20-chunk-000
+qwen,Hamstring injury,doc-32-chunk-000
+qwen,Canada,doc-07-chunk-001
+qwen,Canada,doc-07-chunk-002
+qwen,Canada,doc-07-chunk-003
+qwen,Canada,doc-07-chunk-005
+qwen,Canada,doc-07-chunk-000
+qwen,Canada,doc-07-chunk-004
+qwen,Canada,doc-08-chunk-000
+qwen,Canada,doc-33-chunk-000
+qwen,Canada,doc-35-chunk-000
+qwen,Canada,doc-35-chunk-001
+qwen,Canada,doc-35-chunk-002
+qwen,Jamaica,doc-07-chunk-001
+qwen,Jamaica,doc-07-chunk-002
+qwen,Jamaica,doc-07-chunk-003
+qwen,Jamaica,doc-07-chunk-004
+qwen,Jamaica,doc-07-chunk-005
+qwen,Jamaica,doc-07-chunk-000
+qwen,Jamaica,doc-35-chunk-000
+qwen,Jamaica,doc-35-chunk-001
+qwen,Jamaica,doc-35-chunk-002
+qwen,Andre Blake,doc-07-chunk-001
+qwen,Andre Blake,doc-07-chunk-002
+qwen,Andre Blake,doc-35-chunk-000
+qwen,Andre Blake,doc-35-chunk-001
+qwen,Andre Blake,doc-35-chunk-002
+qwen,Goal,doc-07-chunk-001
+qwen,Goal,doc-07-chunk-002
+qwen,Goal,doc-12-chunk-000
+qwen,Goal,doc-12-chunk-001
+qwen,Goal,doc-25-chunk-000
+qwen,Goal,doc-25-chunk-001
+qwen,Goal,doc-32-chunk-000
+qwen,Goal,doc-35-chunk-001
+qwen,Goal,doc-37-chunk-000
+qwen,Goal,doc-37-chunk-001
+qwen,Substitution,doc-07-chunk-001
+qwen,Substitution,doc-25-chunk-000
+qwen,Substitution,doc-25-chunk-001
+qwen,Substitution,doc-26-chunk-000
+qwen,Substitution,doc-37-chunk-000
+qwen,Penalty area,doc-07-chunk-001
+qwen,Penalty area,doc-37-chunk-002
+qwen,Halftime,doc-07-chunk-001
+qwen,Halftime,doc-25-chunk-001
+qwen,Halftime,doc-35-chunk-001
+qwen,Trivante Stewart,doc-07-chunk-002
+qwen,Trivante Stewart,doc-35-chunk-002
+qwen,Ismael Kone,doc-07-chunk-002
+qwen,Ismael Kone,doc-35-chunk-000
+qwen,Ismael Kone,doc-35-chunk-001
+qwen,Michail Antonio,doc-07-chunk-002
+qwen,Michail Antonio,doc-35-chunk-002
+qwen,Corner,doc-07-chunk-002
+qwen,Corner,doc-12-chunk-000
+qwen,Corner,doc-12-chunk-001
+qwen,Corner,doc-37-chunk-002
+qwen,Penalty Area,doc-07-chunk-002
+qwen,Penalty Area,doc-25-chunk-000
+qwen,Social Media Post,doc-07-chunk-002
+qwen,Social Media Post,doc-07-chunk-003
+qwen,Social Media Post,doc-15-chunk-001
+qwen,Cross,doc-07-chunk-002
+qwen,Cross,doc-12-chunk-000
+qwen,Cross,doc-35-chunk-001
+qwen,Offside,doc-07-chunk-002
+qwen,Offside,doc-07-chunk-003
+qwen,Offside,doc-35-chunk-001
+qwen,Tackle,doc-07-chunk-002
+qwen,Tackle,doc-22-chunk-001
+qwen,Tackle,doc-48-chunk-000
+qwen,Lineup,doc-07-chunk-003
+qwen,Lineup,doc-07-chunk-004
+qwen,Lineup,doc-25-chunk-003
+qwen,FIFA World Cup,doc-07-chunk-004
+qwen,FIFA World Cup,doc-07-chunk-005
+qwen,FIFA World Cup,doc-37-chunk-003
+qwen,Rain,doc-07-chunk-004
+qwen,Rain,doc-25-chunk-002
+qwen,Kickoff,doc-07-chunk-004
+qwen,Kickoff,doc-11-chunk-004
+qwen,Kickoff,doc-25-chunk-000
+qwen,Kickoff,doc-35-chunk-000
+qwen,Kickoff,doc-37-chunk-001
+qwen,Kickoff,doc-37-chunk-002
+qwen,Kickoff,doc-41-chunk-002
+qwen,OneSoccer,doc-07-chunk-004
+qwen,OneSoccer,doc-07-chunk-005
+qwen,OneSoccer,doc-35-chunk-002
+qwen,Cory Burke,doc-07-chunk-005
+qwen,Cory Burke,doc-35-chunk-002
+qwen,Borjan,doc-07-chunk-005
+qwen,Borjan,doc-35-chunk-001
+qwen,Borjan,doc-35-chunk-002
+qwen,Laryea,doc-07-chunk-005
+qwen,Laryea,doc-35-chunk-000
+qwen,Buchanan,doc-07-chunk-005
+qwen,Buchanan,doc-35-chunk-002
+qwen,Larin,doc-07-chunk-005
+qwen,Larin,doc-35-chunk-002
+qwen,David,doc-07-chunk-005
+qwen,David,doc-35-chunk-000
+qwen,David,doc-35-chunk-001
+qwen,Blake,doc-07-chunk-005
+qwen,Blake,doc-35-chunk-000
+qwen,Leigh,doc-07-chunk-005
+qwen,Leigh,doc-35-chunk-000
+qwen,Leigh,doc-35-chunk-002
+qwen,Pinnock,doc-07-chunk-005
+qwen,Pinnock,doc-35-chunk-000
+qwen,Pinnock,doc-35-chunk-002
+qwen,Bernard,doc-07-chunk-005
+qwen,Bernard,doc-35-chunk-000
+qwen,Bernard,doc-35-chunk-002
+qwen,Lembikisa,doc-07-chunk-005
+qwen,Lembikisa,doc-35-chunk-000
+qwen,Lembikisa,doc-35-chunk-002
+qwen,Latibeaudiere,doc-07-chunk-005
+qwen,Latibeaudiere,doc-35-chunk-000
+qwen,Latibeaudiere,doc-35-chunk-002
+qwen,Johnson,doc-07-chunk-005
+qwen,Johnson,doc-14-chunk-001
+qwen,Johnson,doc-35-chunk-000
+qwen,Johnson,doc-35-chunk-002
+qwen,Bailey,doc-07-chunk-005
+qwen,Bailey,doc-35-chunk-000
+qwen,Nicholson,doc-07-chunk-005
+qwen,Nicholson,doc-35-chunk-002
+qwen,Paramount+,doc-07-chunk-005
+qwen,Paramount+,doc-35-chunk-002
+qwen,Social media post,doc-07-chunk-005
+qwen,Social media post,doc-37-chunk-002
+qwen,affected,doc-07-chunk-000
+qwen,affected,doc-15-chunk-000
+qwen,has,doc-07-chunk-001
+qwen,has,doc-24-chunk-000
+qwen,has,doc-25-chunk-001
+qwen,scores,doc-07-chunk-001
+qwen,scores,doc-08-chunk-001
+qwen,scores,doc-25-chunk-001
+qwen,is scored by,doc-07-chunk-001
+qwen,is scored by,doc-29-chunk-002
+qwen,is scored by,doc-35-chunk-001
+qwen,is scored by,doc-37-chunk-001
+qwen,plays for,doc-07-chunk-003
+qwen,plays for,doc-15-chunk-000
+qwen,plays for,doc-42-chunk-004
+qwen,plays for,doc-44-chunk-001
+qwen,hosts,doc-07-chunk-003
+qwen,hosts,doc-35-chunk-002
+qwen,hosts,doc-37-chunk-001
+qwen,affect,doc-07-chunk-003
+qwen,affect,doc-42-chunk-004
+qwen,involves,doc-07-chunk-003
+qwen,involves,doc-31-chunk-002
+qwen,involves,doc-37-chunk-001
+qwen,involves,doc-43-chunk-001
+qwen,emphasized,doc-07-chunk-005
+qwen,emphasized,doc-32-chunk-001
+qwen,Stade de France,doc-08-chunk-000
+qwen,Stade de France,doc-08-chunk-001
+qwen,Stade de France,doc-22-chunk-000
+qwen,Peacock,doc-08-chunk-000
+qwen,Peacock,doc-11-chunk-004
+qwen,Peacock,doc-11-chunk-005
+qwen,Peacock,doc-15-chunk-003
+qwen,All Blacks,doc-08-chunk-000
+qwen,All Blacks,doc-08-chunk-001
+qwen,All Blacks,doc-22-chunk-000
+qwen,All Blacks,doc-22-chunk-001
+qwen,All Blacks,doc-30-chunk-000
+qwen,Ireland,doc-08-chunk-000
+qwen,Ireland,doc-22-chunk-000
+qwen,Ireland,doc-22-chunk-001
+qwen,Ireland,doc-30-chunk-000
+qwen,Ireland,doc-30-chunk-001
+qwen,Argentina,doc-08-chunk-000
+qwen,Argentina,doc-08-chunk-001
+qwen,Argentina,doc-22-chunk-000
+qwen,Argentina,doc-33-chunk-000
+qwen,Argentina,doc-33-chunk-001
+qwen,Scotland,doc-08-chunk-000
+qwen,Scotland,doc-30-chunk-000
+qwen,Scotland,doc-30-chunk-001
+qwen,Scotland,doc-44-chunk-001
+qwen,Singapore,doc-08-chunk-000
+qwen,Singapore,doc-33-chunk-000
+qwen,Malaysia,doc-08-chunk-000
+qwen,Malaysia,doc-33-chunk-000
+qwen,Hong Kong,doc-08-chunk-000
+qwen,Hong Kong,doc-33-chunk-000
+qwen,replaces,doc-08-chunk-001
+qwen,replaces,doc-35-chunk-002
+qwen,beats,doc-08-chunk-001
+qwen,beats,doc-24-chunk-000
+qwen,includes,doc-08-chunk-001
+qwen,includes,doc-29-chunk-002
+qwen,includes,doc-33-chunk-001
+qwen,includes,doc-37-chunk-001
+qwen,includes,doc-37-chunk-004
+qwen,includes,doc-43-chunk-001
+qwen,includes,doc-44-chunk-000
+qwen,Patrick Mahomes,doc-09-chunk-000
+qwen,Patrick Mahomes,doc-28-chunk-001
+qwen,Patrick Mahomes,doc-41-chunk-000
+qwen,Patrick Mahomes,doc-42-chunk-001
+qwen,Patrick Mahomes,doc-42-chunk-006
+qwen,Maxx Crosby,doc-09-chunk-000
+qwen,Maxx Crosby,doc-29-chunk-001
+qwen,Maxx Crosby,doc-29-chunk-002
+qwen,Aidan O'Connell,doc-09-chunk-000
+qwen,Aidan O'Connell,doc-28-chunk-001
+qwen,Aidan O'Connell,doc-29-chunk-003
+qwen,Travis Kelce,doc-09-chunk-000
+qwen,Travis Kelce,doc-41-chunk-000
+qwen,Travis Kelce,doc-42-chunk-006
+qwen,Jalen Hurts,doc-09-chunk-000
+qwen,Jalen Hurts,doc-15-chunk-000
+qwen,Jalen Hurts,doc-15-chunk-002
+qwen,Jalen Hurts,doc-41-chunk-000
+qwen,Jalen Hurts,doc-42-chunk-006
+qwen,Brock Purdy,doc-09-chunk-000
+qwen,Brock Purdy,doc-41-chunk-000
+qwen,Brock Purdy,doc-42-chunk-006
+qwen,Las Vegas Raiders,doc-09-chunk-000
+qwen,Las Vegas Raiders,doc-29-chunk-000
+qwen,Las Vegas Raiders,doc-29-chunk-003
+qwen,Las Vegas Raiders,doc-41-chunk-001
+qwen,New York Giants,doc-09-chunk-000
+qwen,New York Giants,doc-13-chunk-001
+qwen,New York Giants,doc-20-chunk-000
+qwen,New York Giants,doc-41-chunk-003
+qwen,Passing Yards,doc-09-chunk-000
+qwen,Passing Yards,doc-14-chunk-002
+qwen,Passing Yards,doc-42-chunk-005
+qwen,Rushing Yards,doc-09-chunk-000
+qwen,Rushing Yards,doc-09-chunk-001
+qwen,Rushing Yards,doc-42-chunk-005
+qwen,Sacks,doc-09-chunk-000
+qwen,Sacks,doc-42-chunk-002
+qwen,Sacks,doc-42-chunk-003
+qwen,Rushing Defense,doc-09-chunk-000
+qwen,Rushing Defense,doc-34-chunk-000
+qwen,Passer Rating,doc-09-chunk-000
+qwen,Passer Rating,doc-19-chunk-001
+qwen,Tush Push,doc-09-chunk-000
+qwen,Tush Push,doc-41-chunk-000
+qwen,Lincoln Financial Field,doc-09-chunk-000
+qwen,Lincoln Financial Field,doc-15-chunk-002
+qwen,Lincoln Financial Field,doc-15-chunk-003
+qwen,NBA,doc-09-chunk-000
+qwen,NBA,doc-17-chunk-000
+qwen,NFL,doc-09-chunk-000
+qwen,NFL,doc-09-chunk-001
+qwen,NFL,doc-14-chunk-000
+qwen,NFL,doc-15-chunk-000
+qwen,NFL,doc-15-chunk-001
+qwen,NFL,doc-15-chunk-002
+qwen,NFL,doc-19-chunk-001
+qwen,NFL,doc-20-chunk-000
+qwen,NFL,doc-21-chunk-000
+qwen,NFL,doc-28-chunk-000
+qwen,NFL,doc-29-chunk-002
+qwen,NFL,doc-40-chunk-000
+qwen,NFL,doc-41-chunk-000
+qwen,NFL,doc-41-chunk-004
+qwen,Mark Andrews,doc-09-chunk-001
+qwen,Mark Andrews,doc-42-chunk-001
+qwen,has struggled,doc-09-chunk-000
+qwen,has struggled,doc-20-chunk-000
+qwen,leads,doc-09-chunk-000
+qwen,leads,doc-25-chunk-001
+qwen,leads,doc-37-chunk-002
+qwen,will play,doc-09-chunk-000
+qwen,will play,doc-29-chunk-003
+qwen,allows,doc-09-chunk-000
+qwen,allows,doc-42-chunk-005
+qwen,Third Down,doc-11-chunk-000
+qwen,Third Down,doc-14-chunk-001
+qwen,Third Down,doc-14-chunk-002
+qwen,Quarterback,doc-11-chunk-000
+qwen,Quarterback,doc-40-chunk-001
+qwen,Quarterback,doc-42-chunk-004
+qwen,Quarterback,doc-49-chunk-002
+qwen,Washington,doc-11-chunk-001
+qwen,Washington,doc-11-chunk-003
+qwen,Washington,doc-11-chunk-002
+qwen,Washington,doc-34-chunk-000
+qwen,Washington,doc-45-chunk-000
+qwen,First Down,doc-11-chunk-001
+qwen,First Down,doc-11-chunk-002
+qwen,First Down,doc-11-chunk-003
+qwen,First Down,doc-14-chunk-002
+qwen,First Down,doc-29-chunk-001
+qwen,First Down,doc-29-chunk-002
+qwen,Defense,doc-11-chunk-001
+qwen,Defense,doc-11-chunk-002
+qwen,Defense,doc-13-chunk-001
+qwen,Defense,doc-13-chunk-000
+qwen,End Zone,doc-11-chunk-001
+qwen,End Zone,doc-11-chunk-002
+qwen,End Zone,doc-14-chunk-001
+qwen,Pass Interference,doc-11-chunk-002
+qwen,Pass Interference,doc-29-chunk-001
+qwen,Return,doc-11-chunk-002
+qwen,Return,doc-15-chunk-002
+qwen,Pass,doc-11-chunk-002
+qwen,Pass,doc-12-chunk-000
+qwen,Field,doc-11-chunk-002
+qwen,Field,doc-14-chunk-001
+qwen,Field,doc-31-chunk-002
+qwen,Game,doc-11-chunk-002
+qwen,Game,doc-31-chunk-001
+qwen,Game Score,doc-11-chunk-003
+qwen,Game Score,doc-15-chunk-001
+qwen,Time,doc-11-chunk-003
+qwen,Time,doc-37-chunk-004
+qwen,United States,doc-11-chunk-005
+qwen,United States,doc-33-chunk-000
+qwen,United States,doc-35-chunk-000
+qwen,Jon Dahl Tomasson,doc-12-chunk-000
+qwen,Jon Dahl Tomasson,doc-44-chunk-000
+qwen,Darwin Núñez,doc-12-chunk-000
+qwen,Darwin Núñez,doc-38-chunk-000
+qwen,West Ham,doc-12-chunk-000
+qwen,West Ham,doc-35-chunk-002
+qwen,Fulham,doc-12-chunk-000
+qwen,Fulham,doc-23-chunk-000
+qwen,Fulham,doc-35-chunk-000
+qwen,Carabao Cup,doc-12-chunk-000
+qwen,Carabao Cup,doc-23-chunk-000
+qwen,Carabao Cup,doc-23-chunk-001
+qwen,Old Trafford,doc-12-chunk-000
+qwen,Old Trafford,doc-36-chunk-000
+qwen,Anfield,doc-12-chunk-000
+qwen,Anfield,doc-38-chunk-000
+qwen,Save,doc-12-chunk-000
+qwen,Save,doc-25-chunk-001
+qwen,Newcastle,doc-12-chunk-000
+qwen,Newcastle,doc-23-chunk-001
+qwen,Matthew Stafford,doc-13-chunk-000
+qwen,Matthew Stafford,doc-13-chunk-001
+qwen,Matthew Stafford,doc-42-chunk-005
+qwen,Deebo Samuel,doc-13-chunk-000
+qwen,Deebo Samuel,doc-13-chunk-001
+qwen,Deebo Samuel,doc-41-chunk-000
+qwen,Deebo Samuel,doc-42-chunk-006
+qwen,Puka Nacua,doc-13-chunk-000
+qwen,Puka Nacua,doc-13-chunk-001
+qwen,Puka Nacua,doc-42-chunk-005
+qwen,Rashee Rice,doc-13-chunk-000
+qwen,Rashee Rice,doc-13-chunk-001
+qwen,Rashee Rice,doc-28-chunk-001
+qwen,Rashee Rice,doc-42-chunk-000
+qwen,Rashee Rice,doc-42-chunk-001
+qwen,Rashee Rice,doc-42-chunk-006
+qwen,Fantasy Football,doc-13-chunk-000
+qwen,Fantasy Football,doc-13-chunk-001
+qwen,Fantasy Football,doc-42-chunk-000
+qwen,Fantasy Football,doc-42-chunk-001
+qwen,Fantasy Football,doc-42-chunk-003
+qwen,Fantasy Football,doc-42-chunk-005
+qwen,FanDuel,doc-13-chunk-000
+qwen,FanDuel,doc-49-chunk-000
+qwen,FanDuel,doc-49-chunk-001
+qwen,Fantasy Points,doc-13-chunk-000
+qwen,Fantasy Points,doc-42-chunk-001
+qwen,Fantasy Points,doc-42-chunk-003
+qwen,Fantasy Points,doc-42-chunk-005
+qwen,Will Levis,doc-13-chunk-001
+qwen,Will Levis,doc-42-chunk-003
+qwen,Jayden Reed,doc-13-chunk-001
+qwen,Jayden Reed,doc-42-chunk-006
+qwen,Christian Watson,doc-13-chunk-001
+qwen,Christian Watson,doc-20-chunk-000
+qwen,Christian Watson,doc-42-chunk-006
+qwen,Jordan Love,doc-13-chunk-001
+qwen,Jordan Love,doc-42-chunk-006
+qwen,SuperDraft,doc-13-chunk-001
+qwen,SuperDraft,doc-28-chunk-000
+qwen,SuperDraft,doc-28-chunk-001
+qwen,Tyler Conklin,doc-13-chunk-001
+qwen,Tyler Conklin,doc-42-chunk-003
+qwen,Matchup,doc-13-chunk-001
+qwen,Matchup,doc-42-chunk-000
+qwen,Player Performance,doc-13-chunk-000
+qwen,Player Performance,doc-42-chunk-000
+qwen,has_defensive_strength,doc-13-chunk-001
+qwen,has_defensive_strength,doc-42-chunk-003
+qwen,Justin Fields,doc-14-chunk-000
+qwen,Justin Fields,doc-14-chunk-003
+qwen,Justin Fields,doc-21-chunk-000
+qwen,Monday Night Football,doc-14-chunk-000
+qwen,Monday Night Football,doc-14-chunk-003
+qwen,Monday Night Football,doc-29-chunk-000
+qwen,Monday Night Football,doc-29-chunk-003
+qwen,NFLPlus,doc-14-chunk-000
+qwen,NFLPlus,doc-14-chunk-002
+qwen,NFLPlus,doc-15-chunk-002
+qwen,Mattison,doc-14-chunk-001
+qwen,Mattison,doc-20-chunk-001
+qwen,Murphy,doc-14-chunk-001
+qwen,Murphy,doc-25-chunk-004
+qwen,Santos,doc-14-chunk-001
+qwen,Santos,doc-25-chunk-004
+qwen,ABC,doc-14-chunk-001
+qwen,ABC,doc-29-chunk-003
+qwen,Red Zone,doc-14-chunk-001
+qwen,Red Zone,doc-15-chunk-002
+qwen,Red Zone,doc-29-chunk-000
+qwen,Red Zone,doc-29-chunk-001
+qwen,Red Zone,doc-29-chunk-002
+qwen,Red Zone,doc-42-chunk-001
+qwen,Fourth Down,doc-14-chunk-001
+qwen,Fourth Down,doc-15-chunk-001
+qwen,T.J. Hockenson,doc-14-chunk-002
+qwen,T.J. Hockenson,doc-14-chunk-003
+qwen,T.J. Hockenson,doc-41-chunk-004
+qwen,Joe Buck,doc-14-chunk-003
+qwen,Joe Buck,doc-29-chunk-003
+qwen,Troy Aikman,doc-14-chunk-003
+qwen,Troy Aikman,doc-29-chunk-003
+qwen,Lisa Salters,doc-14-chunk-003
+qwen,Lisa Salters,doc-29-chunk-003
+qwen,A.J. Brown,doc-15-chunk-000
+qwen,A.J. Brown,doc-15-chunk-001
+qwen,A.J. Brown,doc-41-chunk-000
+qwen,A.J. Brown,doc-42-chunk-006
+qwen,Jaylen Waddle,doc-15-chunk-000
+qwen,Jaylen Waddle,doc-15-chunk-001
+qwen,Jaylen Waddle,doc-15-chunk-002
+qwen,Jaylen Waddle,doc-42-chunk-004
+qwen,Pick-six,doc-15-chunk-000
+qwen,Pick-six,doc-20-chunk-000
+qwen,Tyreek Hill,doc-15-chunk-001
+qwen,Tyreek Hill,doc-15-chunk-002
+qwen,Tyreek Hill,doc-15-chunk-003
+qwen,Tyreek Hill,doc-28-chunk-001
+qwen,Tyreek Hill,doc-41-chunk-004
+qwen,Tyreek Hill,doc-42-chunk-004
+qwen,Hurts,doc-15-chunk-001
+qwen,Hurts,doc-41-chunk-002
+qwen,DeVonta Smith,doc-15-chunk-001
+qwen,DeVonta Smith,doc-15-chunk-002
+qwen,DeVonta Smith,doc-41-chunk-000
+qwen,DeVonta Smith,doc-42-chunk-006
+qwen,Jaelan Phillips,doc-15-chunk-001
+qwen,Jaelan Phillips,doc-42-chunk-003
+qwen,Dallas Goedert,doc-15-chunk-002
+qwen,Dallas Goedert,doc-41-chunk-000
+qwen,Tua Tagovailoa,doc-15-chunk-002
+qwen,Tua Tagovailoa,doc-15-chunk-003
+qwen,Tua Tagovailoa,doc-41-chunk-001
+qwen,Tua Tagovailoa,doc-42-chunk-004
+qwen,Jake Elliott,doc-15-chunk-002
+qwen,Jake Elliott,doc-41-chunk-003
+qwen,featured,doc-15-chunk-000
+qwen,featured,doc-31-chunk-002
+qwen,ended with,doc-15-chunk-000
+qwen,ended with,doc-31-chunk-002
+qwen,is associated with,doc-15-chunk-001
+qwen,is associated with,doc-35-chunk-001
+qwen,occurs during,doc-15-chunk-001
+qwen,occurs during,doc-35-chunk-001
+qwen,occurs during,doc-37-chunk-002
+qwen,is used to,doc-15-chunk-001
+qwen,is used to,doc-43-chunk-001
+qwen,is made by,doc-15-chunk-001
+qwen,is made by,doc-29-chunk-002
+qwen,Paris,doc-16-chunk-000
+qwen,Paris,doc-22-chunk-001
+qwen,Wembley,doc-16-chunk-000
+qwen,Wembley,doc-44-chunk-000
+qwen,Ella Toone,doc-16-chunk-000
+qwen,Ella Toone,doc-26-chunk-001
+qwen,Chloe Kelly,doc-16-chunk-000
+qwen,Chloe Kelly,doc-26-chunk-001
+qwen,Georgia Stanway,doc-16-chunk-000
+qwen,Georgia Stanway,doc-26-chunk-001
+qwen,Alessia Russo,doc-16-chunk-000
+qwen,Alessia Russo,doc-26-chunk-001
+qwen,Mary Earps,doc-16-chunk-000
+qwen,Mary Earps,doc-26-chunk-001
+qwen,Jess Carter,doc-16-chunk-000
+qwen,Jess Carter,doc-26-chunk-001
+qwen,Esme Morgan,doc-16-chunk-000
+qwen,Esme Morgan,doc-26-chunk-001
+qwen,Alex Greenwood,doc-16-chunk-000
+qwen,Alex Greenwood,doc-26-chunk-000
+qwen,Alex Greenwood,doc-26-chunk-001
+qwen,Sarina Wiegman,doc-16-chunk-000
+qwen,Sarina Wiegman,doc-26-chunk-000
+qwen,Sarina Wiegman,doc-39-chunk-000
+qwen,Kyle Larson,doc-18-chunk-000
+qwen,Kyle Larson,doc-47-chunk-000
+qwen,Cup Series,doc-18-chunk-000
+qwen,Cup Series,doc-47-chunk-000
+qwen,Baker Mayfield,doc-19-chunk-000
+qwen,Baker Mayfield,doc-19-chunk-001
+qwen,Baker Mayfield,doc-42-chunk-004
+qwen,NFC South,doc-19-chunk-000
+qwen,NFC South,doc-20-chunk-000
+qwen,NFC South,doc-20-chunk-001
+qwen,NFC South,doc-40-chunk-000
+qwen,Chris Godwin,doc-19-chunk-000
+qwen,Chris Godwin,doc-42-chunk-004
+qwen,Mike Evans,doc-19-chunk-000
+qwen,Mike Evans,doc-42-chunk-004
+qwen,Kirk Cousins,doc-19-chunk-000
+qwen,Kirk Cousins,doc-41-chunk-004
+qwen,DaRon Bland,doc-20-chunk-000
+qwen,DaRon Bland,doc-42-chunk-000
+qwen,Daniel Jones,doc-20-chunk-000
+qwen,Daniel Jones,doc-28-chunk-001
+qwen,Kyler Murray,doc-20-chunk-000
+qwen,Kyler Murray,doc-42-chunk-003
+qwen,Cooper Kupp,doc-20-chunk-000
+qwen,Cooper Kupp,doc-42-chunk-005
+qwen,Kyle Shanahan,doc-20-chunk-000
+qwen,Kyle Shanahan,doc-41-chunk-000
+qwen,Geno Smith,doc-20-chunk-000
+qwen,Geno Smith,doc-28-chunk-000
+qwen,Geno Smith,doc-42-chunk-000
+qwen,Geno Smith,doc-42-chunk-001
+qwen,Desmond Ridder,doc-20-chunk-000
+qwen,Desmond Ridder,doc-20-chunk-001
+qwen,Desmond Ridder,doc-41-chunk-004
+qwen,Super Bowl,doc-20-chunk-000
+qwen,Super Bowl,doc-41-chunk-000
+qwen,Super Bowl,doc-41-chunk-002
+qwen,Super Bowl,doc-41-chunk-003
+qwen,David Tepper,doc-20-chunk-001
+qwen,David Tepper,doc-40-chunk-000
+qwen,Joe Flacco,doc-21-chunk-000
+qwen,Joe Flacco,doc-42-chunk-005
+qwen,Myles Garrett,doc-21-chunk-000
+qwen,Myles Garrett,doc-41-chunk-000
+qwen,Playoff,doc-21-chunk-000
+qwen,Playoff,doc-21-chunk-001
+qwen,Playoff,doc-45-chunk-001
+qwen,Try,doc-22-chunk-001
+qwen,Try,doc-30-chunk-000
+qwen,Chelsea FC,doc-23-chunk-000
+qwen,Chelsea FC,doc-39-chunk-001
+qwen,Aston Villa,doc-23-chunk-000
+qwen,Aston Villa,doc-35-chunk-001
+qwen,Aston Villa,doc-38-chunk-000
+qwen,Burnley,doc-23-chunk-000
+qwen,Burnley,doc-38-chunk-000
+qwen,Hamstring Injury,doc-23-chunk-000
+qwen,Hamstring Injury,doc-25-chunk-004
+qwen,Brentford,doc-23-chunk-001
+qwen,Brentford,doc-36-chunk-000
+qwen,Brighton,doc-23-chunk-001
+qwen,Brighton,doc-38-chunk-001
+qwen,Manchester United,doc-23-chunk-001
+qwen,Manchester United,doc-36-chunk-000
+qwen,Manchester United,doc-36-chunk-001
+qwen,Michigan,doc-24-chunk-000
+qwen,Michigan,doc-24-chunk-001
+qwen,Michigan,doc-34-chunk-001
+qwen,Michigan,doc-45-chunk-000
+qwen,Michigan,doc-48-chunk-001
+qwen,Jim Harbaugh,doc-24-chunk-000
+qwen,Jim Harbaugh,doc-48-chunk-000
+qwen,Ohio State,doc-24-chunk-000
+qwen,Ohio State,doc-34-chunk-001
+qwen,Ohio State,doc-45-chunk-001
+qwen,Ohio State,doc-48-chunk-001
+qwen,Penn State,doc-24-chunk-000
+qwen,Penn State,doc-34-chunk-001
+qwen,Penn State,doc-48-chunk-000
+qwen,Sherrone Moore,doc-24-chunk-000
+qwen,Sherrone Moore,doc-48-chunk-000
+qwen,Blake Corum,doc-24-chunk-000
+qwen,Blake Corum,doc-48-chunk-000
+qwen,J.J. McCarthy,doc-24-chunk-000
+qwen,J.J. McCarthy,doc-48-chunk-000
+qwen,Conor Stallions,doc-24-chunk-000
+qwen,Conor Stallions,doc-48-chunk-001
+qwen,College Football Playoff,doc-24-chunk-000
+qwen,College Football Playoff,doc-34-chunk-000
+qwen,College Football Playoff,doc-45-chunk-000
+qwen,College Football Playoff,doc-48-chunk-000
+qwen,Big Ten Conference,doc-24-chunk-000
+qwen,Big Ten Conference,doc-34-chunk-001
+qwen,Marvin Harrison Jr.,doc-24-chunk-000
+qwen,Marvin Harrison Jr.,doc-48-chunk-001
+qwen,Fox,doc-24-chunk-000
+qwen,Fox,doc-29-chunk-003
+qwen,Fox,doc-31-chunk-003
+qwen,Fox,doc-31-chunk-004
+qwen,Harbaugh,doc-24-chunk-001
+qwen,Harbaugh,doc-48-chunk-001
+qwen,Georgia,doc-24-chunk-001
+qwen,Georgia,doc-39-chunk-000
+qwen,Georgia,doc-45-chunk-001
+qwen,Big Ten,doc-24-chunk-001
+qwen,Big Ten,doc-34-chunk-000
+qwen,plays,doc-24-chunk-000
+qwen,plays,doc-35-chunk-002
+qwen,uses,doc-24-chunk-000
+qwen,uses,doc-42-chunk-005
+qwen,Inter Miami,doc-25-chunk-000
+qwen,Inter Miami,doc-25-chunk-001
+qwen,Inter Miami,doc-25-chunk-002
+qwen,Inter Miami,doc-25-chunk-003
+qwen,Inter Miami,doc-25-chunk-004
+qwen,Inter Miami,doc-25-chunk-005
+qwen,Inter Miami,doc-33-chunk-000
+qwen,Inter Miami,doc-33-chunk-001
+qwen,Inter Miami,doc-37-chunk-000
+qwen,Inter Miami,doc-37-chunk-001
+qwen,Inter Miami,doc-37-chunk-002
+qwen,Inter Miami,doc-37-chunk-004
+qwen,FC Cincinnati,doc-25-chunk-000
+qwen,FC Cincinnati,doc-25-chunk-001
+qwen,FC Cincinnati,doc-25-chunk-002
+qwen,FC Cincinnati,doc-25-chunk-003
+qwen,FC Cincinnati,doc-25-chunk-004
+qwen,FC Cincinnati,doc-25-chunk-005
+qwen,FC Cincinnati,doc-37-chunk-001
+qwen,FC Cincinnati,doc-37-chunk-002
+qwen,Lionel Messi,doc-25-chunk-000
+qwen,Lionel Messi,doc-25-chunk-001
+qwen,Lionel Messi,doc-25-chunk-002
+qwen,Lionel Messi,doc-25-chunk-003
+qwen,Lionel Messi,doc-25-chunk-004
+qwen,Lionel Messi,doc-33-chunk-000
+qwen,Lionel Messi,doc-33-chunk-001
+qwen,Lionel Messi,doc-37-chunk-000
+qwen,Lionel Messi,doc-37-chunk-002
+qwen,Lionel Messi,doc-37-chunk-003
+qwen,Lionel Messi,doc-37-chunk-004
+qwen,Drake Callender,doc-25-chunk-000
+qwen,Drake Callender,doc-25-chunk-001
+qwen,Drake Callender,doc-25-chunk-002
+qwen,Drake Callender,doc-37-chunk-000
+qwen,Drake Callender,doc-37-chunk-001
+qwen,Drake Callender,doc-37-chunk-002
+qwen,CF Montreal,doc-25-chunk-000
+qwen,CF Montreal,doc-25-chunk-001
+qwen,CF Montreal,doc-25-chunk-003
+qwen,CF Montreal,doc-37-chunk-001
+qwen,MLS,doc-25-chunk-000
+qwen,MLS,doc-25-chunk-001
+qwen,MLS,doc-25-chunk-003
+qwen,MLS,doc-25-chunk-004
+qwen,MLS,doc-37-chunk-002
+qwen,MLS,doc-37-chunk-004
+qwen,Starting Lineup,doc-25-chunk-000
+qwen,Starting Lineup,doc-33-chunk-001
+qwen,Counter-Attack,doc-25-chunk-000
+qwen,Counter-Attack,doc-35-chunk-001
+qwen,Tomas Aviles,doc-25-chunk-001
+qwen,Tomas Aviles,doc-25-chunk-002
+qwen,Tomas Aviles,doc-25-chunk-004
+qwen,Tomas Aviles,doc-37-chunk-004
+qwen,Josef Martinez,doc-25-chunk-001
+qwen,Josef Martinez,doc-25-chunk-002
+qwen,Josef Martinez,doc-37-chunk-001
+qwen,Robert Taylor,doc-25-chunk-001
+qwen,Robert Taylor,doc-37-chunk-001
+qwen,Robert Taylor,doc-37-chunk-002
+qwen,DeAndre Yedlin,doc-25-chunk-001
+qwen,DeAndre Yedlin,doc-37-chunk-001
+qwen,DeAndre Yedlin,doc-37-chunk-002
+qwen,Major League Soccer,doc-25-chunk-001
+qwen,Major League Soccer,doc-37-chunk-000
+qwen,Major League Soccer,doc-37-chunk-001
+qwen,Major League Soccer,doc-37-chunk-003
+qwen,Free-kick,doc-25-chunk-001
+qwen,Free-kick,doc-26-chunk-000
+qwen,Counter-attack,doc-25-chunk-001
+qwen,Counter-attack,doc-26-chunk-000
+qwen,Playoff race,doc-25-chunk-001
+qwen,Playoff race,doc-25-chunk-003
+qwen,Playoff race,doc-37-chunk-002
+qwen,Facundo Farias,doc-25-chunk-002
+qwen,Facundo Farias,doc-37-chunk-000
+qwen,Facundo Farias,doc-37-chunk-001
+qwen,Facundo Farias,doc-37-chunk-002
+qwen,Sergio Busquets,doc-25-chunk-002
+qwen,Sergio Busquets,doc-37-chunk-000
+qwen,Free Kick,doc-25-chunk-002
+qwen,Free Kick,doc-35-chunk-001
+qwen,Miami Herald,doc-25-chunk-003
+qwen,Miami Herald,doc-37-chunk-003
+qwen,Chicago Fire,doc-25-chunk-003
+qwen,Chicago Fire,doc-37-chunk-000
+qwen,Chicago Fire,doc-37-chunk-001
+qwen,Chicago Fire,doc-37-chunk-002
+qwen,Chicago Fire,doc-37-chunk-003
+qwen,Chicago Fire,doc-37-chunk-004
+qwen,Charlotte FC,doc-25-chunk-003
+qwen,Charlotte FC,doc-37-chunk-001
+qwen,Charlotte FC,doc-37-chunk-002
+qwen,Michelle Kaufman,doc-25-chunk-003
+qwen,Michelle Kaufman,doc-37-chunk-003
+qwen,Callender,doc-25-chunk-004
+qwen,Callender,doc-37-chunk-004
+qwen,Yedlin,doc-25-chunk-004
+qwen,Yedlin,doc-37-chunk-004
+qwen,Gregore,doc-25-chunk-004
+qwen,Gregore,doc-37-chunk-004
+qwen,Jordi Alba,doc-25-chunk-004
+qwen,Jordi Alba,doc-37-chunk-003
+qwen,Jordi Alba,doc-37-chunk-004
+qwen,Leonardo Campana,doc-25-chunk-004
+qwen,Leonardo Campana,doc-37-chunk-004
+qwen,Gerardo Martino,doc-25-chunk-004
+qwen,Gerardo Martino,doc-37-chunk-001
+qwen,Gerardo Martino,doc-37-chunk-003
+qwen,Moreno,doc-25-chunk-004
+qwen,Moreno,doc-43-chunk-001
+qwen,Kryvtsov,doc-25-chunk-004
+qwen,Kryvtsov,doc-37-chunk-004
+qwen,Allen,doc-25-chunk-004
+qwen,Allen,doc-37-chunk-004
+qwen,Busquets,doc-25-chunk-004
+qwen,Busquets,doc-37-chunk-002
+qwen,Busquets,doc-37-chunk-004
+qwen,Cremaschi,doc-25-chunk-004
+qwen,Cremaschi,doc-37-chunk-004
+qwen,Farias,doc-25-chunk-004
+qwen,Farias,doc-37-chunk-004
+qwen,Martinez,doc-25-chunk-004
+qwen,Martinez,doc-37-chunk-004
+qwen,Dos Santos,doc-25-chunk-004
+qwen,Dos Santos,doc-37-chunk-004
+qwen,Sailor,doc-25-chunk-004
+qwen,Sailor,doc-37-chunk-004
+qwen,Taylor,doc-25-chunk-004
+qwen,Taylor,doc-37-chunk-004
+qwen,Arroyo,doc-25-chunk-004
+qwen,Arroyo,doc-37-chunk-004
+qwen,Ulloa,doc-25-chunk-004
+qwen,Ulloa,doc-37-chunk-004
+qwen,Stefanelli,doc-25-chunk-004
+qwen,Stefanelli,doc-37-chunk-004
+qwen,Sports Interaction,doc-25-chunk-004
+qwen,Sports Interaction,doc-33-chunk-001
+qwen,Apple TV+,doc-25-chunk-004
+qwen,Apple TV+,doc-37-chunk-001
+qwen,Apple TV+,doc-37-chunk-004
+qwen,takes,doc-25-chunk-001
+qwen,takes,doc-35-chunk-002
+qwen,misses,doc-25-chunk-001
+qwen,misses,doc-35-chunk-002
+qwen,faces,doc-25-chunk-001
+qwen,faces,doc-42-chunk-003
+qwen,faces,doc-43-chunk-001
+qwen,creates,doc-25-chunk-001
+qwen,creates,doc-43-chunk-001
+qwen,gets,doc-25-chunk-001
+qwen,gets,doc-43-chunk-001
+qwen,attempts,doc-25-chunk-001
+qwen,attempts,doc-37-chunk-002
+qwen,Handball,doc-26-chunk-000
+qwen,Handball,doc-35-chunk-000
+qwen,Handball,doc-37-chunk-001
+qwen,Millie Bright,doc-26-chunk-001
+qwen,Millie Bright,doc-39-chunk-002
+qwen,St. Louis Cardinals,doc-27-chunk-001
+qwen,St. Louis Cardinals,doc-49-chunk-002
+qwen,Commanders,doc-28-chunk-000
+qwen,Commanders,doc-28-chunk-001
+qwen,Commanders,doc-42-chunk-003
+qwen,Caesars,doc-28-chunk-000
+qwen,Caesars,doc-49-chunk-000
+qwen,Caesars,doc-49-chunk-001
+qwen,Bryce Young,doc-28-chunk-000
+qwen,Bryce Young,doc-40-chunk-000
+qwen,Gardner Minshew,doc-28-chunk-000
+qwen,Gardner Minshew,doc-41-chunk-004
+qwen,Gardner Minshew,doc-42-chunk-003
+qwen,DK Metcalf,doc-28-chunk-000
+qwen,DK Metcalf,doc-42-chunk-000
+qwen,Germany,doc-28-chunk-000
+qwen,Germany,doc-32-chunk-000
+qwen,Week 9,doc-28-chunk-000
+qwen,Week 9,doc-28-chunk-001
+qwen,Week 9,doc-29-chunk-000
+qwen,Week 9,doc-40-chunk-001
+qwen,Spread,doc-28-chunk-000
+qwen,Spread,doc-41-chunk-004
+qwen,Jahan Dotson,doc-28-chunk-001
+qwen,Jahan Dotson,doc-42-chunk-004
+qwen,Terry McLaurin,doc-28-chunk-001
+qwen,Terry McLaurin,doc-42-chunk-004
+qwen,Jimmy Garoppolo,doc-28-chunk-001
+qwen,Jimmy Garoppolo,doc-29-chunk-000
+qwen,Jimmy Garoppolo,doc-29-chunk-002
+qwen,Jimmy Garoppolo,doc-29-chunk-003
+qwen,Over/Under,doc-28-chunk-001
+qwen,Over/Under,doc-49-chunk-002
+qwen,Bettor,doc-28-chunk-000
+qwen,Bettor,doc-49-chunk-003
+qwen,Jared Goff,doc-29-chunk-000
+qwen,Jared Goff,doc-41-chunk-004
+qwen,Adam Schefter,doc-29-chunk-003
+qwen,Adam Schefter,doc-40-chunk-000
+qwen,plays against,doc-29-chunk-002
+qwen,plays against,doc-37-chunk-004
+qwen,plays against,doc-44-chunk-001
+qwen,Italy,doc-30-chunk-000
+qwen,Italy,doc-44-chunk-000
+qwen,World Series,doc-31-chunk-000
+qwen,World Series,doc-31-chunk-002
+qwen,World Series,doc-31-chunk-003
+qwen,World Series,doc-31-chunk-004
+qwen,World Series,doc-43-chunk-000
+qwen,World Series,doc-43-chunk-001
+qwen,World Series,doc-43-chunk-002
+qwen,Max Scherzer,doc-31-chunk-000
+qwen,Max Scherzer,doc-31-chunk-001
+qwen,Max Scherzer,doc-31-chunk-002
+qwen,Max Scherzer,doc-43-chunk-000
+qwen,Game 3,doc-31-chunk-000
+qwen,Game 3,doc-31-chunk-002
+qwen,Game 3,doc-31-chunk-003
+qwen,Game 3,doc-43-chunk-000
+qwen,Brandon Pfaadt,doc-31-chunk-001
+qwen,Brandon Pfaadt,doc-31-chunk-002
+qwen,Brandon Pfaadt,doc-43-chunk-000
+qwen,Single,doc-31-chunk-001
+qwen,Single,doc-43-chunk-002
+qwen,Rangers,doc-31-chunk-001
+qwen,Rangers,doc-31-chunk-002
+qwen,Rangers,doc-31-chunk-003
+qwen,Rangers,doc-31-chunk-004
+qwen,Rangers,doc-43-chunk-001
+qwen,Rangers,doc-43-chunk-002
+qwen,Diamondbacks,doc-31-chunk-001
+qwen,Diamondbacks,doc-31-chunk-002
+qwen,Diamondbacks,doc-31-chunk-003
+qwen,Diamondbacks,doc-31-chunk-004
+qwen,Diamondbacks,doc-43-chunk-001
+qwen,Diamondbacks,doc-43-chunk-002
+qwen,Arizona,doc-31-chunk-002
+qwen,Arizona,doc-42-chunk-003
+qwen,Arizona,doc-43-chunk-000
+qwen,Arizona,doc-49-chunk-003
+qwen,Gregg Berhalter,doc-32-chunk-000
+qwen,Gregg Berhalter,doc-39-chunk-000
+qwen,Midfield,doc-32-chunk-000
+qwen,Midfield,doc-37-chunk-002
+qwen,Berhalter,doc-32-chunk-001
+qwen,Berhalter,doc-39-chunk-001
+qwen,Paraguay,doc-33-chunk-000
+qwen,Paraguay,doc-33-chunk-001
+qwen,Paraguay,doc-44-chunk-000
+qwen,New York Red Bulls,doc-33-chunk-000
+qwen,New York Red Bulls,doc-33-chunk-001
+qwen,New York Red Bulls,doc-37-chunk-001
+qwen,New York Red Bulls,doc-37-chunk-002
+qwen,is used in,doc-33-chunk-001
+qwen,is used in,doc-35-chunk-001
+qwen,AP Top 25,doc-34-chunk-000
+qwen,AP Top 25,doc-49-chunk-002
+qwen,Contract Extension,doc-34-chunk-000
+qwen,Contract Extension,doc-41-chunk-004
+qwen,Lowe,doc-35-chunk-000
+qwen,Lowe,doc-35-chunk-002
+qwen,Lowe,doc-43-chunk-001
+qwen,Deflection,doc-35-chunk-001
+qwen,Deflection,doc-37-chunk-002
+qwen,Kamal Miller,doc-35-chunk-002
+qwen,Kamal Miller,doc-37-chunk-002
+qwen,is used by,doc-35-chunk-001
+qwen,is used by,doc-37-chunk-001
+qwen,is involved in,doc-35-chunk-001
+qwen,is involved in,doc-43-chunk-001
+qwen,passes to,doc-35-chunk-002
+qwen,passes to,doc-37-chunk-001
+qwen,broadcasts,doc-35-chunk-002
+qwen,broadcasts,doc-37-chunk-001
+qwen,Champions League,doc-36-chunk-000
+qwen,Champions League,doc-39-chunk-000
+qwen,Derby,doc-36-chunk-000
+qwen,Derby,doc-38-chunk-000
+qwen,Eastern Conference,doc-37-chunk-001
+qwen,Eastern Conference,doc-37-chunk-002
+qwen,Eastern Conference,doc-46-chunk-001
+qwen,Cristiano Ronaldo,doc-37-chunk-002
+qwen,Cristiano Ronaldo,doc-44-chunk-001
+qwen,emphasizes,doc-37-chunk-001
+qwen,emphasizes,doc-42-chunk-003
+qwen,has managed,doc-37-chunk-004
+qwen,has managed,doc-44-chunk-001
+qwen,Atlanta,doc-39-chunk-000
+qwen,Atlanta,doc-41-chunk-004
+qwen,Matt Rhule,doc-40-chunk-000
+qwen,Matt Rhule,doc-41-chunk-003
+qwen,Adam Thielen,doc-40-chunk-000
+qwen,Adam Thielen,doc-42-chunk-001
+qwen,Adam Thielen,doc-42-chunk-004
+qwen,Offensive line,doc-40-chunk-000
+qwen,Offensive line,doc-41-chunk-002
+qwen,Postseason,doc-40-chunk-001
+qwen,Postseason,doc-41-chunk-003
+qwen,BetMGM,doc-41-chunk-000
+qwen,BetMGM,doc-49-chunk-000
+qwen,BetMGM,doc-49-chunk-001
+qwen,Jaguars,doc-41-chunk-000
+qwen,Jaguars,doc-42-chunk-006
+qwen,Cincinnati Bengals,doc-41-chunk-001
+qwen,Cincinnati Bengals,doc-41-chunk-002
+qwen,Cincinnati Bengals,doc-42-chunk-006
+qwen,Cincinnati Bengals,doc-49-chunk-002
+qwen,Cincinnati,doc-41-chunk-002
+qwen,Cincinnati,doc-42-chunk-003
+qwen,Josh Allen,doc-41-chunk-003
+qwen,Josh Allen,doc-41-chunk-004
+qwen,Josh Allen,doc-42-chunk-001
+qwen,influences,doc-42-chunk-004
+qwen,influences,doc-43-chunk-001
+qwen,Texas,doc-43-chunk-000
+qwen,Texas,doc-45-chunk-001
+qwen,Kane,doc-44-chunk-001
+qwen,Kane,doc-46-chunk-001
+qwen,Ohio State Buckeyes,doc-45-chunk-000
+qwen,Ohio State Buckeyes,doc-48-chunk-000
+qwen,National Championship,doc-45-chunk-000
+qwen,National Championship,doc-48-chunk-001
+deepseek,Tottenham,doc-00-chunk-000
+deepseek,Tottenham,doc-00-chunk-001
+deepseek,Tottenham,doc-23-chunk-000
+deepseek,Tottenham,doc-23-chunk-001
+deepseek,Tottenham,doc-38-chunk-001
+deepseek,Chelsea,doc-00-chunk-000
+deepseek,Chelsea,doc-00-chunk-001
+deepseek,Chelsea,doc-12-chunk-000
+deepseek,Chelsea,doc-12-chunk-001
+deepseek,Chelsea,doc-23-chunk-000
+deepseek,Chelsea,doc-23-chunk-001
+deepseek,Chelsea,doc-39-chunk-001
+deepseek,Chelsea,doc-39-chunk-002
+deepseek,Nicolas Jackson,doc-00-chunk-000
+deepseek,Nicolas Jackson,doc-00-chunk-001
+deepseek,Nicolas Jackson,doc-12-chunk-000
+deepseek,Raheem Sterling,doc-00-chunk-000
+deepseek,Raheem Sterling,doc-00-chunk-001
+deepseek,Raheem Sterling,doc-12-chunk-000
+deepseek,Mauricio Pochettino,doc-00-chunk-000
+deepseek,Mauricio Pochettino,doc-00-chunk-001
+deepseek,Mauricio Pochettino,doc-12-chunk-000
+deepseek,Mauricio Pochettino,doc-23-chunk-000
+deepseek,Mauricio Pochettino,doc-23-chunk-001
+deepseek,Cole Palmer,doc-00-chunk-000
+deepseek,Cole Palmer,doc-00-chunk-001
+deepseek,Cole Palmer,doc-12-chunk-000
+deepseek,Reece James,doc-00-chunk-000
+deepseek,Reece James,doc-12-chunk-000
+deepseek,Reece James,doc-23-chunk-000
+deepseek,Premier League,doc-00-chunk-000
+deepseek,Premier League,doc-38-chunk-000
+deepseek,James,doc-00-chunk-001
+deepseek,James,doc-23-chunk-001
+deepseek,Manchester City,doc-00-chunk-001
+deepseek,Manchester City,doc-12-chunk-000
+deepseek,Manchester City,doc-23-chunk-000
+deepseek,Manchester City,doc-23-chunk-001
+deepseek,Manchester City,doc-36-chunk-000
+deepseek,Manchester City,doc-44-chunk-001
+deepseek,Stamford Bridge,doc-00-chunk-001
+deepseek,Stamford Bridge,doc-12-chunk-000
+deepseek,Stamford Bridge,doc-23-chunk-000
+deepseek,Christian McCaffrey,doc-03-chunk-000
+deepseek,Christian McCaffrey,doc-03-chunk-001
+deepseek,Christian McCaffrey,doc-09-chunk-000
+deepseek,Christian McCaffrey,doc-09-chunk-001
+deepseek,Christian McCaffrey,doc-41-chunk-000
+deepseek,Christian McCaffrey,doc-42-chunk-006
+deepseek,Austin Ekeler,doc-03-chunk-000
+deepseek,Austin Ekeler,doc-03-chunk-001
+deepseek,Austin Ekeler,doc-28-chunk-001
+deepseek,Austin Ekeler,doc-42-chunk-002
+deepseek,Kyren Williams,doc-03-chunk-000
+deepseek,Kyren Williams,doc-03-chunk-001
+deepseek,Kyren Williams,doc-03-chunk-002
+deepseek,Kyren Williams,doc-42-chunk-005
+deepseek,David Montgomery,doc-03-chunk-000
+deepseek,David Montgomery,doc-03-chunk-001
+deepseek,David Montgomery,doc-29-chunk-002
+deepseek,David Montgomery,doc-29-chunk-000
+deepseek,David Montgomery,doc-42-chunk-002
+deepseek,Jahmyr Gibbs,doc-03-chunk-000
+deepseek,Jahmyr Gibbs,doc-03-chunk-001
+deepseek,Jahmyr Gibbs,doc-03-chunk-002
+deepseek,Jahmyr Gibbs,doc-29-chunk-000
+deepseek,Jahmyr Gibbs,doc-29-chunk-001
+deepseek,Jahmyr Gibbs,doc-29-chunk-002
+deepseek,Jahmyr Gibbs,doc-42-chunk-002
+deepseek,Raheem Mostert,doc-03-chunk-000
+deepseek,Raheem Mostert,doc-03-chunk-001
+deepseek,Raheem Mostert,doc-03-chunk-002
+deepseek,Raheem Mostert,doc-15-chunk-000
+deepseek,Raheem Mostert,doc-15-chunk-001
+deepseek,Raheem Mostert,doc-15-chunk-002
+deepseek,Raheem Mostert,doc-28-chunk-001
+deepseek,Raheem Mostert,doc-42-chunk-004
+deepseek,De'Von Achane,doc-03-chunk-000
+deepseek,De'Von Achane,doc-03-chunk-001
+deepseek,De'Von Achane,doc-03-chunk-002
+deepseek,De'Von Achane,doc-42-chunk-004
+deepseek,Breece Hall,doc-03-chunk-000
+deepseek,Breece Hall,doc-03-chunk-001
+deepseek,Breece Hall,doc-03-chunk-002
+deepseek,Breece Hall,doc-13-chunk-000
+deepseek,Breece Hall,doc-28-chunk-001
+deepseek,Breece Hall,doc-42-chunk-002
+deepseek,Breece Hall,doc-42-chunk-003
+deepseek,Alvin Kamara,doc-03-chunk-000
+deepseek,Alvin Kamara,doc-03-chunk-001
+deepseek,Alvin Kamara,doc-03-chunk-002
+deepseek,Alvin Kamara,doc-20-chunk-001
+deepseek,Alvin Kamara,doc-42-chunk-002
+deepseek,Derrick Henry,doc-03-chunk-000
+deepseek,Derrick Henry,doc-03-chunk-001
+deepseek,Derrick Henry,doc-03-chunk-002
+deepseek,Derrick Henry,doc-13-chunk-001
+deepseek,Derrick Henry,doc-42-chunk-003
+deepseek,Rhamondre Stevenson,doc-03-chunk-000
+deepseek,Rhamondre Stevenson,doc-03-chunk-001
+deepseek,Rhamondre Stevenson,doc-42-chunk-002
+deepseek,James Conner,doc-03-chunk-000
+deepseek,James Conner,doc-42-chunk-003
+deepseek,Antonio Gibson,doc-03-chunk-000
+deepseek,Antonio Gibson,doc-42-chunk-004
+deepseek,Seattle Seahawks,doc-03-chunk-000
+deepseek,Seattle Seahawks,doc-03-chunk-001
+deepseek,Seattle Seahawks,doc-03-chunk-002
+deepseek,Seattle Seahawks,doc-20-chunk-000
+deepseek,Seattle Seahawks,doc-42-chunk-000
+deepseek,Seattle Seahawks,doc-42-chunk-001
+deepseek,Seattle Seahawks,doc-42-chunk-004
+deepseek,Denver Broncos,doc-03-chunk-000
+deepseek,Denver Broncos,doc-03-chunk-002
+deepseek,Denver Broncos,doc-05-chunk-000
+deepseek,Denver Broncos,doc-05-chunk-001
+deepseek,Denver Broncos,doc-05-chunk-002
+deepseek,Denver Broncos,doc-28-chunk-001
+deepseek,Denver Broncos,doc-41-chunk-003
+deepseek,Denver Broncos,doc-42-chunk-001
+deepseek,Denver Broncos,doc-42-chunk-002
+deepseek,Cleveland Browns,doc-03-chunk-000
+deepseek,Cleveland Browns,doc-03-chunk-001
+deepseek,Cleveland Browns,doc-03-chunk-002
+deepseek,Cleveland Browns,doc-21-chunk-000
+deepseek,Cleveland Browns,doc-42-chunk-004
+deepseek,Baltimore Ravens,doc-03-chunk-000
+deepseek,Baltimore Ravens,doc-03-chunk-001
+deepseek,Baltimore Ravens,doc-03-chunk-002
+deepseek,Baltimore Ravens,doc-09-chunk-000
+deepseek,Baltimore Ravens,doc-09-chunk-001
+deepseek,Baltimore Ravens,doc-29-chunk-003
+deepseek,Baltimore Ravens,doc-41-chunk-001
+deepseek,Chicago Bears,doc-03-chunk-000
+deepseek,Chicago Bears,doc-03-chunk-001
+deepseek,Chicago Bears,doc-03-chunk-002
+deepseek,Chicago Bears,doc-14-chunk-000
+deepseek,Chicago Bears,doc-14-chunk-001
+deepseek,Chicago Bears,doc-14-chunk-002
+deepseek,Chicago Bears,doc-14-chunk-003
+deepseek,Chicago Bears,doc-20-chunk-000
+deepseek,Chicago Bears,doc-21-chunk-000
+deepseek,Chicago Bears,doc-28-chunk-001
+deepseek,Chicago Bears,doc-40-chunk-000
+deepseek,Tennessee Titans,doc-03-chunk-000
+deepseek,Tennessee Titans,doc-03-chunk-001
+deepseek,Tennessee Titans,doc-03-chunk-002
+deepseek,Tennessee Titans,doc-13-chunk-000
+deepseek,Tennessee Titans,doc-13-chunk-001
+deepseek,Tennessee Titans,doc-42-chunk-003
+deepseek,Tennessee Titans,doc-49-chunk-002
+deepseek,Houston Texans,doc-03-chunk-000
+deepseek,Houston Texans,doc-03-chunk-002
+deepseek,Houston Texans,doc-13-chunk-000
+deepseek,Houston Texans,doc-13-chunk-001
+deepseek,Houston Texans,doc-42-chunk-001
+deepseek,Houston Texans,doc-42-chunk-002
+deepseek,Carolina Panthers,doc-03-chunk-000
+deepseek,Carolina Panthers,doc-03-chunk-001
+deepseek,Carolina Panthers,doc-03-chunk-002
+deepseek,Carolina Panthers,doc-20-chunk-001
+deepseek,Carolina Panthers,doc-40-chunk-000
+deepseek,Carolina Panthers,doc-40-chunk-001
+deepseek,Carolina Panthers,doc-41-chunk-003
+deepseek,Carolina Panthers,doc-42-chunk-004
+deepseek,Green Bay Packers,doc-03-chunk-000
+deepseek,Green Bay Packers,doc-03-chunk-001
+deepseek,Green Bay Packers,doc-03-chunk-002
+deepseek,Green Bay Packers,doc-13-chunk-000
+deepseek,Green Bay Packers,doc-13-chunk-001
+deepseek,Green Bay Packers,doc-14-chunk-000
+deepseek,Green Bay Packers,doc-19-chunk-000
+deepseek,Green Bay Packers,doc-20-chunk-000
+deepseek,Green Bay Packers,doc-21-chunk-000
+deepseek,Miami Dolphins,doc-03-chunk-000
+deepseek,Miami Dolphins,doc-03-chunk-001
+deepseek,Miami Dolphins,doc-03-chunk-002
+deepseek,Miami Dolphins,doc-13-chunk-000
+deepseek,Miami Dolphins,doc-15-chunk-000
+deepseek,Miami Dolphins,doc-15-chunk-001
+deepseek,Miami Dolphins,doc-15-chunk-002
+deepseek,Miami Dolphins,doc-15-chunk-003
+deepseek,Miami Dolphins,doc-28-chunk-001
+deepseek,Miami Dolphins,doc-41-chunk-000
+deepseek,Miami Dolphins,doc-41-chunk-001
+deepseek,Miami Dolphins,doc-41-chunk-004
+deepseek,Miami Dolphins,doc-42-chunk-003
+deepseek,Miami Dolphins,doc-42-chunk-004
+deepseek,Detroit Lions,doc-03-chunk-000
+deepseek,Detroit Lions,doc-03-chunk-001
+deepseek,Detroit Lions,doc-03-chunk-002
+deepseek,Detroit Lions,doc-20-chunk-000
+deepseek,Detroit Lions,doc-29-chunk-000
+deepseek,Detroit Lions,doc-29-chunk-001
+deepseek,Detroit Lions,doc-29-chunk-002
+deepseek,Detroit Lions,doc-29-chunk-003
+deepseek,Detroit Lions,doc-41-chunk-001
+deepseek,Detroit Lions,doc-41-chunk-004
+deepseek,Detroit Lions,doc-42-chunk-002
+deepseek,Los Angeles Rams,doc-03-chunk-000
+deepseek,Los Angeles Rams,doc-03-chunk-001
+deepseek,Los Angeles Rams,doc-03-chunk-002
+deepseek,Los Angeles Rams,doc-13-chunk-000
+deepseek,Los Angeles Rams,doc-13-chunk-001
+deepseek,Los Angeles Rams,doc-14-chunk-000
+deepseek,Los Angeles Rams,doc-20-chunk-000
+deepseek,Los Angeles Rams,doc-42-chunk-004
+deepseek,Pittsburgh Steelers,doc-03-chunk-000
+deepseek,Pittsburgh Steelers,doc-03-chunk-002
+deepseek,Pittsburgh Steelers,doc-42-chunk-003
+deepseek,Arizona Cardinals,doc-03-chunk-000
+deepseek,Arizona Cardinals,doc-13-chunk-000
+deepseek,Arizona Cardinals,doc-20-chunk-000
+deepseek,Arizona Cardinals,doc-42-chunk-003
+deepseek,Washington Commanders,doc-03-chunk-000
+deepseek,Washington Commanders,doc-13-chunk-000
+deepseek,Washington Commanders,doc-20-chunk-000
+deepseek,Washington Commanders,doc-28-chunk-001
+deepseek,Washington Commanders,doc-42-chunk-003
+deepseek,Washington Commanders,doc-42-chunk-004
+deepseek,Lamar Jackson,doc-03-chunk-001
+deepseek,Lamar Jackson,doc-09-chunk-000
+deepseek,Lamar Jackson,doc-41-chunk-001
+deepseek,Lamar Jackson,doc-49-chunk-001
+deepseek,Lamar Jackson,doc-49-chunk-002
+deepseek,Roschon Johnson,doc-03-chunk-001
+deepseek,Roschon Johnson,doc-03-chunk-002
+deepseek,Roschon Johnson,doc-14-chunk-001
+deepseek,Roschon Johnson,doc-14-chunk-002
+deepseek,Roschon Johnson,doc-14-chunk-003
+deepseek,Khalil Herbert,doc-03-chunk-001
+deepseek,Khalil Herbert,doc-14-chunk-003
+deepseek,Zach Charbonnet,doc-03-chunk-001
+deepseek,Zach Charbonnet,doc-03-chunk-002
+deepseek,Zach Charbonnet,doc-42-chunk-000
+deepseek,Jerome Ford,doc-03-chunk-001
+deepseek,Jerome Ford,doc-03-chunk-002
+deepseek,Jerome Ford,doc-42-chunk-002
+deepseek,Jerome Ford,doc-42-chunk-005
+deepseek,Chuba Hubbard,doc-03-chunk-001
+deepseek,Chuba Hubbard,doc-03-chunk-002
+deepseek,Chuba Hubbard,doc-42-chunk-004
+deepseek,Miles Sanders,doc-03-chunk-001
+deepseek,Miles Sanders,doc-40-chunk-000
+deepseek,D'Andre Swift,doc-03-chunk-001
+deepseek,D'Andre Swift,doc-03-chunk-002
+deepseek,D'Andre Swift,doc-15-chunk-000
+deepseek,D'Andre Swift,doc-15-chunk-002
+deepseek,D'Andre Swift,doc-42-chunk-006
+deepseek,Kenneth Gainwell,doc-03-chunk-001
+deepseek,Kenneth Gainwell,doc-15-chunk-000
+deepseek,Boston Scott,doc-03-chunk-001
+deepseek,Boston Scott,doc-15-chunk-002
+deepseek,Jonathan Taylor,doc-03-chunk-001
+deepseek,Jonathan Taylor,doc-28-chunk-000
+deepseek,Jonathan Taylor,doc-42-chunk-003
+deepseek,Zack Moss,doc-03-chunk-001
+deepseek,Zack Moss,doc-03-chunk-002
+deepseek,Zack Moss,doc-28-chunk-000
+deepseek,Zack Moss,doc-42-chunk-003
+deepseek,Kenneth Walker III,doc-03-chunk-001
+deepseek,Kenneth Walker III,doc-03-chunk-002
+deepseek,Kenneth Walker III,doc-28-chunk-000
+deepseek,Travis Etienne,doc-03-chunk-001
+deepseek,Travis Etienne,doc-42-chunk-006
+deepseek,Tony Pollard,doc-03-chunk-001
+deepseek,Tony Pollard,doc-03-chunk-002
+deepseek,Tony Pollard,doc-42-chunk-000
+deepseek,Bijan Robinson,doc-03-chunk-001
+deepseek,Bijan Robinson,doc-03-chunk-002
+deepseek,Bijan Robinson,doc-13-chunk-001
+deepseek,Bijan Robinson,doc-42-chunk-002
+deepseek,Bijan Robinson,doc-42-chunk-003
+deepseek,Josh Jacobs,doc-03-chunk-002
+deepseek,Josh Jacobs,doc-29-chunk-000
+deepseek,Josh Jacobs,doc-29-chunk-001
+deepseek,Josh Jacobs,doc-29-chunk-002
+deepseek,Rachaad White,doc-03-chunk-002
+deepseek,Rachaad White,doc-13-chunk-000
+deepseek,Rachaad White,doc-13-chunk-001
+deepseek,Rachaad White,doc-19-chunk-000
+deepseek,Rachaad White,doc-42-chunk-004
+deepseek,Joe Mixon,doc-03-chunk-002
+deepseek,Joe Mixon,doc-42-chunk-002
+deepseek,Joe Mixon,doc-42-chunk-006
+deepseek,Javonte Williams,doc-03-chunk-002
+deepseek,Javonte Williams,doc-05-chunk-001
+deepseek,Javonte Williams,doc-42-chunk-001
+deepseek,Javonte Williams,doc-42-chunk-002
+deepseek,Jaylen Warren,doc-03-chunk-002
+deepseek,Jaylen Warren,doc-42-chunk-003
+deepseek,Jaylen Warren,doc-42-chunk-004
+deepseek,Jaylen Warren,doc-42-chunk-005
+deepseek,Alexander Mattison,doc-03-chunk-002
+deepseek,Alexander Mattison,doc-05-chunk-001
+deepseek,Alexander Mattison,doc-05-chunk-002
+deepseek,Alexander Mattison,doc-14-chunk-001
+deepseek,Alexander Mattison,doc-14-chunk-002
+deepseek,Alexander Mattison,doc-20-chunk-000
+deepseek,Alexander Mattison,doc-20-chunk-001
+deepseek,Najee Harris,doc-03-chunk-002
+deepseek,Najee Harris,doc-42-chunk-003
+deepseek,Dameon Pierce,doc-03-chunk-002
+deepseek,Dameon Pierce,doc-42-chunk-002
+deepseek,Tyler Allgeier,doc-03-chunk-002
+deepseek,Tyler Allgeier,doc-42-chunk-002
+deepseek,Tyler Allgeier,doc-42-chunk-003
+deepseek,Devin Singletary,doc-03-chunk-002
+deepseek,Devin Singletary,doc-42-chunk-001
+deepseek,Devin Singletary,doc-42-chunk-002
+deepseek,Buffalo Bills,doc-03-chunk-001
+deepseek,Buffalo Bills,doc-03-chunk-002
+deepseek,Buffalo Bills,doc-15-chunk-002
+deepseek,Buffalo Bills,doc-41-chunk-000
+deepseek,Buffalo Bills,doc-41-chunk-001
+deepseek,Buffalo Bills,doc-41-chunk-003
+deepseek,Buffalo Bills,doc-41-chunk-004
+deepseek,New England Patriots,doc-03-chunk-001
+deepseek,New England Patriots,doc-03-chunk-002
+deepseek,New England Patriots,doc-13-chunk-000
+deepseek,New England Patriots,doc-15-chunk-000
+deepseek,New England Patriots,doc-15-chunk-002
+deepseek,New England Patriots,doc-28-chunk-001
+deepseek,New England Patriots,doc-42-chunk-002
+deepseek,Philadelphia Eagles,doc-03-chunk-001
+deepseek,Philadelphia Eagles,doc-03-chunk-002
+deepseek,Philadelphia Eagles,doc-09-chunk-000
+deepseek,Philadelphia Eagles,doc-15-chunk-000
+deepseek,Philadelphia Eagles,doc-15-chunk-001
+deepseek,Philadelphia Eagles,doc-15-chunk-002
+deepseek,Philadelphia Eagles,doc-15-chunk-003
+deepseek,Philadelphia Eagles,doc-20-chunk-000
+deepseek,Philadelphia Eagles,doc-41-chunk-000
+deepseek,Philadelphia Eagles,doc-41-chunk-001
+deepseek,Philadelphia Eagles,doc-41-chunk-002
+deepseek,Indianapolis Colts,doc-03-chunk-001
+deepseek,Indianapolis Colts,doc-03-chunk-002
+deepseek,Indianapolis Colts,doc-40-chunk-000
+deepseek,Indianapolis Colts,doc-40-chunk-001
+deepseek,Indianapolis Colts,doc-41-chunk-004
+deepseek,Indianapolis Colts,doc-42-chunk-003
+deepseek,Indianapolis Colts,doc-49-chunk-002
+deepseek,San Francisco 49ers,doc-03-chunk-001
+deepseek,San Francisco 49ers,doc-09-chunk-000
+deepseek,San Francisco 49ers,doc-09-chunk-001
+deepseek,San Francisco 49ers,doc-13-chunk-000
+deepseek,San Francisco 49ers,doc-13-chunk-001
+deepseek,San Francisco 49ers,doc-20-chunk-000
+deepseek,San Francisco 49ers,doc-41-chunk-000
+deepseek,San Francisco 49ers,doc-41-chunk-001
+deepseek,San Francisco 49ers,doc-41-chunk-002
+deepseek,Los Angeles Chargers,doc-03-chunk-001
+deepseek,Los Angeles Chargers,doc-28-chunk-001
+deepseek,Jacksonville Jaguars,doc-03-chunk-001
+deepseek,Jacksonville Jaguars,doc-41-chunk-001
+deepseek,Jacksonville Jaguars,doc-41-chunk-002
+deepseek,Jacksonville Jaguars,doc-41-chunk-004
+deepseek,New York Jets,doc-03-chunk-001
+deepseek,New York Jets,doc-03-chunk-002
+deepseek,New York Jets,doc-13-chunk-000
+deepseek,New York Jets,doc-13-chunk-001
+deepseek,New York Jets,doc-28-chunk-001
+deepseek,New York Jets,doc-41-chunk-002
+deepseek,New York Jets,doc-42-chunk-004
+deepseek,New York Jets,doc-42-chunk-002
+deepseek,New Orleans Saints,doc-03-chunk-001
+deepseek,New Orleans Saints,doc-03-chunk-002
+deepseek,New Orleans Saints,doc-13-chunk-001
+deepseek,New Orleans Saints,doc-14-chunk-000
+deepseek,New Orleans Saints,doc-20-chunk-001
+deepseek,New Orleans Saints,doc-41-chunk-003
+deepseek,New Orleans Saints,doc-42-chunk-002
+deepseek,New York Giants,doc-03-chunk-001
+deepseek,New York Giants,doc-03-chunk-002
+deepseek,New York Giants,doc-09-chunk-000
+deepseek,New York Giants,doc-13-chunk-001
+deepseek,New York Giants,doc-20-chunk-000
+deepseek,New York Giants,doc-28-chunk-001
+deepseek,New York Giants,doc-29-chunk-000
+deepseek,New York Giants,doc-41-chunk-003
+deepseek,New York Giants,doc-42-chunk-004
+deepseek,Dallas Cowboys,doc-03-chunk-001
+deepseek,Dallas Cowboys,doc-03-chunk-002
+deepseek,Dallas Cowboys,doc-20-chunk-000
+deepseek,Dallas Cowboys,doc-41-chunk-001
+deepseek,Dallas Cowboys,doc-42-chunk-000
+deepseek,Dallas Cowboys,doc-42-chunk-001
+deepseek,Dallas Cowboys,doc-42-chunk-004
+deepseek,Atlanta Falcons,doc-03-chunk-001
+deepseek,Atlanta Falcons,doc-03-chunk-002
+deepseek,Atlanta Falcons,doc-13-chunk-001
+deepseek,Atlanta Falcons,doc-20-chunk-000
+deepseek,Atlanta Falcons,doc-20-chunk-001
+deepseek,Atlanta Falcons,doc-41-chunk-004
+deepseek,Atlanta Falcons,doc-42-chunk-002
+deepseek,Las Vegas Raiders,doc-03-chunk-002
+deepseek,Las Vegas Raiders,doc-09-chunk-000
+deepseek,Las Vegas Raiders,doc-28-chunk-001
+deepseek,Las Vegas Raiders,doc-29-chunk-000
+deepseek,Las Vegas Raiders,doc-29-chunk-001
+deepseek,Las Vegas Raiders,doc-29-chunk-002
+deepseek,Las Vegas Raiders,doc-29-chunk-003
+deepseek,Tampa Bay Buccaneers,doc-03-chunk-002
+deepseek,Tampa Bay Buccaneers,doc-13-chunk-000
+deepseek,Tampa Bay Buccaneers,doc-13-chunk-001
+deepseek,Tampa Bay Buccaneers,doc-19-chunk-000
+deepseek,Tampa Bay Buccaneers,doc-19-chunk-001
+deepseek,Tampa Bay Buccaneers,doc-20-chunk-001
+deepseek,Tampa Bay Buccaneers,doc-42-chunk-004
+deepseek,Cincinnati Bengals,doc-03-chunk-002
+deepseek,Cincinnati Bengals,doc-41-chunk-001
+deepseek,Cincinnati Bengals,doc-41-chunk-002
+deepseek,Cincinnati Bengals,doc-49-chunk-002
+deepseek,Minnesota Vikings,doc-03-chunk-002
+deepseek,Minnesota Vikings,doc-05-chunk-000
+deepseek,Minnesota Vikings,doc-05-chunk-001
+deepseek,Minnesota Vikings,doc-05-chunk-002
+deepseek,Minnesota Vikings,doc-14-chunk-000
+deepseek,Minnesota Vikings,doc-14-chunk-001
+deepseek,Minnesota Vikings,doc-14-chunk-002
+deepseek,Minnesota Vikings,doc-14-chunk-003
+deepseek,Minnesota Vikings,doc-20-chunk-000
+deepseek,Minnesota Vikings,doc-20-chunk-001
+deepseek,Minnesota Vikings,doc-21-chunk-000
+deepseek,Minnesota Vikings,doc-41-chunk-003
+deepseek,Minnesota Vikings,doc-41-chunk-004
+deepseek,Kansas City Chiefs,doc-03-chunk-002
+deepseek,Kansas City Chiefs,doc-09-chunk-000
+deepseek,Kansas City Chiefs,doc-13-chunk-000
+deepseek,Kansas City Chiefs,doc-13-chunk-001
+deepseek,Kansas City Chiefs,doc-28-chunk-001
+deepseek,Kansas City Chiefs,doc-41-chunk-000
+deepseek,Kansas City Chiefs,doc-41-chunk-001
+deepseek,Kansas City Chiefs,doc-41-chunk-003
+deepseek,Shohei Ohtani,doc-04-chunk-000
+deepseek,Shohei Ohtani,doc-04-chunk-002
+deepseek,Shohei Ohtani,doc-04-chunk-003
+deepseek,Shohei Ohtani,doc-04-chunk-004
+deepseek,Shohei Ohtani,doc-27-chunk-000
+deepseek,Arizona Diamondbacks,doc-04-chunk-000
+deepseek,Arizona Diamondbacks,doc-31-chunk-000
+deepseek,Arizona Diamondbacks,doc-31-chunk-001
+deepseek,Arizona Diamondbacks,doc-31-chunk-002
+deepseek,Arizona Diamondbacks,doc-31-chunk-003
+deepseek,Arizona Diamondbacks,doc-31-chunk-004
+deepseek,Arizona Diamondbacks,doc-43-chunk-000
+deepseek,San Diego Padres,doc-04-chunk-000
+deepseek,San Diego Padres,doc-04-chunk-003
+deepseek,San Diego Padres,doc-04-chunk-004
+deepseek,San Diego Padres,doc-27-chunk-000
+deepseek,San Diego Padres,doc-27-chunk-001
+deepseek,Ken Rosenthal,doc-04-chunk-000
+deepseek,Ken Rosenthal,doc-04-chunk-001
+deepseek,Ken Rosenthal,doc-04-chunk-002
+deepseek,Ken Rosenthal,doc-31-chunk-003
+deepseek,New York Mets,doc-04-chunk-000
+deepseek,New York Mets,doc-04-chunk-004
+deepseek,New York Mets,doc-27-chunk-000
+deepseek,New York Mets,doc-27-chunk-001
+deepseek,Rangers,doc-04-chunk-001
+deepseek,Rangers,doc-43-chunk-001
+deepseek,Rangers,doc-43-chunk-002
+deepseek,Texas Rangers,doc-04-chunk-002
+deepseek,Texas Rangers,doc-04-chunk-004
+deepseek,Texas Rangers,doc-31-chunk-000
+deepseek,Texas Rangers,doc-31-chunk-001
+deepseek,Texas Rangers,doc-31-chunk-002
+deepseek,Texas Rangers,doc-31-chunk-003
+deepseek,Texas Rangers,doc-31-chunk-004
+deepseek,Texas Rangers,doc-43-chunk-000
+deepseek,Cincinnati Reds,doc-04-chunk-002
+deepseek,Cincinnati Reds,doc-49-chunk-002
+deepseek,Bob Nightengale,doc-04-chunk-002
+deepseek,Bob Nightengale,doc-27-chunk-001
+deepseek,San Francisco Giants,doc-04-chunk-002
+deepseek,San Francisco Giants,doc-04-chunk-003
+deepseek,San Francisco Giants,doc-04-chunk-004
+deepseek,San Francisco Giants,doc-27-chunk-001
+deepseek,Los Angeles Angels,doc-04-chunk-002
+deepseek,Los Angeles Angels,doc-04-chunk-004
+deepseek,Los Angeles Angels,doc-27-chunk-000
+deepseek,Milwaukee Brewers,doc-04-chunk-002
+deepseek,Milwaukee Brewers,doc-04-chunk-004
+deepseek,Milwaukee Brewers,doc-27-chunk-001
+deepseek,Cleveland Guardians,doc-04-chunk-004
+deepseek,Cleveland Guardians,doc-27-chunk-000
+deepseek,Russell Wilson,doc-05-chunk-000
+deepseek,Russell Wilson,doc-05-chunk-001
+deepseek,Russell Wilson,doc-05-chunk-002
+deepseek,Russell Wilson,doc-28-chunk-001
+deepseek,Russell Wilson,doc-41-chunk-003
+deepseek,Russell Wilson,doc-42-chunk-001
+deepseek,Courtland Sutton,doc-05-chunk-000
+deepseek,Courtland Sutton,doc-05-chunk-001
+deepseek,Courtland Sutton,doc-05-chunk-002
+deepseek,Courtland Sutton,doc-42-chunk-000
+deepseek,Courtland Sutton,doc-42-chunk-001
+deepseek,Courtland Sutton,doc-42-chunk-005
+deepseek,Joshua Dobbs,doc-05-chunk-000
+deepseek,Joshua Dobbs,doc-05-chunk-001
+deepseek,Joshua Dobbs,doc-05-chunk-002
+deepseek,Joshua Dobbs,doc-14-chunk-000
+deepseek,Joshua Dobbs,doc-14-chunk-002
+deepseek,Joshua Dobbs,doc-14-chunk-003
+deepseek,Ty Chandler,doc-05-chunk-000
+deepseek,Ty Chandler,doc-05-chunk-002
+deepseek,Ty Chandler,doc-14-chunk-001
+deepseek,Ty Chandler,doc-20-chunk-001
+deepseek,Greg Joseph,doc-05-chunk-000
+deepseek,Greg Joseph,doc-05-chunk-001
+deepseek,Greg Joseph,doc-05-chunk-002
+deepseek,Greg Joseph,doc-14-chunk-002
+deepseek,Kevin O'Connell,doc-05-chunk-000
+deepseek,Kevin O'Connell,doc-14-chunk-000
+deepseek,Kevin O'Connell,doc-14-chunk-001
+deepseek,The Sporting News,doc-05-chunk-000
+deepseek,The Sporting News,doc-11-chunk-000
+deepseek,The Sporting News,doc-14-chunk-000
+deepseek,The Sporting News,doc-31-chunk-000
+deepseek,The Sporting News,doc-31-chunk-001
+deepseek,The Sporting News,doc-37-chunk-000
+deepseek,NFL,doc-05-chunk-000
+deepseek,NFL,doc-09-chunk-000
+deepseek,NFL,doc-14-chunk-001
+deepseek,NFL,doc-14-chunk-002
+deepseek,NFL,doc-15-chunk-002
+deepseek,NFL,doc-19-chunk-000
+deepseek,NFL,doc-19-chunk-001
+deepseek,NFL,doc-29-chunk-003
+deepseek,Jerry Jeudy,doc-05-chunk-001
+deepseek,Jerry Jeudy,doc-42-chunk-001
+deepseek,Jordan Addison,doc-05-chunk-001
+deepseek,Jordan Addison,doc-14-chunk-001
+deepseek,Jordan Addison,doc-14-chunk-002
+deepseek,Brandon Powell,doc-05-chunk-001
+deepseek,Brandon Powell,doc-05-chunk-002
+deepseek,Brandon Powell,doc-14-chunk-001
+deepseek,Brandon Powell,doc-14-chunk-002
+deepseek,D.J. Wonnum,doc-05-chunk-001
+deepseek,D.J. Wonnum,doc-14-chunk-002
+deepseek,Sean Payton,doc-05-chunk-001
+deepseek,Sean Payton,doc-41-chunk-003
+deepseek,Justin Jefferson,doc-05-chunk-002
+deepseek,Justin Jefferson,doc-14-chunk-003
+deepseek,Justin Jefferson,doc-41-chunk-004
+deepseek,Mike Tirico,doc-05-chunk-002
+deepseek,Mike Tirico,doc-15-chunk-003
+deepseek,Cris Collinsworth,doc-05-chunk-002
+deepseek,Cris Collinsworth,doc-15-chunk-003
+deepseek,Melissa Stark,doc-05-chunk-002
+deepseek,Melissa Stark,doc-15-chunk-003
+deepseek,NBC,doc-05-chunk-002
+deepseek,NBC,doc-11-chunk-005
+deepseek,NBC,doc-15-chunk-003
+deepseek,Fubo,doc-05-chunk-002
+deepseek,Fubo,doc-11-chunk-005
+deepseek,Fubo,doc-15-chunk-003
+deepseek,Fubo,doc-29-chunk-003
+deepseek,Fubo,doc-31-chunk-003
+deepseek,Fubo,doc-33-chunk-000
+deepseek,Fubo,doc-35-chunk-002
+deepseek,DAZN,doc-05-chunk-002
+deepseek,DAZN,doc-15-chunk-003
+deepseek,DAZN,doc-29-chunk-003
+deepseek,Wallabies,doc-06-chunk-000
+deepseek,Wallabies,doc-06-chunk-001
+deepseek,Wallabies,doc-10-chunk-000
+deepseek,Rugby World Cup 2023,doc-06-chunk-000
+deepseek,Rugby World Cup 2023,doc-08-chunk-001
+deepseek,Eddie Jones,doc-06-chunk-000
+deepseek,Eddie Jones,doc-06-chunk-001
+deepseek,Eddie Jones,doc-08-chunk-001
+deepseek,Eddie Jones,doc-10-chunk-000
+deepseek,Jamaica,doc-07-chunk-000
+deepseek,Jamaica,doc-07-chunk-001
+deepseek,Jamaica,doc-07-chunk-002
+deepseek,Jamaica,doc-35-chunk-001
+deepseek,Jamaica,doc-35-chunk-002
+deepseek,Canada,doc-07-chunk-000
+deepseek,Canada,doc-07-chunk-001
+deepseek,Canada,doc-07-chunk-002
+deepseek,Canada,doc-35-chunk-001
+deepseek,Canada,doc-35-chunk-002
+deepseek,Stephen Eustaquio,doc-07-chunk-000
+deepseek,Stephen Eustaquio,doc-07-chunk-001
+deepseek,Stephen Eustaquio,doc-35-chunk-000
+deepseek,Jonathan David,doc-07-chunk-000
+deepseek,Jonathan David,doc-07-chunk-001
+deepseek,Jonathan David,doc-07-chunk-002
+deepseek,Jonathan David,doc-35-chunk-002
+deepseek,Shamar Nicholson,doc-07-chunk-000
+deepseek,Shamar Nicholson,doc-07-chunk-001
+deepseek,Shamar Nicholson,doc-07-chunk-002
+deepseek,Shamar Nicholson,doc-35-chunk-000
+deepseek,Shamar Nicholson,doc-35-chunk-001
+deepseek,CONCACAF Nations League,doc-07-chunk-000
+deepseek,CONCACAF Nations League,doc-07-chunk-004
+deepseek,CONCACAF Nations League,doc-07-chunk-005
+deepseek,CONCACAF Nations League,doc-35-chunk-000
+deepseek,CONCACAF Nations League,doc-35-chunk-002
+deepseek,Copa America 2024,doc-07-chunk-000
+deepseek,Copa America 2024,doc-07-chunk-001
+deepseek,Copa America 2024,doc-35-chunk-000
+deepseek,BMO Field,doc-07-chunk-000
+deepseek,BMO Field,doc-35-chunk-000
+deepseek,BMO Field,doc-35-chunk-001
+deepseek,BMO Field,doc-35-chunk-002
+deepseek,Cyle Larin,doc-07-chunk-000
+deepseek,Cyle Larin,doc-07-chunk-001
+deepseek,Cyle Larin,doc-07-chunk-002
+deepseek,Cyle Larin,doc-35-chunk-001
+deepseek,Leon Bailey,doc-07-chunk-000
+deepseek,Leon Bailey,doc-07-chunk-001
+deepseek,Leon Bailey,doc-07-chunk-002
+deepseek,Leon Bailey,doc-07-chunk-003
+deepseek,Leon Bailey,doc-35-chunk-001
+deepseek,Leon Bailey,doc-35-chunk-002
+deepseek,Michail Antonio,doc-07-chunk-000
+deepseek,Michail Antonio,doc-07-chunk-002
+deepseek,Michail Antonio,doc-35-chunk-002
+deepseek,Alphonso Davies,doc-07-chunk-000
+deepseek,Alphonso Davies,doc-07-chunk-001
+deepseek,Alphonso Davies,doc-07-chunk-002
+deepseek,Alphonso Davies,doc-35-chunk-000
+deepseek,Alphonso Davies,doc-35-chunk-001
+deepseek,Alphonso Davies,doc-35-chunk-002
+deepseek,Steven Vitoria,doc-07-chunk-000
+deepseek,Steven Vitoria,doc-07-chunk-002
+deepseek,Steven Vitoria,doc-35-chunk-002
+deepseek,Andre Blake,doc-07-chunk-001
+deepseek,Andre Blake,doc-07-chunk-002
+deepseek,Andre Blake,doc-35-chunk-000
+deepseek,Andre Blake,doc-35-chunk-001
+deepseek,Trivante Stewart,doc-07-chunk-002
+deepseek,Trivante Stewart,doc-35-chunk-002
+deepseek,Bobby De Cordova-Reid,doc-07-chunk-002
+deepseek,Bobby De Cordova-Reid,doc-35-chunk-000
+deepseek,Bobby De Cordova-Reid,doc-35-chunk-002
+deepseek,Ismael Kone,doc-07-chunk-002
+deepseek,Ismael Kone,doc-35-chunk-000
+deepseek,Ismael Kone,doc-35-chunk-001
+deepseek,OneSoccer,doc-07-chunk-004
+deepseek,OneSoccer,doc-07-chunk-005
+deepseek,OneSoccer,doc-35-chunk-002
+deepseek,Sportsnet,doc-07-chunk-005
+deepseek,Sportsnet,doc-31-chunk-003
+deepseek,Cory Burke,doc-07-chunk-005
+deepseek,Cory Burke,doc-35-chunk-002
+deepseek,Paramount+,doc-07-chunk-005
+deepseek,Paramount+,doc-35-chunk-002
+deepseek,Peacock,doc-08-chunk-000
+deepseek,Peacock,doc-11-chunk-004
+deepseek,Peacock,doc-11-chunk-005
+deepseek,Peacock,doc-15-chunk-003
+deepseek,South Africa Rugby Team,doc-08-chunk-001
+deepseek,South Africa Rugby Team,doc-22-chunk-000
+deepseek,France Rugby Team,doc-08-chunk-001
+deepseek,France Rugby Team,doc-22-chunk-000
+deepseek,Thomas Ramos,doc-08-chunk-001
+deepseek,Thomas Ramos,doc-30-chunk-000
+deepseek,All Blacks,doc-08-chunk-001
+deepseek,All Blacks,doc-22-chunk-001
+deepseek,Patrick Mahomes,doc-09-chunk-000
+deepseek,Patrick Mahomes,doc-28-chunk-000
+deepseek,Patrick Mahomes,doc-28-chunk-001
+deepseek,Patrick Mahomes,doc-41-chunk-000
+deepseek,Patrick Mahomes,doc-42-chunk-001
+deepseek,Patrick Mahomes,doc-42-chunk-006
+deepseek,Maxx Crosby,doc-09-chunk-000
+deepseek,Maxx Crosby,doc-29-chunk-001
+deepseek,Maxx Crosby,doc-29-chunk-002
+deepseek,Aidan O'Connell,doc-09-chunk-000
+deepseek,Aidan O'Connell,doc-28-chunk-001
+deepseek,Aidan O'Connell,doc-29-chunk-003
+deepseek,Travis Kelce,doc-09-chunk-000
+deepseek,Travis Kelce,doc-13-chunk-000
+deepseek,Travis Kelce,doc-41-chunk-000
+deepseek,Travis Kelce,doc-42-chunk-006
+deepseek,Jalen Hurts,doc-09-chunk-000
+deepseek,Jalen Hurts,doc-15-chunk-000
+deepseek,Jalen Hurts,doc-15-chunk-001
+deepseek,Jalen Hurts,doc-15-chunk-002
+deepseek,Jalen Hurts,doc-41-chunk-000
+deepseek,Jalen Hurts,doc-42-chunk-006
+deepseek,Brock Purdy,doc-09-chunk-000
+deepseek,Brock Purdy,doc-09-chunk-001
+deepseek,Brock Purdy,doc-41-chunk-000
+deepseek,Brock Purdy,doc-42-chunk-006
+deepseek,Mark Andrews,doc-09-chunk-001
+deepseek,Mark Andrews,doc-42-chunk-001
+deepseek,Jackson,doc-11-chunk-001
+deepseek,Jackson,doc-12-chunk-001
+deepseek,Jon Dahl Tomasson,doc-12-chunk-000
+deepseek,Jon Dahl Tomasson,doc-44-chunk-000
+deepseek,Carabao Cup,doc-12-chunk-000
+deepseek,Carabao Cup,doc-23-chunk-001
+deepseek,Todd Boehly,doc-12-chunk-000
+deepseek,Todd Boehly,doc-39-chunk-002
+deepseek,Newcastle United,doc-12-chunk-000
+deepseek,Newcastle United,doc-33-chunk-001
+deepseek,Liverpool,doc-12-chunk-000
+deepseek,Liverpool,doc-23-chunk-000
+deepseek,Liverpool,doc-38-chunk-000
+deepseek,Liverpool,doc-38-chunk-001
+deepseek,Everton,doc-12-chunk-000
+deepseek,Everton,doc-38-chunk-000
+deepseek,Fulham,doc-12-chunk-000
+deepseek,Fulham,doc-23-chunk-000
+deepseek,Fulham,doc-23-chunk-001
+deepseek,Darwin Núñez,doc-12-chunk-000
+deepseek,Darwin Núñez,doc-38-chunk-000
+deepseek,Manchester United,doc-12-chunk-000
+deepseek,Manchester United,doc-23-chunk-000
+deepseek,Manchester United,doc-23-chunk-001
+deepseek,Manchester United,doc-36-chunk-000
+deepseek,Manchester United,doc-36-chunk-001
+deepseek,Arsenal,doc-12-chunk-000
+deepseek,Arsenal,doc-23-chunk-000
+deepseek,Arsenal,doc-23-chunk-001
+deepseek,Bournemouth,doc-12-chunk-000
+deepseek,Bournemouth,doc-38-chunk-000
+deepseek,FanDuel,doc-13-chunk-000
+deepseek,FanDuel,doc-49-chunk-000
+deepseek,Matthew Stafford,doc-13-chunk-000
+deepseek,Matthew Stafford,doc-13-chunk-001
+deepseek,Matthew Stafford,doc-42-chunk-005
+deepseek,Deebo Samuel,doc-13-chunk-000
+deepseek,Deebo Samuel,doc-13-chunk-001
+deepseek,Deebo Samuel,doc-41-chunk-000
+deepseek,Deebo Samuel,doc-42-chunk-006
+deepseek,Puka Nacua,doc-13-chunk-000
+deepseek,Puka Nacua,doc-13-chunk-001
+deepseek,Puka Nacua,doc-42-chunk-005
+deepseek,Rashee Rice,doc-13-chunk-000
+deepseek,Rashee Rice,doc-13-chunk-001
+deepseek,Rashee Rice,doc-28-chunk-001
+deepseek,Rashee Rice,doc-42-chunk-000
+deepseek,Rashee Rice,doc-42-chunk-001
+deepseek,Rashee Rice,doc-42-chunk-005
+deepseek,Rashee Rice,doc-42-chunk-006
+deepseek,Will Levis,doc-13-chunk-000
+deepseek,Will Levis,doc-13-chunk-001
+deepseek,Will Levis,doc-42-chunk-003
+deepseek,Jayden Reed,doc-13-chunk-001
+deepseek,Jayden Reed,doc-42-chunk-006
+deepseek,Christian Watson,doc-13-chunk-001
+deepseek,Christian Watson,doc-20-chunk-000
+deepseek,Christian Watson,doc-42-chunk-004
+deepseek,Christian Watson,doc-42-chunk-006
+deepseek,Jordan Love,doc-13-chunk-001
+deepseek,Jordan Love,doc-42-chunk-001
+deepseek,Jordan Love,doc-42-chunk-006
+deepseek,Derek Carr,doc-13-chunk-001
+deepseek,Derek Carr,doc-42-chunk-002
+deepseek,SuperDraft,doc-13-chunk-001
+deepseek,SuperDraft,doc-28-chunk-000
+deepseek,SuperDraft,doc-28-chunk-001
+deepseek,Tyler Conklin,doc-13-chunk-001
+deepseek,Tyler Conklin,doc-42-chunk-002
+deepseek,Tyler Conklin,doc-42-chunk-003
+deepseek,Monday Night Football,doc-14-chunk-000
+deepseek,Monday Night Football,doc-29-chunk-000
+deepseek,Justin Fields,doc-14-chunk-000
+deepseek,Justin Fields,doc-14-chunk-001
+deepseek,Justin Fields,doc-14-chunk-002
+deepseek,Justin Fields,doc-14-chunk-003
+deepseek,Justin Fields,doc-21-chunk-000
+deepseek,T.J. Hockenson,doc-14-chunk-000
+deepseek,T.J. Hockenson,doc-14-chunk-001
+deepseek,T.J. Hockenson,doc-14-chunk-002
+deepseek,T.J. Hockenson,doc-14-chunk-003
+deepseek,T.J. Hockenson,doc-41-chunk-004
+deepseek,NFC North,doc-14-chunk-000
+deepseek,NFC North,doc-20-chunk-000
+deepseek,Matt Eberflus,doc-14-chunk-001
+deepseek,Matt Eberflus,doc-20-chunk-000
+deepseek,Matt Eberflus,doc-21-chunk-000
+deepseek,Darnell Mooney,doc-14-chunk-001
+deepseek,Darnell Mooney,doc-14-chunk-002
+deepseek,Darnell Mooney,doc-21-chunk-000
+deepseek,Joe Buck,doc-14-chunk-003
+deepseek,Joe Buck,doc-29-chunk-003
+deepseek,Troy Aikman,doc-14-chunk-003
+deepseek,Troy Aikman,doc-29-chunk-003
+deepseek,Lisa Salters,doc-14-chunk-003
+deepseek,Lisa Salters,doc-29-chunk-003
+deepseek,Adam Schefter,doc-14-chunk-003
+deepseek,Adam Schefter,doc-29-chunk-003
+deepseek,Adam Schefter,doc-40-chunk-000
+deepseek,A.J. Brown,doc-15-chunk-000
+deepseek,A.J. Brown,doc-15-chunk-001
+deepseek,A.J. Brown,doc-41-chunk-000
+deepseek,A.J. Brown,doc-42-chunk-006
+deepseek,Tua Tagovailoa,doc-15-chunk-000
+deepseek,Tua Tagovailoa,doc-15-chunk-001
+deepseek,Tua Tagovailoa,doc-15-chunk-002
+deepseek,Tua Tagovailoa,doc-15-chunk-003
+deepseek,Tua Tagovailoa,doc-41-chunk-001
+deepseek,Tua Tagovailoa,doc-42-chunk-004
+deepseek,DeVonta Smith,doc-15-chunk-000
+deepseek,DeVonta Smith,doc-15-chunk-001
+deepseek,DeVonta Smith,doc-15-chunk-002
+deepseek,DeVonta Smith,doc-41-chunk-000
+deepseek,DeVonta Smith,doc-42-chunk-006
+deepseek,Jaylen Waddle,doc-15-chunk-000
+deepseek,Jaylen Waddle,doc-15-chunk-001
+deepseek,Jaylen Waddle,doc-15-chunk-002
+deepseek,Jaylen Waddle,doc-42-chunk-004
+deepseek,Dallas Goedert,doc-15-chunk-000
+deepseek,Dallas Goedert,doc-15-chunk-002
+deepseek,Dallas Goedert,doc-41-chunk-000
+deepseek,Mike McDaniel,doc-15-chunk-000
+deepseek,Mike McDaniel,doc-28-chunk-000
+deepseek,Mike McDaniel,doc-28-chunk-001
+deepseek,Tyreek Hill,doc-15-chunk-001
+deepseek,Tyreek Hill,doc-15-chunk-002
+deepseek,Tyreek Hill,doc-15-chunk-003
+deepseek,Tyreek Hill,doc-28-chunk-001
+deepseek,Tyreek Hill,doc-41-chunk-004
+deepseek,Tyreek Hill,doc-42-chunk-004
+deepseek,Jaelan Phillips,doc-15-chunk-001
+deepseek,Jaelan Phillips,doc-15-chunk-002
+deepseek,Jaelan Phillips,doc-42-chunk-003
+deepseek,Jake Elliott,doc-15-chunk-002
+deepseek,Jake Elliott,doc-41-chunk-003
+deepseek,England Women's National Football Team,doc-16-chunk-000
+deepseek,England Women's National Football Team,doc-26-chunk-000
+deepseek,Ella Toone,doc-16-chunk-000
+deepseek,Ella Toone,doc-26-chunk-001
+deepseek,Chloe Kelly,doc-16-chunk-000
+deepseek,Chloe Kelly,doc-26-chunk-000
+deepseek,Chloe Kelly,doc-26-chunk-001
+deepseek,Georgia Stanway,doc-16-chunk-000
+deepseek,Georgia Stanway,doc-26-chunk-000
+deepseek,Georgia Stanway,doc-26-chunk-001
+deepseek,Alessia Russo,doc-16-chunk-000
+deepseek,Alessia Russo,doc-26-chunk-000
+deepseek,Alessia Russo,doc-26-chunk-001
+deepseek,Jess Carter,doc-16-chunk-000
+deepseek,Jess Carter,doc-26-chunk-001
+deepseek,Esme Morgan,doc-16-chunk-000
+deepseek,Esme Morgan,doc-26-chunk-001
+deepseek,Alex Greenwood,doc-16-chunk-000
+deepseek,Alex Greenwood,doc-26-chunk-000
+deepseek,Alex Greenwood,doc-26-chunk-001
+deepseek,Mary Earps,doc-16-chunk-000
+deepseek,Mary Earps,doc-26-chunk-000
+deepseek,Mary Earps,doc-26-chunk-001
+deepseek,Sarina Wiegman,doc-16-chunk-000
+deepseek,Sarina Wiegman,doc-26-chunk-000
+deepseek,Sarina Wiegman,doc-39-chunk-000
+deepseek,Netherlands Women's National Football Team,doc-16-chunk-000
+deepseek,Netherlands Women's National Football Team,doc-26-chunk-000
+deepseek,Wembley Stadium,doc-16-chunk-000
+deepseek,Wembley Stadium,doc-26-chunk-000
+deepseek,Paris,doc-16-chunk-000
+deepseek,Paris,doc-22-chunk-001
+deepseek,Kyle Larson,doc-18-chunk-000
+deepseek,Kyle Larson,doc-47-chunk-000
+deepseek,Baker Mayfield,doc-19-chunk-000
+deepseek,Baker Mayfield,doc-19-chunk-001
+deepseek,Baker Mayfield,doc-42-chunk-001
+deepseek,Baker Mayfield,doc-42-chunk-004
+deepseek,NFC South,doc-19-chunk-000
+deepseek,NFC South,doc-20-chunk-000
+deepseek,Chris Godwin,doc-19-chunk-000
+deepseek,Chris Godwin,doc-42-chunk-004
+deepseek,Kirk Cousins,doc-19-chunk-000
+deepseek,Kirk Cousins,doc-41-chunk-004
+deepseek,Mike Evans,doc-19-chunk-000
+deepseek,Mike Evans,doc-42-chunk-004
+deepseek,DaRon Bland,doc-20-chunk-000
+deepseek,DaRon Bland,doc-42-chunk-000
+deepseek,Daniel Jones,doc-20-chunk-000
+deepseek,Daniel Jones,doc-28-chunk-001
+deepseek,Kyler Murray,doc-20-chunk-000
+deepseek,Kyler Murray,doc-42-chunk-001
+deepseek,Kyler Murray,doc-42-chunk-003
+deepseek,Cooper Kupp,doc-20-chunk-000
+deepseek,Cooper Kupp,doc-42-chunk-000
+deepseek,Cooper Kupp,doc-42-chunk-005
+deepseek,Kyle Shanahan,doc-20-chunk-000
+deepseek,Kyle Shanahan,doc-41-chunk-000
+deepseek,Geno Smith,doc-20-chunk-000
+deepseek,Geno Smith,doc-28-chunk-000
+deepseek,Geno Smith,doc-42-chunk-000
+deepseek,Geno Smith,doc-42-chunk-001
+deepseek,Desmond Ridder,doc-20-chunk-000
+deepseek,Desmond Ridder,doc-20-chunk-001
+deepseek,Desmond Ridder,doc-41-chunk-004
+deepseek,David Tepper,doc-20-chunk-001
+deepseek,David Tepper,doc-40-chunk-000
+deepseek,David Njoku,doc-21-chunk-000
+deepseek,David Njoku,doc-42-chunk-001
+deepseek,David Njoku,doc-42-chunk-005
+deepseek,Joe Flacco,doc-21-chunk-000
+deepseek,Joe Flacco,doc-42-chunk-005
+deepseek,Myles Garrett,doc-21-chunk-000
+deepseek,Myles Garrett,doc-41-chunk-000
+deepseek,Rugby World Cup,doc-22-chunk-000
+deepseek,Rugby World Cup,doc-30-chunk-001
+deepseek,Aston Villa,doc-23-chunk-000
+deepseek,Aston Villa,doc-38-chunk-000
+deepseek,Burnley,doc-23-chunk-000
+deepseek,Burnley,doc-23-chunk-001
+deepseek,Burnley,doc-38-chunk-000
+deepseek,Brentford,doc-23-chunk-000
+deepseek,Brentford,doc-23-chunk-001
+deepseek,Brentford,doc-36-chunk-000
+deepseek,Newcastle,doc-23-chunk-000
+deepseek,Newcastle,doc-23-chunk-001
+deepseek,Newcastle,doc-38-chunk-000
+deepseek,Brighton,doc-23-chunk-000
+deepseek,Brighton,doc-23-chunk-001
+deepseek,Brighton,doc-38-chunk-000
+deepseek,Brighton,doc-38-chunk-001
+deepseek,Michigan Wolverines,doc-24-chunk-000
+deepseek,Michigan Wolverines,doc-24-chunk-001
+deepseek,Michigan Wolverines,doc-45-chunk-000
+deepseek,Michigan Wolverines,doc-48-chunk-000
+deepseek,Jim Harbaugh,doc-24-chunk-000
+deepseek,Jim Harbaugh,doc-24-chunk-001
+deepseek,Jim Harbaugh,doc-48-chunk-000
+deepseek,Penn State Nittany Lions,doc-24-chunk-000
+deepseek,Penn State Nittany Lions,doc-48-chunk-000
+deepseek,Sherrone Moore,doc-24-chunk-000
+deepseek,Sherrone Moore,doc-24-chunk-001
+deepseek,Sherrone Moore,doc-48-chunk-000
+deepseek,Ohio State Buckeyes,doc-24-chunk-000
+deepseek,Ohio State Buckeyes,doc-24-chunk-001
+deepseek,Ohio State Buckeyes,doc-45-chunk-000
+deepseek,Ohio State Buckeyes,doc-48-chunk-000
+deepseek,Ohio State Buckeyes,doc-48-chunk-001
+deepseek,Conor Stallions,doc-24-chunk-000
+deepseek,Conor Stallions,doc-48-chunk-000
+deepseek,Conor Stallions,doc-48-chunk-001
+deepseek,Big Ten Conference,doc-24-chunk-000
+deepseek,Big Ten Conference,doc-24-chunk-001
+deepseek,Big Ten Conference,doc-34-chunk-000
+deepseek,Big Ten Conference,doc-34-chunk-001
+deepseek,Big Ten Conference,doc-48-chunk-000
+deepseek,Blake Corum,doc-24-chunk-000
+deepseek,Blake Corum,doc-48-chunk-000
+deepseek,J.J. McCarthy,doc-24-chunk-000
+deepseek,J.J. McCarthy,doc-48-chunk-000
+deepseek,Marvin Harrison Jr.,doc-24-chunk-000
+deepseek,Marvin Harrison Jr.,doc-48-chunk-001
+deepseek,The Game,doc-24-chunk-000
+deepseek,The Game,doc-24-chunk-001
+deepseek,The Game,doc-48-chunk-000
+deepseek,NCAA,doc-24-chunk-001
+deepseek,NCAA,doc-48-chunk-001
+deepseek,College Football Playoff Committee,doc-24-chunk-001
+deepseek,College Football Playoff Committee,doc-45-chunk-001
+deepseek,Georgia Bulldogs,doc-24-chunk-001
+deepseek,Georgia Bulldogs,doc-45-chunk-000
+deepseek,Inter Miami,doc-25-chunk-000
+deepseek,Inter Miami,doc-25-chunk-001
+deepseek,Inter Miami,doc-25-chunk-002
+deepseek,Inter Miami,doc-25-chunk-003
+deepseek,Inter Miami,doc-25-chunk-004
+deepseek,Inter Miami,doc-25-chunk-005
+deepseek,Inter Miami,doc-33-chunk-000
+deepseek,Inter Miami,doc-33-chunk-001
+deepseek,Inter Miami,doc-37-chunk-000
+deepseek,Inter Miami,doc-37-chunk-001
+deepseek,Inter Miami,doc-37-chunk-002
+deepseek,Inter Miami,doc-37-chunk-004
+deepseek,FC Cincinnati,doc-25-chunk-000
+deepseek,FC Cincinnati,doc-25-chunk-001
+deepseek,FC Cincinnati,doc-25-chunk-002
+deepseek,FC Cincinnati,doc-25-chunk-003
+deepseek,FC Cincinnati,doc-25-chunk-004
+deepseek,FC Cincinnati,doc-25-chunk-005
+deepseek,FC Cincinnati,doc-37-chunk-001
+deepseek,FC Cincinnati,doc-37-chunk-002
+deepseek,Lionel Messi,doc-25-chunk-000
+deepseek,Lionel Messi,doc-25-chunk-001
+deepseek,Lionel Messi,doc-25-chunk-002
+deepseek,Lionel Messi,doc-25-chunk-003
+deepseek,Lionel Messi,doc-25-chunk-004
+deepseek,Lionel Messi,doc-33-chunk-000
+deepseek,Lionel Messi,doc-33-chunk-001
+deepseek,Lionel Messi,doc-37-chunk-000
+deepseek,Lionel Messi,doc-37-chunk-002
+deepseek,Lionel Messi,doc-37-chunk-003
+deepseek,Lionel Messi,doc-37-chunk-004
+deepseek,Drake Callender,doc-25-chunk-000
+deepseek,Drake Callender,doc-25-chunk-001
+deepseek,Drake Callender,doc-25-chunk-002
+deepseek,Drake Callender,doc-37-chunk-000
+deepseek,Drake Callender,doc-37-chunk-001
+deepseek,Drake Callender,doc-37-chunk-002
+deepseek,CF Montreal,doc-25-chunk-000
+deepseek,CF Montreal,doc-25-chunk-001
+deepseek,CF Montreal,doc-25-chunk-003
+deepseek,CF Montreal,doc-37-chunk-001
+deepseek,Josef Martinez,doc-25-chunk-001
+deepseek,Josef Martinez,doc-25-chunk-002
+deepseek,Josef Martinez,doc-37-chunk-001
+deepseek,Josef Martinez,doc-37-chunk-002
+deepseek,Robert Taylor,doc-25-chunk-001
+deepseek,Robert Taylor,doc-37-chunk-001
+deepseek,Robert Taylor,doc-37-chunk-002
+deepseek,DeAndre Yedlin,doc-25-chunk-001
+deepseek,DeAndre Yedlin,doc-25-chunk-002
+deepseek,DeAndre Yedlin,doc-37-chunk-001
+deepseek,DeAndre Yedlin,doc-37-chunk-002
+deepseek,Tomas Aviles,doc-25-chunk-001
+deepseek,Tomas Aviles,doc-25-chunk-002
+deepseek,Tomas Aviles,doc-25-chunk-004
+deepseek,Tomas Aviles,doc-37-chunk-004
+deepseek,Gerardo Martino,doc-25-chunk-001
+deepseek,Gerardo Martino,doc-25-chunk-004
+deepseek,Gerardo Martino,doc-37-chunk-000
+deepseek,Gerardo Martino,doc-37-chunk-001
+deepseek,Gerardo Martino,doc-37-chunk-003
+deepseek,Major League Soccer,doc-25-chunk-001
+deepseek,Major League Soccer,doc-37-chunk-000
+deepseek,Major League Soccer,doc-37-chunk-001
+deepseek,Major League Soccer,doc-37-chunk-003
+deepseek,MLS Playoff Race,doc-25-chunk-001
+deepseek,MLS Playoff Race,doc-37-chunk-002
+deepseek,Facundo Farias,doc-25-chunk-002
+deepseek,Facundo Farias,doc-37-chunk-000
+deepseek,Facundo Farias,doc-37-chunk-001
+deepseek,Facundo Farias,doc-37-chunk-002
+deepseek,Benja Cremaschi,doc-25-chunk-002
+deepseek,Benja Cremaschi,doc-37-chunk-001
+deepseek,Sergio Busquets,doc-25-chunk-002
+deepseek,Sergio Busquets,doc-37-chunk-000
+deepseek,Sergio Busquets,doc-37-chunk-001
+deepseek,Sergio Busquets,doc-37-chunk-002
+deepseek,Noah Allen,doc-25-chunk-002
+deepseek,Noah Allen,doc-37-chunk-002
+deepseek,Inter Miami CF,doc-25-chunk-002
+deepseek,Inter Miami CF,doc-37-chunk-003
+deepseek,Michelle Kaufman,doc-25-chunk-003
+deepseek,Michelle Kaufman,doc-37-chunk-003
+deepseek,Franco Panizo,doc-25-chunk-003
+deepseek,Franco Panizo,doc-37-chunk-004
+deepseek,Chicago Fire,doc-25-chunk-003
+deepseek,Chicago Fire,doc-37-chunk-000
+deepseek,Chicago Fire,doc-37-chunk-001
+deepseek,Chicago Fire,doc-37-chunk-002
+deepseek,Chicago Fire,doc-37-chunk-004
+deepseek,Charlotte FC,doc-25-chunk-003
+deepseek,Charlotte FC,doc-37-chunk-001
+deepseek,Charlotte FC,doc-37-chunk-002
+deepseek,Jordi Alba,doc-25-chunk-004
+deepseek,Jordi Alba,doc-37-chunk-003
+deepseek,Jordi Alba,doc-37-chunk-004
+deepseek,Leonardo Campana,doc-25-chunk-004
+deepseek,Leonardo Campana,doc-37-chunk-004
+deepseek,Gregore,doc-25-chunk-004
+deepseek,Gregore,doc-37-chunk-004
+deepseek,MLS Season Pass,doc-25-chunk-004
+deepseek,MLS Season Pass,doc-37-chunk-004
+deepseek,Millie Bright,doc-26-chunk-001
+deepseek,Millie Bright,doc-39-chunk-002
+deepseek,St. Louis Cardinals,doc-27-chunk-001
+deepseek,St. Louis Cardinals,doc-49-chunk-002
+deepseek,Chiefs,doc-28-chunk-000
+deepseek,Chiefs,doc-42-chunk-006
+deepseek,Seahawks,doc-28-chunk-000
+deepseek,Seahawks,doc-42-chunk-005
+deepseek,Ravens,doc-28-chunk-000
+deepseek,Ravens,doc-42-chunk-005
+deepseek,Bryce Young,doc-28-chunk-000
+deepseek,Bryce Young,doc-40-chunk-000
+deepseek,Bryce Young,doc-40-chunk-001
+deepseek,Bryce Young,doc-42-chunk-004
+deepseek,Gardner Minshew,doc-28-chunk-000
+deepseek,Gardner Minshew,doc-41-chunk-004
+deepseek,Gardner Minshew,doc-42-chunk-003
+deepseek,DK Metcalf,doc-28-chunk-000
+deepseek,DK Metcalf,doc-42-chunk-000
+deepseek,Caesars Sportsbook,doc-28-chunk-000
+deepseek,Caesars Sportsbook,doc-49-chunk-000
+deepseek,Caesars Sportsbook,doc-49-chunk-001
+deepseek,Germany,doc-28-chunk-000
+deepseek,Germany,doc-32-chunk-000
+deepseek,Jahan Dotson,doc-28-chunk-001
+deepseek,Jahan Dotson,doc-42-chunk-004
+deepseek,Jimmy Garoppolo,doc-28-chunk-001
+deepseek,Jimmy Garoppolo,doc-29-chunk-000
+deepseek,Jimmy Garoppolo,doc-29-chunk-001
+deepseek,Jimmy Garoppolo,doc-29-chunk-002
+deepseek,Jimmy Garoppolo,doc-29-chunk-003
+deepseek,Justin Herbert,doc-28-chunk-001
+deepseek,Justin Herbert,doc-42-chunk-002
+deepseek,Curtis Samuel,doc-28-chunk-001
+deepseek,Curtis Samuel,doc-42-chunk-000
+deepseek,Curtis Samuel,doc-42-chunk-004
+deepseek,Terry McLaurin,doc-28-chunk-001
+deepseek,Terry McLaurin,doc-42-chunk-004
+deepseek,Terry McLaurin,doc-42-chunk-005
+deepseek,Jared Goff,doc-29-chunk-000
+deepseek,Jared Goff,doc-29-chunk-001
+deepseek,Jared Goff,doc-29-chunk-002
+deepseek,Jared Goff,doc-41-chunk-004
+deepseek,Jared Goff,doc-42-chunk-002
+deepseek,Amon-Ra St. Brown,doc-29-chunk-000
+deepseek,Amon-Ra St. Brown,doc-29-chunk-001
+deepseek,Amon-Ra St. Brown,doc-29-chunk-002
+deepseek,Amon-Ra St. Brown,doc-29-chunk-003
+deepseek,Amon-Ra St. Brown,doc-42-chunk-002
+deepseek,Alex Anzalone,doc-29-chunk-000
+deepseek,Alex Anzalone,doc-42-chunk-002
+deepseek,Sam LaPorta,doc-29-chunk-001
+deepseek,Sam LaPorta,doc-29-chunk-002
+deepseek,Sam LaPorta,doc-42-chunk-002
+deepseek,Max Scherzer,doc-31-chunk-000
+deepseek,Max Scherzer,doc-31-chunk-001
+deepseek,Max Scherzer,doc-31-chunk-002
+deepseek,Max Scherzer,doc-43-chunk-000
+deepseek,Emmanuel Rivera,doc-31-chunk-000
+deepseek,Emmanuel Rivera,doc-43-chunk-001
+deepseek,Andrew Saalfrank,doc-31-chunk-000
+deepseek,Andrew Saalfrank,doc-43-chunk-001
+deepseek,Ketel Marte,doc-31-chunk-000
+deepseek,Ketel Marte,doc-31-chunk-001
+deepseek,Ketel Marte,doc-31-chunk-002
+deepseek,Ketel Marte,doc-43-chunk-001
+deepseek,Pavin Smith,doc-31-chunk-000
+deepseek,Pavin Smith,doc-43-chunk-001
+deepseek,Brandon Pfaadt,doc-31-chunk-001
+deepseek,Brandon Pfaadt,doc-31-chunk-002
+deepseek,Brandon Pfaadt,doc-43-chunk-000
+deepseek,2023 World Series,doc-31-chunk-002
+deepseek,2023 World Series,doc-31-chunk-003
+deepseek,2023 World Series,doc-31-chunk-004
+deepseek,2023 World Series,doc-43-chunk-000
+deepseek,Gregg Berhalter,doc-32-chunk-000
+deepseek,Gregg Berhalter,doc-32-chunk-001
+deepseek,Gregg Berhalter,doc-39-chunk-000
+deepseek,Gregg Berhalter,doc-39-chunk-001
+deepseek,New York Red Bulls,doc-33-chunk-000
+deepseek,New York Red Bulls,doc-33-chunk-001
+deepseek,New York Red Bulls,doc-37-chunk-001
+deepseek,New York Red Bulls,doc-37-chunk-002
+deepseek,College Football Playoff,doc-34-chunk-000
+deepseek,College Football Playoff,doc-45-chunk-000
+deepseek,College Football Playoff,doc-48-chunk-000
+deepseek,Ohio State,doc-34-chunk-001
+deepseek,Ohio State,doc-45-chunk-001
+deepseek,Lowe,doc-35-chunk-002
+deepseek,Lowe,doc-43-chunk-001
+deepseek,Kamal Miller,doc-35-chunk-002
+deepseek,Kamal Miller,doc-37-chunk-002
+deepseek,Cristiano Ronaldo,doc-37-chunk-003
+deepseek,Cristiano Ronaldo,doc-44-chunk-001
+deepseek,Olympics,doc-39-chunk-002
+deepseek,Olympics,doc-44-chunk-001
+deepseek,Matt Rhule,doc-40-chunk-000
+deepseek,Matt Rhule,doc-41-chunk-003
+deepseek,Thomas Brown,doc-40-chunk-000
+deepseek,Thomas Brown,doc-42-chunk-004
+deepseek,Adam Thielen,doc-40-chunk-000
+deepseek,Adam Thielen,doc-42-chunk-001
+deepseek,Adam Thielen,doc-42-chunk-004
+deepseek,BetMGM,doc-41-chunk-000
+deepseek,BetMGM,doc-49-chunk-000
+deepseek,Joe Burrow,doc-41-chunk-002
+deepseek,Joe Burrow,doc-49-chunk-002
+deepseek,Josh Allen,doc-41-chunk-003
+deepseek,Josh Allen,doc-41-chunk-004
+deepseek,Josh Allen,doc-42-chunk-001
+deepseek,Ja'Marr Chase,doc-42-chunk-006
+deepseek,Ja'Marr Chase,doc-49-chunk-002
+deepseek,Louisville Cardinals,doc-45-chunk-000
+deepseek,Louisville Cardinals,doc-49-chunk-001
+deepseek,Louisville Cardinals,doc-49-chunk-002
+deepseek,Georgia,doc-45-chunk-001
+deepseek,Georgia,doc-48-chunk-001

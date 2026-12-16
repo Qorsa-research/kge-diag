@@ -1,0 +1,2936 @@
+build,node,order,neighbour,chunk_ids
+qwen,Tottenham,1,Chelsea,doc-00-chunk-000 doc-23-chunk-001
+qwen,Tottenham,2,Mauricio Pochettino,doc-00-chunk-000
+qwen,Tottenham,3,Ange Postecoglou,doc-00-chunk-000
+qwen,Tottenham,4,Dejan Kulusevski,doc-00-chunk-000
+qwen,Tottenham,5,Cristian Romero,doc-00-chunk-000
+qwen,Tottenham,6,Enzo Fernandez,doc-00-chunk-000
+qwen,Tottenham,7,Pape Matar Sarr,doc-00-chunk-000
+qwen,Tottenham,8,Son Heung-min,doc-00-chunk-000
+qwen,Chelsea,1,Tottenham,doc-00-chunk-000 doc-23-chunk-001
+qwen,Chelsea,2,Raheem Sterling,doc-00-chunk-000
+qwen,Chelsea,3,Cole Palmer,doc-00-chunk-000
+qwen,Chelsea,4,Destiny Udogie,doc-00-chunk-000
+qwen,Chelsea,5,Robert Sanchez,doc-00-chunk-000
+qwen,Chelsea,6,Guglielmo Vicario,doc-00-chunk-000
+qwen,Chelsea,7,Moises Caicedo,doc-00-chunk-000
+qwen,Chelsea,8,Stamford Bridge,doc-00-chunk-000 doc-12-chunk-000
+qwen,Mauricio Pochettino,1,Tottenham,doc-00-chunk-000
+qwen,Mauricio Pochettino,2,Raheem Sterling,doc-12-chunk-000
+qwen,Mauricio Pochettino,3,Cole Palmer,doc-12-chunk-000
+qwen,Mauricio Pochettino,4,Reece James,doc-12-chunk-000 doc-23-chunk-000
+qwen,Mauricio Pochettino,5,Mikel Arteta,doc-23-chunk-000
+qwen,Mauricio Pochettino,6,Paris Saint-Germain,doc-23-chunk-000
+qwen,Mauricio Pochettino,7,Premier League,doc-23-chunk-000
+qwen,Mauricio Pochettino,8,Carabao Cup,doc-23-chunk-000
+qwen,Raheem Sterling,1,Chelsea,doc-00-chunk-000
+qwen,Raheem Sterling,2,Mauricio Pochettino,doc-12-chunk-000
+qwen,Raheem Sterling,3,Hat-trick,doc-00-chunk-000
+qwen,Raheem Sterling,4,Benoît Badiashile,doc-12-chunk-000
+qwen,Cole Palmer,1,Chelsea,doc-00-chunk-000
+qwen,Cole Palmer,2,Mauricio Pochettino,doc-12-chunk-000
+qwen,Cole Palmer,3,Penalty,doc-00-chunk-000
+qwen,Cole Palmer,4,Enzo Fernández,doc-12-chunk-000
+qwen,Cole Palmer,5,Nutmeg,doc-12-chunk-000
+qwen,Stamford Bridge,1,Chelsea,doc-00-chunk-000 doc-12-chunk-000
+qwen,Premier League,1,Tottenham,doc-00-chunk-000
+qwen,Premier League,2,Chelsea,doc-00-chunk-000 doc-12-chunk-000
+qwen,Premier League,3,Mauricio Pochettino,doc-23-chunk-000
+qwen,Premier League,4,Liverpool FC,doc-38-chunk-000
+qwen,Premier League,5,Everton FC,doc-38-chunk-000
+qwen,VAR,1,Match,doc-00-chunk-000
+qwen,VAR,2,Blackburn,doc-12-chunk-000
+qwen,Red Card,1,Cristian Romero,doc-00-chunk-000
+qwen,Yellow Card,1,Levi Colwill,doc-00-chunk-000
+qwen,Yellow Card,2,Roman Celentano,doc-25-chunk-000
+qwen,Penalty,1,Cole Palmer,doc-00-chunk-000
+qwen,Penalty,2,Blackburn,doc-12-chunk-000
+qwen,Penalty,3,France,doc-30-chunk-000
+qwen,Penalty,4,Bobby De Cordova-Reid,doc-35-chunk-000
+qwen,Match,1,Tottenham,doc-00-chunk-000
+qwen,Match,2,Michael Oliver,doc-00-chunk-000
+qwen,Match,3,VAR,doc-00-chunk-000
+qwen,Match,4,Injury Time,doc-00-chunk-000
+qwen,Match,5,Jamaica,doc-07-chunk-004
+qwen,Match,6,Honduras,doc-07-chunk-004
+qwen,Match,7,takes place at,doc-35-chunk-001
+qwen,Match,8,Joe Dickerson,doc-37-chunk-000
+qwen,James,1,Chelsea,doc-23-chunk-001
+qwen,James,2,Selection Crisis,doc-23-chunk-001
+qwen,Jackson,1,Notre Dame,doc-11-chunk-001
+qwen,Palmer,1,Blackburn,doc-12-chunk-001
+qwen,Palmer,2,Sterling,doc-12-chunk-001
+qwen,Palmer,3,Goal,doc-12-chunk-001
+qwen,Palmer,4,Standing Ovation,doc-12-chunk-001
+qwen,Sterling,1,Palmer,doc-12-chunk-001
+qwen,Sterling,2,Goal,doc-12-chunk-001
+qwen,Sterling,3,Closing Stages,doc-12-chunk-001
+qwen,Pochettino,1,Chelsea,doc-23-chunk-001
+qwen,Manchester City,1,Chelsea,doc-23-chunk-001
+qwen,Manchester City,2,Manchester United,doc-36-chunk-000
+qwen,Manchester City,3,Pep Guardiola,doc-36-chunk-000
+qwen,Manchester City,4,Ederson,doc-36-chunk-000
+qwen,Reece James,1,Mauricio Pochettino,doc-12-chunk-000 doc-23-chunk-000
+qwen,Reece James,2,Blackburn,doc-12-chunk-000
+qwen,Reece James,3,Defence,doc-12-chunk-000
+qwen,Reece James,4,Injury,doc-12-chunk-000
+qwen,Reece James,5,Chelsea FC,doc-23-chunk-000
+qwen,Reece James,6,Hamstring Injury,doc-23-chunk-000
+qwen,Reece James,7,Aston Villa,doc-23-chunk-000
+qwen,Reece James,8,Burnley,doc-23-chunk-000
+qwen,Hail Mary,1,Illawarra Hawks,doc-01-chunk-000
+qwen,Hail Mary,2,Darnell Mooney,doc-21-chunk-000
+qwen,Hail Mary,3,D'Anthony Bell,doc-21-chunk-000
+qwen,Hail Mary,4,Justin Fields,doc-21-chunk-000
+qwen,Hail Mary,5,Joe Flacco,doc-21-chunk-000
+qwen,Hail Mary,6,Myles Garrett,doc-21-chunk-000
+qwen,Hail Mary,7,Tyler Scott,doc-21-chunk-000
+qwen,Hail Mary,8,Cleveland Browns,doc-21-chunk-000
+qwen,Defence,1,Reece James,doc-12-chunk-000
+qwen,Defence,2,Melbourne United,doc-01-chunk-000
+qwen,Turnover,1,Melbourne United,doc-01-chunk-000
+qwen,Turnover,2,Detroit Lions,doc-29-chunk-000
+qwen,Turnover,3,is a problem for,doc-37-chunk-002
+qwen,Injury,1,Reece James,doc-12-chunk-000
+qwen,Injury,2,Illawarra Hawks,doc-01-chunk-000
+qwen,Injury,3,Zylan Cheatham,doc-01-chunk-003
+qwen,Injury,4,impacts,doc-15-chunk-001
+qwen,Injury,5,Lionel Messi,doc-25-chunk-000
+qwen,Injury,6,caused withdrawal,doc-33-chunk-001
+qwen,Rebound,1,Luke Travers,doc-01-chunk-000
+qwen,Team performance,1,Fan support,doc-06-chunk-001
+qwen,Team performance,2,Positive attitude,doc-06-chunk-001
+qwen,Team performance,3,match outcome,doc-36-chunk-000
+qwen,Miller,1,Cairns,doc-01-chunk-001
+qwen,Miller,2,starts,doc-37-chunk-004
+qwen,Phoenix,1,John Cain Arena,doc-01-chunk-001
+qwen,Phoenix,2,NBL,doc-01-chunk-001
+qwen,Phoenix,3,Alan Williams,doc-01-chunk-001
+qwen,Phoenix,4,Mitch Creek,doc-01-chunk-001
+qwen,Phoenix,5,Gary Browne,doc-01-chunk-001
+qwen,Phoenix,6,Will Cummings,doc-01-chunk-001
+qwen,Phoenix,7,Parker Jackson-Cartwright,doc-01-chunk-001
+qwen,Phoenix,8,Finn Delany,doc-01-chunk-001
+qwen,First Quarter,1,Notre Dame,doc-11-chunk-004
+qwen,Third Quarter,1,"Vikings 17, Broncos 9",doc-05-chunk-001
+qwen,Third Quarter,2,Notre Dame,doc-11-chunk-001
+qwen,Third Quarter,3,Lions,doc-29-chunk-001
+qwen,Third Quarter,4,Michigan Wolverines,doc-48-chunk-000
+qwen,Team Performance,1,New Zealand Breakers,doc-01-chunk-003
+qwen,Team Performance,2,Adelaide 36ers,doc-01-chunk-003
+qwen,Team Performance,3,Game Results,doc-45-chunk-000
+qwen,Team Performance,4,College Football Playoff,doc-45-chunk-000
+qwen,Golden State Warriors,1,Anthony Lamb,doc-01-chunk-004
+qwen,Golden State Warriors,2,Kevin Durant,doc-17-chunk-000
+qwen,England,1,1975 ODI World Cup,doc-02-chunk-000
+qwen,England,2,2019 ODI World Cup,doc-02-chunk-000
+qwen,England,3,South Africa,doc-08-chunk-000
+qwen,England,4,Rugby World Cup,doc-08-chunk-000
+qwen,England,5,Owen Farrell,doc-08-chunk-000
+qwen,England,6,Steve Borthwick,doc-08-chunk-000
+qwen,England,7,Liam Heagney,doc-08-chunk-000
+qwen,England,8,Marcus Smith,doc-08-chunk-000
+qwen,India,1,1983 ODI World Cup,doc-02-chunk-000
+qwen,India,2,2011 ODI World Cup,doc-02-chunk-000
+qwen,India,3,1996 ODI World Cup,doc-02-chunk-000
+qwen,India,4,defeated,doc-02-chunk-001
+qwen,India,5,won,doc-02-chunk-001
+qwen,India,6,is_favorable_for,doc-02-chunk-001
+qwen,India,7,Fan Code,doc-08-chunk-000
+qwen,India,8,Rugby World Cup,doc-08-chunk-000
+qwen,Australia,1,1987 ODI World Cup,doc-02-chunk-000
+qwen,Australia,2,1999 ODI World Cup,doc-02-chunk-000
+qwen,Australia,3,2003 ODI World Cup,doc-02-chunk-000
+qwen,Australia,4,2007 ODI World Cup,doc-02-chunk-000
+qwen,Australia,5,2015 ODI World Cup,doc-02-chunk-000
+qwen,Australia,6,Rugby,doc-06-chunk-001
+qwen,Australia,7,Channel 9,doc-08-chunk-000
+qwen,Australia,8,Stan Sport,doc-08-chunk-000
+qwen,New Zealand,1,Sky GO,doc-08-chunk-000
+qwen,New Zealand,2,Rugby World Cup,doc-08-chunk-000 doc-22-chunk-000
+qwen,New Zealand,3,Ireland,doc-22-chunk-000
+qwen,New Zealand,4,Ian Foster,doc-22-chunk-000
+qwen,New Zealand,5,Scott Robertson,doc-22-chunk-000
+qwen,New Zealand,6,Leicester Faingaanuku,doc-22-chunk-000
+qwen,New Zealand,7,Beauden Barrett,doc-22-chunk-000
+qwen,New Zealand,8,Ardie Savea,doc-22-chunk-000
+qwen,South Africa,1,England,doc-08-chunk-000
+qwen,South Africa,2,Apartheid policy,doc-02-chunk-000
+qwen,South Africa,3,Rugby World Cup,doc-08-chunk-000
+qwen,South Africa,4,Cheslin Kolbe,doc-08-chunk-000
+qwen,South Africa,5,Les Bleus,doc-08-chunk-000
+qwen,South Africa,6,Scotland,doc-08-chunk-000
+qwen,South Africa,7,Romania,doc-08-chunk-000
+qwen,South Africa,8,Tonga,doc-08-chunk-000
+qwen,World Cup,1,Wallabies,doc-10-chunk-000
+qwen,World Cup,2,included quarter-final,doc-22-chunk-001
+qwen,World Cup,3,France,doc-30-chunk-000
+qwen,World Cup,4,Galthié,doc-30-chunk-001
+qwen,World Cup,5,Gio Reyna,doc-32-chunk-000
+qwen,World Cup,6,Emma Hayes,doc-39-chunk-000
+qwen,World Cup,7,has seen,doc-44-chunk-000
+qwen,defeated,1,India,doc-02-chunk-001
+qwen,defeated,2,SouthAfricaRugby,doc-08-chunk-001
+qwen,Christian McCaffrey,1,vs. Seattle Seahawks,doc-03-chunk-000
+qwen,Christian McCaffrey,2,leads,doc-09-chunk-000
+qwen,Christian McCaffrey,3,is a candidate for,doc-09-chunk-000
+qwen,Christian McCaffrey,4,San Francisco 49ers,doc-09-chunk-001 doc-41-chunk-000
+qwen,Christian McCaffrey,5,Rushing Yards,doc-09-chunk-001
+qwen,Christian McCaffrey,6,Touchdowns,doc-09-chunk-001
+qwen,Christian McCaffrey,7,Offensive Player of the Year Award,doc-09-chunk-001
+qwen,Christian McCaffrey,8,Jalen Hurts,doc-42-chunk-006
+qwen,Austin Ekeler,1,vs. Denver Broncos,doc-03-chunk-000
+qwen,Austin Ekeler,2,Chargers,doc-28-chunk-001
+qwen,Austin Ekeler,3,Jets,doc-28-chunk-001
+qwen,Austin Ekeler,4,SuperDraft,doc-28-chunk-001
+qwen,Kyren Williams,1,vs. Cleveland Browns,doc-03-chunk-000
+qwen,Kyren Williams,2,Rams,doc-03-chunk-002
+qwen,David Montgomery,1,vs. Chicago Bears,doc-03-chunk-000
+qwen,David Montgomery,2,is out of game,doc-29-chunk-002
+qwen,Jahmyr Gibbs,1,vs. Chicago Bears,doc-03-chunk-000
+qwen,Jahmyr Gibbs,2,Lions,doc-03-chunk-002 doc-29-chunk-001
+qwen,Jahmyr Gibbs,3,Detroit Lions,doc-29-chunk-000
+qwen,Jahmyr Gibbs,4,Scrimmage Yards,doc-29-chunk-000 doc-29-chunk-001
+qwen,Jahmyr Gibbs,5,Amon-Ra St. Brown,doc-29-chunk-001
+qwen,Jahmyr Gibbs,6,has six touches,doc-29-chunk-002
+qwen,Raheem Mostert,1,vs. Tennessee Titans,doc-03-chunk-000
+qwen,Raheem Mostert,2,Dolphins,doc-03-chunk-002
+qwen,Raheem Mostert,3,is associated with,doc-15-chunk-001
+qwen,Raheem Mostert,4,Chiefs,doc-28-chunk-001
+qwen,Raheem Mostert,5,plays for,doc-42-chunk-004
+qwen,De'Von Achane,1,vs. Tennessee Titans,doc-03-chunk-000
+qwen,De'Von Achane,2,Dolphins,doc-03-chunk-002
+qwen,De'Von Achane,3,plays for,doc-42-chunk-004
+qwen,Breece Hall,1,vs. Houston Texans,doc-03-chunk-000
+qwen,Breece Hall,2,Jets,doc-03-chunk-002
+qwen,Breece Hall,3,New York Jets,doc-13-chunk-000
+qwen,Breece Hall,4,starts_with,doc-42-chunk-003
+qwen,Derrick Henry,1,vs. Indianapolis Colts,doc-03-chunk-000
+qwen,Derrick Henry,2,vs. Colts,doc-03-chunk-001
+qwen,Derrick Henry,3,Titans,doc-03-chunk-002
+qwen,Derrick Henry,4,has_high_floor,doc-13-chunk-001
+qwen,Derrick Henry,5,starts_with,doc-42-chunk-003
+qwen,Derrick Henry,6,has_high_performance,doc-42-chunk-003
+qwen,Derrick Henry,7,has_record,doc-42-chunk-003
+qwen,Derrick Henry,8,has_performed_well,doc-42-chunk-003
+qwen,Washington Commanders,1,defensive turnstile,doc-03-chunk-000
+qwen,Washington Commanders,2,Defense,doc-13-chunk-000
+qwen,Arizona Cardinals,1,defensive turnstile,doc-03-chunk-000
+qwen,Arizona Cardinals,2,has draft capital,doc-20-chunk-000
+qwen,Seattle Seahawks,1,Ken O'Brien,doc-19-chunk-001
+qwen,Seattle Seahawks,2,Seahawks DST,doc-42-chunk-000
+qwen,Seattle Seahawks,3,Jake Ferguson,doc-42-chunk-001
+qwen,Denver Broncos,1,Will Lutz,doc-05-chunk-001
+qwen,Denver Broncos,2,Russell Wilson,doc-05-chunk-001
+qwen,Denver Broncos,3,Patrick Surtain II,doc-05-chunk-001
+qwen,Denver Broncos,4,Jerry Jeudy,doc-05-chunk-001
+qwen,Denver Broncos,5,Javonte Williams,doc-05-chunk-001
+qwen,Denver Broncos,6,Minnesota Vikings,doc-05-chunk-001
+qwen,Denver Broncos,7,Denver,doc-05-chunk-001
+qwen,Denver Broncos,8,Detroit Lions,doc-41-chunk-001
+qwen,Cleveland Browns,1,Hail Mary,doc-21-chunk-000
+qwen,Cleveland Browns,2,Playoff,doc-21-chunk-000
+qwen,Cleveland Browns,3,Field Goal,doc-21-chunk-000
+qwen,Cleveland Browns,4,Fourth Quarter,doc-21-chunk-000
+qwen,Chicago Bears,1,Hail Mary,doc-21-chunk-000
+qwen,Chicago Bears,2,defensive run unit,doc-03-chunk-000
+qwen,Chicago Bears,3,Joshua Dobbs,doc-14-chunk-000
+qwen,Chicago Bears,4,Justin Fields,doc-14-chunk-000
+qwen,Chicago Bears,5,Cairo Santos,doc-14-chunk-000 doc-14-chunk-003
+qwen,Chicago Bears,6,Monday Night Football,doc-14-chunk-000
+qwen,Chicago Bears,7,Vikings vs. Bears,doc-14-chunk-000
+qwen,Chicago Bears,8,Third and Ten,doc-14-chunk-000
+qwen,Tennessee Titans,1,defensive run unit,doc-03-chunk-000
+qwen,Tennessee Titans,2,Chig Okonkwo,doc-13-chunk-000
+qwen,Tennessee Titans,3,has_player_with_multiplier,doc-13-chunk-001
+qwen,Tennessee Titans,4,Miami Dolphins,doc-41-chunk-001
+qwen,Houston Texans,1,scrimmage yards,doc-03-chunk-000
+qwen,Houston Texans,2,Defense,doc-13-chunk-000
+qwen,Houston Texans,3,Russell Wilson,doc-42-chunk-001
+qwen,Houston Texans,4,Devin Singletary,doc-42-chunk-001
+qwen,Houston Texans,5,Passing Attempts,doc-42-chunk-001
+qwen,Carolina Panthers,1,injury,doc-03-chunk-000
+qwen,Carolina Panthers,2,fantasy points allowed,doc-03-chunk-000
+qwen,Carolina Panthers,3,Scott Fitterer,doc-20-chunk-001
+qwen,Carolina Panthers,4,NFC South,doc-20-chunk-001 doc-40-chunk-000
+qwen,Carolina Panthers,5,David Tepper,doc-20-chunk-001
+qwen,Carolina Panthers,6,Frank Reich,doc-40-chunk-000
+qwen,Carolina Panthers,7,Thursday Night Football,doc-40-chunk-000
+qwen,Carolina Panthers,8,Adam Schefter,doc-40-chunk-000
+qwen,Green Bay Packers,1,injury,doc-03-chunk-000
+qwen,Green Bay Packers,2,Defense,doc-13-chunk-000
+qwen,Green Bay Packers,3,Baker Mayfield,doc-19-chunk-000
+qwen,Green Bay Packers,4,has underperforming WR,doc-20-chunk-000
+qwen,Green Bay Packers,5,Detroit Lions,doc-41-chunk-001
+qwen,Sleepers,1,Fantasy Football,doc-13-chunk-000
+qwen,Busts,1,Fantasy Football,doc-13-chunk-000
+qwen,Projections,1,Fantasy Football,doc-13-chunk-000
+qwen,Start-sit,1,Fantasy Football,doc-13-chunk-000
+qwen,Detroit Lions,1,Turnover,doc-29-chunk-000
+qwen,Detroit Lions,2,Jahmyr Gibbs,doc-29-chunk-000
+qwen,Detroit Lions,3,Denver Broncos,doc-41-chunk-001
+qwen,Detroit Lions,4,Chicago Bears,doc-41-chunk-001
+qwen,Detroit Lions,5,Green Bay Packers,doc-41-chunk-001
+qwen,Detroit Lions,6,offensive style,doc-03-chunk-000
+qwen,Detroit Lions,7,has regressed defense,doc-20-chunk-000
+qwen,Detroit Lions,8,Las Vegas Raiders,doc-29-chunk-000
+qwen,Miami Dolphins,1,Tennessee Titans,doc-41-chunk-001
+qwen,Miami Dolphins,2,offensive style,doc-03-chunk-000
+qwen,Miami Dolphins,3,Philadelphia Eagles,doc-15-chunk-003
+qwen,Miami Dolphins,4,Tony Sparano,doc-15-chunk-003
+qwen,Miami Dolphins,5,Buffalo Bills,doc-41-chunk-001
+qwen,Miami Dolphins,6,New England Patriots,doc-41-chunk-001
+qwen,Miami Dolphins,7,Kansas City Chiefs,doc-41-chunk-001
+qwen,Miami Dolphins,8,Tua Tagovailoa,doc-41-chunk-001
+qwen,Rams,1,Kyren Williams,doc-03-chunk-002
+qwen,Rams,2,includes_players_with_high_multipliers,doc-13-chunk-001
+qwen,Rams,3,Minnesota Vikings,doc-14-chunk-000
+qwen,Cleveland,1,Myles Garrett,doc-41-chunk-000
+qwen,Chicago,1,muffler usage,doc-18-chunk-000
+qwen,Chicago,2,Playoff,doc-21-chunk-001
+qwen,Chicago,3,Sub-.500,doc-21-chunk-001
+qwen,Chicago,4,Emma Hayes,doc-39-chunk-000
+qwen,Pittsburgh,1,has_held,doc-42-chunk-003
+qwen,Pittsburgh,2,has_defensive_strength,doc-42-chunk-003
+qwen,Pittsburgh,3,has_offensive_scheme,doc-42-chunk-003
+qwen,Pittsburgh,4,has_benefited,doc-42-chunk-003
+qwen,James Conner,1,vs. Pittsburgh Steelers,doc-03-chunk-000
+qwen,James Conner,2,sits_with,doc-42-chunk-003
+qwen,James Conner,3,has_low_efficiency,doc-42-chunk-003
+qwen,James Conner,4,has_increased_pass_rate,doc-42-chunk-003
+qwen,Lamar Jackson,1,vs. Keaton Mitchell,doc-03-chunk-000
+qwen,Lamar Jackson,2,vs. Gus Edwards,doc-03-chunk-001
+qwen,Lamar Jackson,3,is a contender for,doc-09-chunk-000
+qwen,Lamar Jackson,4,has thrown for,doc-09-chunk-000
+qwen,Lamar Jackson,5,Baltimore Ravens,doc-41-chunk-001
+qwen,Lamar Jackson,6,Odell Beckham,doc-41-chunk-001
+qwen,Lamar Jackson,7,University of Louisville,doc-49-chunk-002
+qwen,Roschon Johnson,1,vs. Lions,doc-03-chunk-001
+qwen,Roschon Johnson,2,Bears,doc-14-chunk-001
+qwen,Roschon Johnson,3,Justin Fields,doc-14-chunk-003
+qwen,Zach Charbonnet,1,vs. 49ers,doc-03-chunk-001
+qwen,Zach Charbonnet,2,Seahawks DST,doc-42-chunk-000
+qwen,Jerome Ford,1,vs. Jaguars,doc-03-chunk-001
+qwen,Kareem Hunt,1,vs. Jaguars,doc-03-chunk-001
+qwen,Chuba Hubbard,1,vs. Saints,doc-03-chunk-001
+qwen,Chuba Hubbard,2,is a sleeper for,doc-42-chunk-004
+qwen,Miles Sanders,1,Carolina Panthers,doc-40-chunk-000
+qwen,D'Andre Swift,1,vs. 49ers,doc-03-chunk-001
+qwen,D'Andre Swift,2,Eagles,doc-03-chunk-002 doc-15-chunk-002
+qwen,D'Andre Swift,3,plays for,doc-15-chunk-000
+qwen,D'Andre Swift,4,Jalen Hurts,doc-42-chunk-006
+qwen,Kenneth Gainwell,1,vs. Dallas,doc-03-chunk-001
+qwen,Kenneth Gainwell,2,plays for,doc-15-chunk-000
+qwen,Boston Scott,1,vs. Dallas,doc-03-chunk-001
+qwen,Boston Scott,2,Eagles,doc-15-chunk-002
+qwen,Jonathan Taylor,1,Colts,doc-28-chunk-000
+qwen,Zack Moss,1,Colts,doc-03-chunk-002 doc-28-chunk-000
+qwen,Zack Moss,2,starts_with,doc-42-chunk-003
+qwen,Zack Moss,3,has_efficiency,doc-42-chunk-003
+qwen,Zack Moss,4,has_performed_well,doc-42-chunk-003
+qwen,Kenneth Walker III,1,Seahawks,doc-03-chunk-002 doc-28-chunk-000
+qwen,D'Onta Foreman,1,Chicago Bears,doc-14-chunk-003
+qwen,Travis Etienne,1,Jacksonville Jaguars,doc-42-chunk-006
+qwen,Alvin Kamara,1,Saints,doc-03-chunk-002
+qwen,Alvin Kamara,2,New Orleans Saints,doc-20-chunk-001
+qwen,Tony Pollard,1,Cowboys,doc-03-chunk-002
+qwen,Tony Pollard,2,Cowboys DST,doc-42-chunk-000
+qwen,Bijan Robinson,1,Falcons,doc-03-chunk-002
+qwen,Bijan Robinson,2,has_high_floor_and_ceiling,doc-13-chunk-001
+qwen,Bijan Robinson,3,starts_with,doc-42-chunk-003
+qwen,Los Angeles Rams,1,vs. Keaton Mitchell,doc-03-chunk-000
+qwen,Los Angeles Rams,2,Matthew Stafford,doc-13-chunk-000
+qwen,Los Angeles Rams,3,Puka Nacua,doc-13-chunk-000
+qwen,Los Angeles Rams,4,SoFi Stadium,doc-13-chunk-000
+qwen,Los Angeles Rams,5,has younger receivers,doc-20-chunk-000
+qwen,San Francisco 49ers,1,Christian McCaffrey,doc-09-chunk-001 doc-41-chunk-000
+qwen,San Francisco 49ers,2,will play,doc-09-chunk-000
+qwen,San Francisco 49ers,3,is a top seed,doc-09-chunk-000
+qwen,San Francisco 49ers,4,Turnovers,doc-09-chunk-001
+qwen,San Francisco 49ers,5,Running Game,doc-09-chunk-001
+qwen,San Francisco 49ers,6,Total Yards Allowed,doc-09-chunk-001
+qwen,San Francisco 49ers,7,Defensive Performance,doc-09-chunk-001
+qwen,San Francisco 49ers,8,Deebo Samuel,doc-13-chunk-000 doc-41-chunk-000
+qwen,Kansas City Chiefs,1,Miami Dolphins,doc-41-chunk-001
+qwen,Kansas City Chiefs,2,Rashee Rice,doc-13-chunk-000
+qwen,Kansas City Chiefs,3,Patrick Mahomes,doc-41-chunk-000
+qwen,Kansas City Chiefs,4,Super Bowl,doc-41-chunk-000
+qwen,Kansas City Chiefs,5,Two-minute drill,doc-41-chunk-000
+qwen,Kansas City Chiefs,6,TruMedia,doc-41-chunk-000
+qwen,Kansas City Chiefs,7,Buffalo Bills,doc-41-chunk-001
+qwen,New England Patriots,1,Miami Dolphins,doc-41-chunk-001
+qwen,Philadelphia Eagles,1,Miami Dolphins,doc-15-chunk-003
+qwen,Philadelphia Eagles,2,has a weak defense,doc-09-chunk-000
+qwen,Philadelphia Eagles,3,has a defensive weakness,doc-09-chunk-000
+qwen,Philadelphia Eagles,4,has a poor offensive performance,doc-09-chunk-000
+qwen,Philadelphia Eagles,5,Tyreek Hill,doc-15-chunk-003
+qwen,Philadelphia Eagles,6,Tua Tagovailoa,doc-15-chunk-003
+qwen,Philadelphia Eagles,7,Kelly Green,doc-15-chunk-003
+qwen,Philadelphia Eagles,8,Jalen Hurts,doc-41-chunk-000
+qwen,Jacksonville Jaguars,1,Travis Etienne,doc-42-chunk-006
+qwen,Jacksonville Jaguars,2,Trevor Lawrence,doc-41-chunk-001
+qwen,Jacksonville Jaguars,3,Doug Pederson,doc-41-chunk-001
+qwen,Jacksonville Jaguars,4,Jacksonville,doc-41-chunk-002
+qwen,Jacksonville Jaguars,5,C.J. Stroud,doc-42-chunk-006
+qwen,Jacksonville Jaguars,6,Jake Browning,doc-42-chunk-006
+qwen,Jacksonville Jaguars,7,Cincinnati Bengals,doc-42-chunk-006
+qwen,New Orleans Saints,1,Alvin Kamara,doc-20-chunk-001
+qwen,New Orleans Saints,2,has_struggling_offense,doc-13-chunk-001
+qwen,New Orleans Saints,3,Dennis Allen,doc-20-chunk-001
+qwen,New Orleans Saints,4,NFC South,doc-20-chunk-001
+qwen,Indianapolis Colts,1,Frank Reich,doc-40-chunk-000
+qwen,Indianapolis Colts,2,Reich,doc-40-chunk-001
+qwen,Indianapolis Colts,3,Postseason,doc-40-chunk-001
+qwen,Indianapolis Colts,4,Anthony Richardson,doc-41-chunk-004
+qwen,Indianapolis Colts,5,Gardner Minshew,doc-41-chunk-004
+qwen,Dallas Cowboys,1,San Francisco 49ers,doc-41-chunk-001
+qwen,Dallas Cowboys,2,has injury impact,doc-20-chunk-000
+qwen,Dallas Cowboys,3,Cowboys DST,doc-42-chunk-000
+qwen,Tampa Bay Buccaneers,1,Rachaad White,doc-13-chunk-000
+qwen,Tampa Bay Buccaneers,2,Baker Mayfield,doc-19-chunk-000
+qwen,Tampa Bay Buccaneers,3,NFC South,doc-19-chunk-000 doc-20-chunk-001
+qwen,Tampa Bay Buccaneers,4,Todd Bowles,doc-20-chunk-001
+qwen,New York Jets,1,Breece Hall,doc-13-chunk-000
+qwen,New York Jets,2,Zach Wilson,doc-41-chunk-002
+qwen,Baltimore Ravens,1,Lamar Jackson,doc-41-chunk-001
+qwen,Baltimore Ravens,2,will face,doc-09-chunk-000
+qwen,Baltimore Ravens,3,is a top seed,doc-09-chunk-000
+qwen,Baltimore Ravens,4,Isaiah Likely,doc-09-chunk-001
+qwen,Baltimore Ravens,5,Mark Andrews,doc-09-chunk-001
+qwen,Baltimore Ravens,6,Points Per Game,doc-09-chunk-001
+qwen,Baltimore Ravens,7,Total Yards Allowed,doc-09-chunk-001
+qwen,Baltimore Ravens,8,Defensive Performance,doc-09-chunk-001
+qwen,Atlanta Falcons,1,Desmond Ridder,doc-20-chunk-001
+qwen,Atlanta Falcons,2,NFC South,doc-20-chunk-001
+qwen,Josh Jacobs,1,Raiders,doc-03-chunk-002 doc-29-chunk-001
+qwen,Josh Jacobs,2,Las Vegas Raiders,doc-29-chunk-000
+qwen,Josh Jacobs,3,First Down,doc-29-chunk-001
+qwen,Josh Jacobs,4,has 12 touches,doc-29-chunk-002
+qwen,Rachaad White,1,Tampa Bay Buccaneers,doc-13-chunk-000
+qwen,Rachaad White,2,Buccaneers,doc-03-chunk-002
+qwen,Rachaad White,3,has_high_floor_and_ceiling,doc-13-chunk-001
+qwen,Rachaad White,4,Baker Mayfield,doc-19-chunk-000
+qwen,Rachaad White,5,plays for,doc-42-chunk-004
+qwen,Joe Mixon,1,Bengals,doc-03-chunk-002
+qwen,Joe Mixon,2,Cincinnati Bengals,doc-42-chunk-006
+qwen,Javonte Williams,1,Denver Broncos,doc-05-chunk-001
+qwen,Javonte Williams,2,Broncos,doc-03-chunk-002
+qwen,Javonte Williams,3,18 yards,doc-05-chunk-001
+qwen,Jaylen Warren,1,Steelers,doc-03-chunk-002
+qwen,Jaylen Warren,2,starts_with,doc-42-chunk-003
+qwen,Jaylen Warren,3,recorded a long touchdown run against,doc-42-chunk-004
+qwen,Alexander Mattison,1,Vikings,doc-03-chunk-002 doc-05-chunk-002
+qwen,Alexander Mattison,2,Minnesota Vikings,doc-05-chunk-001
+qwen,Alexander Mattison,3,Joshua Dobbs,doc-05-chunk-001
+qwen,Alexander Mattison,4,23 yards,doc-05-chunk-001
+qwen,Alexander Mattison,5,Concussion protocol,doc-05-chunk-002
+qwen,Alexander Mattison,6,27-yard gain,doc-05-chunk-002
+qwen,Alexander Mattison,7,has struggled,doc-20-chunk-000
+qwen,Najee Harris,1,Steelers,doc-03-chunk-002
+qwen,Najee Harris,2,starts_with,doc-42-chunk-003
+qwen,Najee Harris,3,has_been,doc-42-chunk-003
+qwen,Tyler Allgeier,1,sits_with,doc-42-chunk-003
+qwen,Devin Singletary,1,Houston Texans,doc-42-chunk-001
+qwen,Ty Chandler,1,Vikings,doc-05-chunk-002 doc-20-chunk-001
+qwen,Khalil Herbert,1,Justin Fields,doc-14-chunk-003
+qwen,Dolphins,1,Raheem Mostert,doc-03-chunk-002
+qwen,Dolphins,2,De'Von Achane,doc-03-chunk-002
+qwen,Dolphins,3,scored a touchdown,doc-15-chunk-000
+qwen,Dolphins,4,Tyreek Hill,doc-15-chunk-002
+qwen,Dolphins,5,Jaylen Waddle,doc-15-chunk-002
+qwen,Dolphins,6,Haason Reddick,doc-15-chunk-002
+qwen,Dolphins,7,Tua Tagovailoa,doc-15-chunk-002
+qwen,Dolphins,8,Bradley Chubb,doc-15-chunk-002
+qwen,Titans,1,Derrick Henry,doc-03-chunk-002
+qwen,Titans,2,has_average_defense,doc-42-chunk-003
+qwen,Titans,3,has_high_rush_attempts,doc-42-chunk-003
+qwen,Jets,1,Austin Ekeler,doc-28-chunk-001
+qwen,Jets,2,Breece Hall,doc-03-chunk-002
+qwen,Jets,3,has_player_with_multiplier,doc-13-chunk-001
+qwen,Lions,1,Third Quarter,doc-29-chunk-001
+qwen,Lions,2,Jahmyr Gibbs,doc-03-chunk-002 doc-29-chunk-001
+qwen,Lions,3,Amon-Ra St. Brown,doc-29-chunk-001
+qwen,Lions,4,First Half,doc-29-chunk-001
+qwen,Lions,5,Touchdown,doc-29-chunk-001
+qwen,Lions,6,Red Zone,doc-29-chunk-001
+qwen,Lions,7,Field Goal Range,doc-29-chunk-001
+qwen,Lions,8,plays against,doc-29-chunk-002
+qwen,Bears,1,Roschon Johnson,doc-14-chunk-001
+qwen,Bears,2,Santos,doc-14-chunk-001
+qwen,Bears,3,O'Connell,doc-14-chunk-001
+qwen,Bears,4,Fourth Down,doc-14-chunk-001
+qwen,Saints,1,Alvin Kamara,doc-03-chunk-002
+qwen,Saints,2,Minnesota Vikings,doc-14-chunk-000
+qwen,Saints,3,Over/Under,doc-28-chunk-001
+qwen,Panthers,1,Colts,doc-28-chunk-000
+qwen,Giants,1,Saquon Barkley,doc-03-chunk-002
+qwen,Giants,2,Raiders,doc-28-chunk-001
+qwen,Giants,3,Daniel Jones,doc-28-chunk-001
+qwen,Giants,4,Super Bowl,doc-41-chunk-000
+qwen,Packers,1,AJ Dillon,doc-03-chunk-002
+qwen,Packers,2,Minnesota Vikings,doc-14-chunk-000
+qwen,Packers,3,Vikings,doc-21-chunk-001
+qwen,Cowboys,1,Tony Pollard,doc-03-chunk-002
+qwen,Cowboys,2,Eagles,doc-28-chunk-001
+qwen,Cowboys,3,Super Bowl,doc-41-chunk-000
+qwen,Falcons,1,Bijan Robinson,doc-03-chunk-002
+qwen,Falcons,2,Vikings,doc-28-chunk-001
+qwen,Raiders,1,Josh Jacobs,doc-03-chunk-002 doc-29-chunk-001
+qwen,Raiders,2,Giants,doc-28-chunk-001
+qwen,Raiders,3,Jimmy Garoppolo,doc-28-chunk-001
+qwen,Raiders,4,Over/Under,doc-28-chunk-001
+qwen,Raiders,5,Davante Adams,doc-29-chunk-001
+qwen,Raiders,6,Austin Hooper,doc-29-chunk-001
+qwen,Raiders,7,Punt,doc-29-chunk-001
+qwen,Raiders,8,plays against,doc-29-chunk-002
+qwen,Steelers,1,Jaylen Warren,doc-03-chunk-002
+qwen,Steelers,2,Najee Harris,doc-03-chunk-002
+qwen,Steelers,3,has_defensive_unit,doc-42-chunk-003
+qwen,Steelers,4,Ja'Marr Chase,doc-42-chunk-006
+qwen,Steelers,5,Cincinnati Bengals,doc-42-chunk-006
+qwen,Patriots,1,Ezekiel Elliott,doc-03-chunk-002
+qwen,Patriots,2,Jahan Dotson,doc-28-chunk-001
+qwen,Patriots,3,Terry McLaurin,doc-28-chunk-001
+qwen,Bills,1,James Cook,doc-03-chunk-002
+qwen,Bills,2,Bengals,doc-28-chunk-001
+qwen,Chiefs,1,Raheem Mostert,doc-28-chunk-001
+qwen,Chiefs,2,Dolphins,doc-28-chunk-000 doc-28-chunk-001
+qwen,Chiefs,3,has_player_with_multiplier,doc-13-chunk-001
+qwen,Chiefs,4,Russell Wilson,doc-28-chunk-001
+qwen,Chiefs,5,Patrick Mahomes,doc-28-chunk-001
+qwen,Chiefs,6,Tyreek Hill,doc-28-chunk-001
+qwen,Chiefs,7,Rashee Rice,doc-28-chunk-001
+qwen,Chiefs,8,Week 9,doc-28-chunk-001
+qwen,Colts,1,Jonathan Taylor,doc-28-chunk-000
+qwen,Colts,2,Zack Moss,doc-03-chunk-002 doc-28-chunk-000
+qwen,Colts,3,Panthers,doc-28-chunk-000
+qwen,Colts,4,Bryce Young,doc-28-chunk-000
+qwen,Colts,5,Gardner Minshew,doc-28-chunk-000
+qwen,Colts,6,Over/Under,doc-28-chunk-001
+qwen,Colts,7,has_weak_defense,doc-42-chunk-003
+qwen,Colts,8,has_high_rush_attempts,doc-42-chunk-003
+qwen,Broncos,1,Javonte Williams,doc-03-chunk-002
+qwen,Broncos,2,Will Lutz,doc-05-chunk-002
+qwen,Broncos,3,Vikings,doc-05-chunk-002
+qwen,Ravens,1,Keaton Mitchell,doc-03-chunk-002
+qwen,Ravens,2,Gus Edwards,doc-03-chunk-002
+qwen,Ravens,3,Baltimore,doc-13-chunk-000
+qwen,Ravens,4,Seahawks,doc-28-chunk-000
+qwen,Ravens,5,Super Bowl,doc-41-chunk-000
+qwen,49ers,1,has_player_with_multiplier,doc-13-chunk-001
+qwen,Buccaneers,1,Rachaad White,doc-03-chunk-002
+qwen,Buccaneers,2,has_matchup_with,doc-13-chunk-001
+qwen,Buccaneers,3,NFL,doc-19-chunk-001
+qwen,Buccaneers,4,Baker Mayfield,doc-19-chunk-001
+qwen,Bengals,1,Joe Mixon,doc-03-chunk-002
+qwen,Bengals,2,Bills,doc-28-chunk-001
+qwen,Bengals,3,Super Bowl,doc-41-chunk-000
+qwen,Eagles,1,D'Andre Swift,doc-03-chunk-002 doc-15-chunk-002
+qwen,Eagles,2,Boston Scott,doc-15-chunk-002
+qwen,Eagles,3,Dolphins,doc-15-chunk-002
+qwen,Eagles,4,Cowboys,doc-28-chunk-001
+qwen,Eagles,5,won against,doc-15-chunk-000
+qwen,Eagles,6,maintained a defensive stand,doc-15-chunk-000
+qwen,Eagles,7,scored a touchdown,doc-15-chunk-000
+qwen,Eagles,8,had a final score,doc-15-chunk-000
+qwen,Seahawks,1,Kenneth Walker III,doc-03-chunk-002 doc-28-chunk-000
+qwen,Seahawks,2,Ravens,doc-28-chunk-000
+qwen,Seahawks,3,Geno Smith,doc-28-chunk-000
+qwen,Seahawks,4,DK Metcalf,doc-28-chunk-000
+qwen,Seahawks,5,Zack Charbonnet,doc-28-chunk-000
+qwen,Vikings,1,Alexander Mattison,doc-03-chunk-002 doc-05-chunk-002
+qwen,Vikings,2,Ty Chandler,doc-05-chunk-002 doc-20-chunk-001
+qwen,Vikings,3,Packers,doc-21-chunk-001
+qwen,Vikings,4,Falcons,doc-28-chunk-001
+qwen,Vikings,5,Broncos,doc-05-chunk-002
+qwen,Vikings,6,Greg Joseph,doc-05-chunk-002
+qwen,Vikings,7,Danielle Hunter,doc-05-chunk-002
+qwen,Vikings,8,28-yard gain,doc-05-chunk-002
+qwen,Shohei Ohtani,1,Winter Meetings,doc-04-chunk-000
+qwen,Shohei Ohtani,2,is a priority for,doc-04-chunk-002
+qwen,Shohei Ohtani,3,is being considered by,doc-04-chunk-002
+qwen,Shohei Ohtani,4,is not expected to sign before,doc-04-chunk-002
+qwen,Shohei Ohtani,5,Atlanta Braves,doc-04-chunk-003
+qwen,Shohei Ohtani,6,five teams,doc-04-chunk-003
+qwen,Shohei Ohtani,7,decision,doc-04-chunk-003
+qwen,Shohei Ohtani,8,Record-breaking contract,doc-04-chunk-004
+qwen,Arizona Diamondbacks,1,Eduardo Rodriguez,doc-04-chunk-000
+qwen,Arizona Diamondbacks,2,Eduardo Rodriguez Contract,doc-04-chunk-000
+qwen,Arizona Diamondbacks,3,Texas Rangers,doc-43-chunk-000
+qwen,Arizona Diamondbacks,4,Merrill Kelly,doc-43-chunk-000
+qwen,Arizona Diamondbacks,5,Brandon Pfaadt,doc-43-chunk-000
+qwen,Arizona Diamondbacks,6,Luis Frías,doc-43-chunk-000
+qwen,Arizona Diamondbacks,7,Jace Peterson,doc-43-chunk-000
+qwen,Arizona Diamondbacks,8,Rivera,doc-43-chunk-000
+qwen,San Diego Padres,1,Juan Soto,doc-04-chunk-003 doc-04-chunk-004
+qwen,San Diego Padres,2,Trent Grisham,doc-04-chunk-004
+qwen,San Diego Padres,3,Michael King,doc-04-chunk-000
+qwen,San Diego Padres,4,Drew Thorpe,doc-04-chunk-000
+qwen,San Diego Padres,5,Six-player package,doc-04-chunk-004
+qwen,San Diego Padres,6,Trade market,doc-04-chunk-004
+qwen,San Diego Padres,7,Bob Melvin,doc-27-chunk-001
+qwen,San Diego Padres,8,Mike Shildt,doc-27-chunk-001
+qwen,Los Angeles Angels,1,Shohei Ohtani,doc-27-chunk-000
+qwen,Los Angeles Angels,2,Phil Nevin,doc-27-chunk-000
+qwen,Los Angeles Angels,3,Ray Montgomery,doc-27-chunk-000
+qwen,Los Angeles Angels,4,Walt Weiss,doc-27-chunk-000
+qwen,Los Angeles Angels,5,Joe Espada,doc-27-chunk-000
+qwen,ESPN,1,Jeff Passan,doc-04-chunk-001
+qwen,ESPN,2,Monday Night Football,doc-14-chunk-000
+qwen,ESPN,3,#CHIvsMIN,doc-14-chunk-001 doc-14-chunk-002
+qwen,ESPN,4,#NFLPlus,doc-14-chunk-001
+qwen,ESPN,5,Bears vs. Vikings game,doc-14-chunk-003
+qwen,ESPN,6,Joe Buck,doc-14-chunk-003
+qwen,ESPN,7,Troy Aikman,doc-14-chunk-003
+qwen,ESPN,8,Lisa Salters,doc-14-chunk-003
+qwen,The Athletic,1,Ken Rosenthal,doc-04-chunk-001
+qwen,The Athletic,2,Chandler Rome,doc-04-chunk-001
+qwen,Detroit,1,hosts Lions,doc-29-chunk-002
+qwen,Baltimore,1,Ravens,doc-13-chunk-000
+qwen,Free Agency,1,Winter Meetings,doc-04-chunk-000
+qwen,Free Agency,2,Patrick Kane,doc-46-chunk-000
+qwen,Ken Rosenthal,1,The Athletic,doc-04-chunk-001
+qwen,Ken Rosenthal,2,is reporting on,doc-04-chunk-002
+qwen,Ken Rosenthal,3,World Series,doc-31-chunk-003
+qwen,2024 season,1,Felix Bautista,doc-04-chunk-001
+qwen,2024 season,2,Chris Devenski,doc-04-chunk-001
+qwen,2024 season,3,Michigan State,doc-34-chunk-001
+qwen,Houston Astros,1,Victor Caratini,doc-04-chunk-001
+qwen,Houston Astros,2,Dusty Baker,doc-27-chunk-000
+qwen,Houston Astros,3,Joe Espada,doc-27-chunk-000
+qwen,Houston Astros,4,Buck Showalter,doc-27-chunk-000
+qwen,Houston Astros,5,A. J. Hinch,doc-27-chunk-000
+qwen,Houston Astros,6,Don Mattingly,doc-27-chunk-000
+qwen,Houston Astros,7,Luis Garcia,doc-27-chunk-000
+qwen,Houston Astros,8,Lance McCullers Jr.,doc-27-chunk-000
+qwen,Texas Rangers,1,Arizona Diamondbacks,doc-43-chunk-000
+qwen,Texas Rangers,2,Kirby Yates,doc-04-chunk-001
+qwen,Texas Rangers,3,Max Scherzer,doc-43-chunk-000
+qwen,Texas Rangers,4,Robbie Grossman,doc-43-chunk-000
+qwen,Texas Rangers,5,Semien,doc-43-chunk-000
+qwen,Texas Rangers,6,Texas,doc-43-chunk-000
+qwen,Milwaukee Brewers,1,Corbin Burnes,doc-04-chunk-004
+qwen,Milwaukee Brewers,2,Trade market,doc-04-chunk-004
+qwen,San Francisco Giants,1,Yoshinobu Yamamoto,doc-04-chunk-003
+qwen,San Francisco Giants,2,Jeff Passan,doc-04-chunk-004
+qwen,San Francisco Giants,3,Gabe Kapler,doc-27-chunk-001
+qwen,San Francisco Giants,4,Managerial vacancy,doc-27-chunk-001
+qwen,Cleveland Guardians,1,Emmanuel Clase,doc-04-chunk-004
+qwen,Cleveland Guardians,2,Shane Bieber,doc-04-chunk-004
+qwen,Cleveland Guardians,3,Trade market,doc-04-chunk-004
+qwen,Cleveland Guardians,4,Terry Francona,doc-27-chunk-000
+qwen,Cleveland Guardians,5,Craig Albernaz,doc-27-chunk-000
+qwen,Cleveland Guardians,6,Carlos Mendoza,doc-27-chunk-000
+qwen,Sunday Night Football,1,Vikings vs. Broncos,doc-05-chunk-002
+qwen,Sunday Night Football,2,featured,doc-15-chunk-000
+qwen,Joshua Dobbs,1,Chicago Bears,doc-14-chunk-000
+qwen,Joshua Dobbs,2,Alexander Mattison,doc-05-chunk-001
+qwen,Joshua Dobbs,3,Minnesota Vikings,doc-05-chunk-001
+qwen,Joshua Dobbs,4,Jordan Addison,doc-05-chunk-001
+qwen,Joshua Dobbs,5,TJ Hockenson,doc-05-chunk-001 doc-05-chunk-002
+qwen,Joshua Dobbs,6,Ja'Quan McMillan,doc-05-chunk-001
+qwen,Joshua Dobbs,7,Ja'Quan McMill-,doc-05-chunk-001
+qwen,Joshua Dobbs,8,17 yards,doc-05-chunk-001
+qwen,Russell Wilson,1,Denver Broncos,doc-05-chunk-001
+qwen,Russell Wilson,2,Houston Texans,doc-42-chunk-001
+qwen,Russell Wilson,3,Chiefs,doc-28-chunk-001
+qwen,Russell Wilson,4,Marvin Mims Jr.,doc-05-chunk-001
+qwen,Russell Wilson,5,Jerry Jeudy,doc-05-chunk-001
+qwen,Russell Wilson,6,19 yards,doc-05-chunk-001
+qwen,Russell Wilson,7,Courtland Sutton,doc-05-chunk-002
+qwen,Russell Wilson,8,ADOT,doc-42-chunk-001
+qwen,Courtland Sutton,1,Russell Wilson,doc-05-chunk-002
+qwen,Courtland Sutton,2,DK Metcalf,doc-42-chunk-000
+qwen,Greg Joseph,1,Chicago Bears,doc-14-chunk-002
+qwen,Greg Joseph,2,Vikings,doc-05-chunk-002
+qwen,Greg Joseph,3,Minnesota Vikings,doc-05-chunk-001
+qwen,Greg Joseph,4,34 yards,doc-05-chunk-001
+qwen,Greg Joseph,5,34-yard field goal,doc-05-chunk-002
+qwen,The Sporting News,1,Match,doc-37-chunk-000
+qwen,The Sporting News,2,provided live updates on,doc-07-chunk-000
+qwen,The Sporting News,3,provided,doc-15-chunk-000
+qwen,The Sporting News,4,Inter Miami vs FC Cincinnati,doc-25-chunk-000
+qwen,The Sporting News,5,Raiders vs. Lions Live Score,doc-29-chunk-000
+qwen,Final Score,1,Detroit Lions,doc-29-chunk-000
+qwen,Final Score,2,is based on,doc-05-chunk-000
+qwen,Final Score,3,Bears vs. Vikings,doc-14-chunk-000
+qwen,Final Score,4,FC Cincinnati,doc-25-chunk-000
+qwen,Field goal,1,Postseason field goal make rates,doc-41-chunk-002
+qwen,Sean Payton,1,Minnesota Vikings,doc-05-chunk-001
+qwen,Minnesota Vikings,1,Denver Broncos,doc-05-chunk-001
+qwen,Minnesota Vikings,2,Chicago Bears,doc-14-chunk-002
+qwen,Minnesota Vikings,3,Rams,doc-14-chunk-000
+qwen,Minnesota Vikings,4,Alexander Mattison,doc-05-chunk-001
+qwen,Minnesota Vikings,5,Saints,doc-14-chunk-000
+qwen,Minnesota Vikings,6,Packers,doc-14-chunk-000
+qwen,Minnesota Vikings,7,Joshua Dobbs,doc-05-chunk-001
+qwen,Minnesota Vikings,8,Greg Joseph,doc-05-chunk-001
+qwen,Field Goal,1,Cleveland Browns,doc-21-chunk-000
+qwen,Field Goal,2,Chicago Bears,doc-14-chunk-002
+qwen,Field Goal,3,Eagles,doc-15-chunk-002
+qwen,Field Goal,4,Will Lutz,doc-05-chunk-001
+qwen,Field Goal,5,USC,doc-11-chunk-000
+qwen,Field Goal,6,Notre Dame,doc-11-chunk-001 doc-11-chunk-004
+qwen,Field Goal,7,Santos,doc-14-chunk-001
+qwen,Field Goal,8,Riley Patterson,doc-29-chunk-000
+qwen,Interception,1,Chicago Bears,doc-14-chunk-002 doc-21-chunk-000
+qwen,Interception,2,Dobbs,doc-14-chunk-001
+qwen,Interception,3,is made by,doc-29-chunk-002
+qwen,Fumble,1,Eagles,doc-15-chunk-002
+qwen,Fumble,2,Fields,doc-14-chunk-001
+qwen,Fumble,3,Craig Reynolds,doc-29-chunk-001
+qwen,Fumble,4,is caused by,doc-29-chunk-002
+qwen,Touchdown,1,Lions,doc-29-chunk-001
+qwen,Touchdown,2,Eagles,doc-15-chunk-002
+qwen,Touchdown,3,Notre Dame,doc-11-chunk-001 doc-11-chunk-004
+qwen,Touchdown,4,Hockenson,doc-14-chunk-001
+qwen,Touchdown,5,occurs during,doc-15-chunk-001
+qwen,Touchdown,6,Wolverines,doc-48-chunk-001
+qwen,Fourth Quarter,1,Cleveland Browns,doc-21-chunk-000
+qwen,Fourth Quarter,2,Chicago Bears,doc-14-chunk-000 doc-21-chunk-000
+qwen,Fourth Quarter,3,"Vikings 17, Broncos 12",doc-05-chunk-001
+qwen,Fourth Quarter,4,Notre Dame,doc-11-chunk-001
+qwen,First Half,1,Lions,doc-29-chunk-001
+qwen,First Half,2,"Vikings 10, Broncos 9",doc-05-chunk-001
+qwen,First Half,3,Inter Miami,doc-25-chunk-000
+qwen,First Half,4,ends with,doc-37-chunk-001
+qwen,Second Half,1,"Vikings 17, Broncos 12",doc-05-chunk-001
+qwen,Second Half,2,FC Cincinnati,doc-25-chunk-000
+qwen,Second Half,3,follows,doc-35-chunk-001
+qwen,Second Half,4,results in,doc-37-chunk-001
+qwen,Minnesota,1,Minnesota Vikings,doc-05-chunk-001
+qwen,Minnesota,2,Brandon Powell,doc-05-chunk-002
+qwen,Minnesota,3,Mattison,doc-14-chunk-001
+qwen,Minnesota,4,Powell,doc-14-chunk-001
+qwen,Minnesota,5,Red Zone,doc-14-chunk-001
+qwen,Minnesota,6,15 degrees,doc-14-chunk-003
+qwen,Punt,1,Raiders,doc-29-chunk-001
+qwen,Punt,2,Eagles,doc-15-chunk-002
+qwen,Punt,3,USC,doc-11-chunk-001
+qwen,Punt,4,Notre Dame,doc-11-chunk-004
+qwen,Punt,5,occurs during,doc-15-chunk-001
+qwen,Sack,1,Chicago Bears,doc-14-chunk-002
+qwen,Sack,2,USC,doc-11-chunk-001
+qwen,Sack,3,occurs during,doc-15-chunk-001
+qwen,Holding Penalty,1,occurs during,doc-15-chunk-001
+qwen,Timeout,1,Notre Dame,doc-11-chunk-001
+qwen,Brandon Powell,1,Minnesota Vikings,doc-14-chunk-002
+qwen,Brandon Powell,2,Minnesota,doc-05-chunk-002
+qwen,Brandon Powell,3,12-yard punt return,doc-05-chunk-002
+qwen,Justin Jefferson,1,Minnesota Vikings,doc-14-chunk-003 doc-41-chunk-004
+qwen,Justin Jefferson,2,Peyton Manning,doc-05-chunk-002
+qwen,NBC,1,Eagles,doc-15-chunk-002
+qwen,NBC,2,Vikings vs. Broncos,doc-05-chunk-002
+qwen,NBC,3,USC vs. Notre Dame Game,doc-11-chunk-004
+qwen,NBC,4,USC vs. Notre Dame game,doc-11-chunk-005
+qwen,NBC,5,Dolphins vs. Eagles,doc-15-chunk-003
+qwen,Fubo,1,Vikings vs. Broncos,doc-05-chunk-002
+qwen,Fubo,2,College Football Game,doc-11-chunk-000
+qwen,Fubo,3,USC vs. Notre Dame game,doc-11-chunk-005
+qwen,Fubo,4,Peacock,doc-11-chunk-005
+qwen,Fubo,5,Bears vs. Vikings game,doc-14-chunk-003
+qwen,Fubo,6,Dolphins vs. Eagles,doc-15-chunk-003
+qwen,Fubo,7,carries,doc-29-chunk-003
+qwen,Fubo,8,World Series,doc-31-chunk-003
+qwen,DAZN,1,Vikings vs. Broncos,doc-05-chunk-002
+qwen,DAZN,2,Bears vs. Vikings game,doc-14-chunk-003
+qwen,DAZN,3,Dolphins vs. Eagles,doc-15-chunk-003
+qwen,DAZN,4,carries,doc-29-chunk-003
+qwen,Mike Tirico,1,Vikings vs. Broncos,doc-05-chunk-002
+qwen,Mike Tirico,2,Dolphins vs. Eagles,doc-15-chunk-003
+qwen,Cris Collinsworth,1,Vikings vs. Broncos,doc-05-chunk-002
+qwen,Cris Collinsworth,2,Dolphins vs. Eagles,doc-15-chunk-003
+qwen,Melissa Stark,1,Vikings vs. Broncos,doc-05-chunk-002
+qwen,Melissa Stark,2,Dolphins vs. Eagles,doc-15-chunk-003
+qwen,Melissa Stark,3,Michele Tafoya,doc-15-chunk-003
+qwen,Eddie Jones,1,Samu Kerevi,doc-06-chunk-000
+qwen,Eddie Jones,2,Stade Roger Baudras,doc-06-chunk-000
+qwen,Eddie Jones,3,Will Skelton,doc-06-chunk-001
+qwen,Eddie Jones,4,Team,doc-06-chunk-001
+qwen,Eddie Jones,5,Wallabies,doc-10-chunk-000
+qwen,Eddie Jones,6,Centralisation,doc-10-chunk-000
+qwen,Wallabies,1,World Cup,doc-10-chunk-000
+qwen,Wallabies,2,Samu Kerevi,doc-06-chunk-000
+qwen,Wallabies,3,Eddie Jones,doc-10-chunk-000
+qwen,Wallabies,4,Fiji,doc-06-chunk-000
+qwen,Wallabies,5,Portugal,doc-06-chunk-000
+qwen,Wallabies,6,Rugby World Cup,doc-06-chunk-000
+qwen,Wallabies,7,Saint-Galmier,doc-06-chunk-000
+qwen,Wallabies,8,Pool C,doc-06-chunk-000
+qwen,Fiji,1,England,doc-08-chunk-000
+qwen,Fiji,2,Wallabies,doc-06-chunk-000
+qwen,Fiji,3,Toulouse,doc-06-chunk-000
+qwen,Fiji,4,Bonus Point,doc-06-chunk-000
+qwen,Rugby World Cup,1,England,doc-08-chunk-000
+qwen,Rugby World Cup,2,India,doc-08-chunk-000
+qwen,Rugby World Cup,3,Australia,doc-08-chunk-000
+qwen,Rugby World Cup,4,New Zealand,doc-08-chunk-000 doc-22-chunk-000
+qwen,Rugby World Cup,5,South Africa,doc-08-chunk-000
+qwen,Rugby World Cup,6,Wallabies,doc-06-chunk-000
+qwen,Rugby World Cup,7,Stan Sport,doc-06-chunk-000
+qwen,Rugby World Cup,8,Getty,doc-06-chunk-000
+qwen,Stan Sport,1,Australia,doc-08-chunk-000
+qwen,Stan Sport,2,Rugby World Cup,doc-06-chunk-000
+qwen,Stan Sport,3,RA,doc-10-chunk-001
+qwen,Stan Sport,4,Nine Entertainment,doc-10-chunk-001
+qwen,Bonus Point,1,Fiji,doc-06-chunk-000
+qwen,Bonus Point,2,France,doc-30-chunk-000
+qwen,Rugby,1,Australia,doc-06-chunk-001
+qwen,Rugby,2,Kerevi,doc-06-chunk-001
+qwen,Rugby,3,France,doc-06-chunk-001
+qwen,France,1,Penalty,doc-30-chunk-000
+qwen,France,2,South Africa,doc-30-chunk-000
+qwen,France,3,World Cup,doc-30-chunk-000
+qwen,France,4,Bonus Point,doc-30-chunk-000
+qwen,France,5,Rugby,doc-06-chunk-001
+qwen,France,6,Stade de France,doc-08-chunk-000
+qwen,France,7,Damien Penaud,doc-30-chunk-000
+qwen,France,8,Fabien Galthié,doc-30-chunk-000
+qwen,Team,1,Eddie Jones,doc-06-chunk-001
+qwen,Team,2,Fallow Summer,doc-16-chunk-001
+qwen,Team,3,Glasgow,doc-16-chunk-001
+qwen,Team,4,Chaos,doc-16-chunk-001
+qwen,Team,5,Confusion,doc-16-chunk-001
+qwen,Team,6,Mental Processing,doc-16-chunk-001
+qwen,Team,7,Physical Recovery,doc-16-chunk-001
+qwen,Team,8,Manchester United,doc-36-chunk-001
+qwen,Stephen Eustaquio,1,scored a goal against,doc-07-chunk-000
+qwen,Stephen Eustaquio,2,is scored by,doc-07-chunk-001
+qwen,Stephen Eustaquio,3,Handball,doc-35-chunk-000
+qwen,Shamar Nicholson,1,scored a goal against,doc-07-chunk-000
+qwen,Shamar Nicholson,2,scores,doc-07-chunk-001
+qwen,Shamar Nicholson,3,Jamaica,doc-35-chunk-000
+qwen,Shamar Nicholson,4,is associated with,doc-35-chunk-001
+qwen,Shamar Nicholson,5,is involved in,doc-35-chunk-001
+qwen,Jonathan David,1,scored a goal against,doc-07-chunk-000
+qwen,Jonathan David,2,Canada,doc-07-chunk-002
+qwen,Jonathan David,3,Alphonso Davies,doc-07-chunk-002
+qwen,Jonathan David,4,Ethan Pinnock,doc-07-chunk-002
+qwen,Jonathan David,5,Far Post,doc-07-chunk-002
+qwen,Jonathan David,6,Shot,doc-07-chunk-002
+qwen,Jonathan David,7,Penalty Area,doc-07-chunk-002
+qwen,Jonathan David,8,starts in,doc-35-chunk-002
+qwen,Cyle Larin,1,provided a cross to,doc-07-chunk-000
+qwen,Cyle Larin,2,is associated with,doc-35-chunk-001
+qwen,Cyle Larin,3,is substituted out by,doc-35-chunk-001
+qwen,Cyle Larin,4,is involved in,doc-35-chunk-001
+qwen,Leon Bailey,1,hit the post during a shot from,doc-07-chunk-000
+qwen,Leon Bailey,2,is booked for,doc-07-chunk-001
+qwen,Leon Bailey,3,Jamaica,doc-07-chunk-002
+qwen,Leon Bailey,4,Milan Borjan,doc-07-chunk-002
+qwen,Leon Bailey,5,Andre Blake,doc-07-chunk-002
+qwen,Leon Bailey,6,Trivante Stewart,doc-07-chunk-002
+qwen,Leon Bailey,7,Penalty Area,doc-07-chunk-002
+qwen,Leon Bailey,8,Left Flank,doc-07-chunk-002
+qwen,Steven Vitoria,1,provided commentary on,doc-07-chunk-000
+qwen,Steven Vitoria,2,is retained in,doc-35-chunk-002
+qwen,Alphonso Davies,1,Jonathan David,doc-07-chunk-002
+qwen,Alphonso Davies,2,crossed a ball to,doc-07-chunk-000
+qwen,Alphonso Davies,3,demonstrates,doc-07-chunk-001
+qwen,Alphonso Davies,4,Canada,doc-07-chunk-002 doc-35-chunk-000
+qwen,Alphonso Davies,5,Right Flank,doc-07-chunk-002
+qwen,Alphonso Davies,6,Cross,doc-07-chunk-002
+qwen,Alphonso Davies,7,Freekick,doc-07-chunk-002
+qwen,Alphonso Davies,8,is associated with,doc-35-chunk-001
+qwen,CONCACAF Nations League,1,Quarterfinal Match,doc-07-chunk-004
+qwen,CONCACAF Nations League,2,Jamaica,doc-35-chunk-000
+qwen,CONCACAF Nations League,3,Cesar Ramos,doc-35-chunk-000
+qwen,Copa America 2024,1,Canada,doc-35-chunk-000
+qwen,Copa America 2024,2,Jamaica,doc-35-chunk-000
+qwen,Copa America 2024,3,United States,doc-35-chunk-000
+qwen,USA,1,Fubo,doc-33-chunk-000
+qwen,USA,2,Rugby World Cup,doc-08-chunk-000
+qwen,USA,3,Peacock,doc-08-chunk-000
+qwen,USA,4,Universo,doc-33-chunk-000
+qwen,Trinidad and Tobago,1,Canada,doc-35-chunk-000
+qwen,Starting lineups,1,Canada,doc-35-chunk-000
+qwen,Starting lineups,2,Jamaica,doc-35-chunk-000
+qwen,Score,1,was recorded as,doc-07-chunk-000
+qwen,Score,2,Aggregate,doc-35-chunk-000
+qwen,Score,3,Fulltime,doc-35-chunk-000
+qwen,Score,4,reflects,doc-43-chunk-001
+qwen,Hamstring injury,1,affected,doc-07-chunk-000
+qwen,Hamstring injury,2,Tyler Adams,doc-32-chunk-000
+qwen,Canada,1,Rugby World Cup,doc-08-chunk-000
+qwen,Canada,2,Jonathan David,doc-07-chunk-002
+qwen,Canada,3,Milan Borjan,doc-07-chunk-002
+qwen,Canada,4,Alphonso Davies,doc-07-chunk-002 doc-35-chunk-000
+qwen,Canada,5,Copa America 2024,doc-35-chunk-000
+qwen,Canada,6,Trinidad and Tobago,doc-35-chunk-000
+qwen,Canada,7,Starting lineups,doc-35-chunk-000
+qwen,Canada,8,won the first leg of,doc-07-chunk-000
+qwen,Jamaica,1,Match,doc-07-chunk-004
+qwen,Jamaica,2,Shamar Nicholson,doc-35-chunk-000
+qwen,Jamaica,3,Leon Bailey,doc-07-chunk-002
+qwen,Jamaica,4,CONCACAF Nations League,doc-35-chunk-000
+qwen,Jamaica,5,Copa America 2024,doc-35-chunk-000
+qwen,Jamaica,6,Starting lineups,doc-35-chunk-000
+qwen,Jamaica,7,Canada,doc-35-chunk-000
+qwen,Jamaica,8,faced a challenge to reach the semifinals,doc-07-chunk-000
+qwen,Andre Blake,1,Leon Bailey,doc-07-chunk-002
+qwen,Andre Blake,2,Canada,doc-07-chunk-002
+qwen,Andre Blake,3,Jamaica,doc-35-chunk-000
+qwen,Andre Blake,4,intercepts,doc-07-chunk-001
+qwen,Andre Blake,5,Defensive Action,doc-07-chunk-002
+qwen,Andre Blake,6,is associated with,doc-35-chunk-001
+qwen,Andre Blake,7,keeps,doc-35-chunk-002
+qwen,Goal,1,Chelsea,doc-12-chunk-000
+qwen,Goal,2,Match,doc-37-chunk-000
+qwen,Goal,3,Palmer,doc-12-chunk-001
+qwen,Goal,4,Sterling,doc-12-chunk-001
+qwen,Goal,5,Leon Bailey,doc-07-chunk-002
+qwen,Goal,6,Canada,doc-07-chunk-002
+qwen,Goal,7,Christian Pulisic,doc-32-chunk-000
+qwen,Goal,8,is scored by,doc-35-chunk-001 doc-37-chunk-001
+qwen,Substitution,1,Lionel Messi,doc-25-chunk-000
+qwen,Substitution,2,Chicago Fire,doc-37-chunk-000
+qwen,Trivante Stewart,1,Leon Bailey,doc-07-chunk-002
+qwen,Trivante Stewart,2,Jamaica,doc-07-chunk-002
+qwen,Trivante Stewart,3,replaces,doc-35-chunk-002
+qwen,Ismael Kone,1,Canada,doc-35-chunk-000
+qwen,Ismael Kone,2,is associated with,doc-35-chunk-001
+qwen,Ismael Kone,3,is involved in,doc-35-chunk-001
+qwen,Michail Antonio,1,Jamaica,doc-07-chunk-002
+qwen,Michail Antonio,2,Medical Treatment,doc-07-chunk-002
+qwen,Michail Antonio,3,suffers,doc-35-chunk-002
+qwen,Corner,1,Chelsea,doc-12-chunk-000
+qwen,Corner,2,Canada,doc-07-chunk-002
+qwen,Corner,3,Blackburn,doc-12-chunk-001
+qwen,Penalty Area,1,Jonathan David,doc-07-chunk-002
+qwen,Penalty Area,2,Leon Bailey,doc-07-chunk-002
+qwen,Penalty Area,3,Lionel Messi,doc-25-chunk-000
+qwen,Social Media Post,1,Canada,doc-07-chunk-002
+qwen,Social Media Post,2,serves as,doc-07-chunk-003
+qwen,Social Media Post,3,contains information about,doc-15-chunk-001
+qwen,Cross,1,Leon Bailey,doc-07-chunk-002
+qwen,Cross,2,Alphonso Davies,doc-07-chunk-002
+qwen,Cross,3,Callum Brittain,doc-12-chunk-000
+qwen,Cross,4,is used in,doc-35-chunk-001
+qwen,Offside,1,Leon Bailey,doc-07-chunk-002
+qwen,Offside,2,is adjudicated by,doc-07-chunk-003
+qwen,Offside,3,is a rule in,doc-35-chunk-001
+qwen,Lineup,1,Canada Soccer,doc-07-chunk-004
+qwen,FIFA World Cup,1,Lionel Messi,doc-37-chunk-003
+qwen,Rain,1,Canada Soccer,doc-07-chunk-004
+qwen,Rain,2,Pitch Conditions,doc-07-chunk-004
+qwen,Kickoff,1,Canada Soccer,doc-07-chunk-004
+qwen,Kickoff,2,USC,doc-11-chunk-004
+qwen,Kickoff,3,Inter Miami vs FC Cincinnati,doc-25-chunk-000
+qwen,Kickoff,4,BMO Field,doc-35-chunk-000
+qwen,Kickoff,5,occurs with,doc-37-chunk-001
+qwen,OneSoccer,1,Social Media Broadcast,doc-07-chunk-004
+qwen,OneSoccer,2,broadcasts,doc-35-chunk-002
+qwen,Cory Burke,1,was_absent_due_to,doc-07-chunk-005
+qwen,Cory Burke,2,misses,doc-35-chunk-002
+qwen,Borjan,1,is associated with,doc-35-chunk-001
+qwen,Borjan,2,saves,doc-35-chunk-001
+qwen,Borjan,3,is involved in,doc-35-chunk-001
+qwen,Borjan,4,starts as,doc-35-chunk-002
+qwen,Buchanan,1,passes to,doc-35-chunk-002
+qwen,David,1,is associated with,doc-35-chunk-001
+qwen,David,2,assists,doc-35-chunk-001
+qwen,David,3,is involved in,doc-35-chunk-001
+qwen,Leigh,1,starts in,doc-35-chunk-002
+qwen,Pinnock,1,starts in,doc-35-chunk-002
+qwen,Bernard,1,starts in,doc-35-chunk-002
+qwen,Lembikisa,1,starts in,doc-35-chunk-002
+qwen,Latibeaudiere,1,starts in,doc-35-chunk-002
+qwen,Johnson,1,Dobbs,doc-14-chunk-001
+qwen,Johnson,2,takes,doc-35-chunk-002
+qwen,Nicholson,1,starts in,doc-35-chunk-002
+qwen,Paramount+,1,broadcasts,doc-35-chunk-002
+qwen,affected,1,Hamstring injury,doc-07-chunk-000
+qwen,affected,2,Injury update,doc-15-chunk-000
+qwen,has,1,Canada,doc-07-chunk-001
+qwen,has,2,Jamaica,doc-07-chunk-001
+qwen,has,3,Michigan,doc-24-chunk-000
+qwen,has,4,Ohio State,doc-24-chunk-000
+qwen,has,5,Penn State,doc-24-chunk-000
+qwen,has,6,Big Ten Conference,doc-24-chunk-000
+qwen,has,7,FC Cincinnati,doc-25-chunk-001
+qwen,scores,1,Shamar Nicholson,doc-07-chunk-001
+qwen,scores,2,Canada,doc-07-chunk-001
+qwen,scores,3,Jamaica,doc-07-chunk-001
+qwen,scores,4,Eben Etzebeth,doc-08-chunk-001
+qwen,scores,5,Alvaro Barreal,doc-25-chunk-001
+qwen,is scored by,1,Field Goal,doc-29-chunk-002
+qwen,is scored by,2,Stephen Eustaquio,doc-07-chunk-001
+qwen,is scored by,3,Goal,doc-35-chunk-001 doc-37-chunk-001
+qwen,plays for,1,Raheem Mostert,doc-42-chunk-004
+qwen,plays for,2,De'Von Achane,doc-42-chunk-004
+qwen,plays for,3,D'Andre Swift,doc-15-chunk-000
+qwen,plays for,4,Kenneth Gainwell,doc-15-chunk-000
+qwen,plays for,5,Rachaad White,doc-42-chunk-004
+qwen,plays for,6,Leon Bailey,doc-07-chunk-003
+qwen,plays for,7,A.J. Brown,doc-15-chunk-000
+qwen,plays for,8,Jalen Hurts,doc-15-chunk-000
+qwen,hosts,1,Kingston,doc-07-chunk-003
+qwen,hosts,2,BMO Stadium,doc-35-chunk-002
+qwen,hosts,3,Soldier Field,doc-37-chunk-001
+qwen,affect,1,Weather Conditions,doc-07-chunk-003
+qwen,affect,2,Lineup decisions,doc-42-chunk-004
+qwen,involves,1,Team Preparation,doc-07-chunk-003
+qwen,involves,2,Double play,doc-31-chunk-002
+qwen,involves,3,Defensive Transition,doc-37-chunk-001
+qwen,involves,4,Fielder's Choice,doc-43-chunk-001
+qwen,emphasized,1,Biello,doc-07-chunk-005
+qwen,emphasized,2,Berhalter,doc-32-chunk-001
+qwen,Stade de France,1,Rugby World Cup,doc-08-chunk-000
+qwen,Stade de France,2,France,doc-08-chunk-000
+qwen,Stade de France,3,Ireland,doc-22-chunk-000
+qwen,Peacock,1,Fubo,doc-11-chunk-005
+qwen,Peacock,2,USA,doc-08-chunk-000
+qwen,Peacock,3,USC vs. Notre Dame Game,doc-11-chunk-004
+qwen,Peacock,4,USC vs. Notre Dame game,doc-11-chunk-005
+qwen,Peacock,5,Dolphins vs. Eagles,doc-15-chunk-003
+qwen,All Blacks,1,Ireland,doc-08-chunk-000
+qwen,All Blacks,2,Semi-final,doc-22-chunk-000
+qwen,All Blacks,3,won the quarter-final,doc-22-chunk-001
+qwen,All Blacks,4,extended their record,doc-22-chunk-001
+qwen,All Blacks,5,disrupted breakdowns,doc-22-chunk-001
+qwen,All Blacks,6,maintained disciplined defence,doc-22-chunk-001
+qwen,All Blacks,7,won the Webb Ellis Cup,doc-22-chunk-001
+qwen,All Blacks,8,had a resilient performance,doc-22-chunk-001
+qwen,Ireland,1,New Zealand,doc-22-chunk-000
+qwen,Ireland,2,South Africa,doc-08-chunk-000
+qwen,Ireland,3,Rugby World Cup,doc-22-chunk-000
+qwen,Ireland,4,France,doc-30-chunk-000
+qwen,Ireland,5,Stade de France,doc-22-chunk-000
+qwen,Ireland,6,All Blacks,doc-08-chunk-000
+qwen,Ireland,7,Quarter-final,doc-22-chunk-000
+qwen,Ireland,8,Anthony Foley,doc-22-chunk-000
+qwen,Argentina,1,England,doc-08-chunk-000
+qwen,Argentina,2,Semi-final,doc-22-chunk-000
+qwen,Argentina,3,Telemundo,doc-33-chunk-000
+qwen,Argentina,4,Univision,doc-33-chunk-000
+qwen,Argentina,5,TyC Sports,doc-33-chunk-000
+qwen,Argentina,6,World Cup Qualifying Match,doc-33-chunk-000
+qwen,Argentina,7,Lionel Scaloni,doc-33-chunk-000
+qwen,Argentina,8,CONMEBOL 2026 World Cup Qualifying,doc-33-chunk-000
+qwen,Scotland,1,South Africa,doc-08-chunk-000
+qwen,Scotland,2,France,doc-30-chunk-000
+qwen,Scotland,3,Ireland,doc-30-chunk-001
+qwen,Malaysia,1,Astro Supersport,doc-33-chunk-000
+qwen,replaces,1,Trivante Stewart,doc-35-chunk-002
+qwen,replaces,2,Joe Marler,doc-08-chunk-001
+qwen,replaces,3,George Martin,doc-08-chunk-001
+qwen,replaces,4,Jacen Russell-Rowe,doc-35-chunk-002
+qwen,beats,1,EnglandRugby,doc-08-chunk-001
+qwen,beats,2,Michigan,doc-24-chunk-000
+qwen,includes,1,RugbyWorldCup,doc-08-chunk-001
+qwen,includes,2,NFL,doc-29-chunk-002
+qwen,includes,3,Starting Lineup,doc-33-chunk-001
+qwen,includes,4,Eastern Conference,doc-37-chunk-001
+qwen,includes,5,MLS,doc-37-chunk-004
+qwen,includes,6,Top 8th Inning,doc-43-chunk-001
+qwen,includes,7,Bottom 8th Inning,doc-43-chunk-001
+qwen,includes,8,Top 9th Inning,doc-43-chunk-001
+qwen,Patrick Mahomes,1,Kansas City Chiefs,doc-41-chunk-000
+qwen,Patrick Mahomes,2,Chiefs,doc-28-chunk-001
+qwen,Patrick Mahomes,3,Travis Kelce,doc-41-chunk-000
+qwen,Patrick Mahomes,4,Chris Jones,doc-41-chunk-000
+qwen,Patrick Mahomes,5,Jordan Love,doc-42-chunk-006
+qwen,Patrick Mahomes,6,Kansas City Chiefs DST,doc-42-chunk-006
+qwen,Maxx Crosby,1,Craig Reynolds,doc-29-chunk-001
+qwen,Maxx Crosby,2,is homecoming player,doc-29-chunk-002
+qwen,Aidan O'Connell,1,aims to earn,doc-09-chunk-000
+qwen,Aidan O'Connell,2,is backup to,doc-29-chunk-003
+qwen,Travis Kelce,1,Patrick Mahomes,doc-41-chunk-000
+qwen,Travis Kelce,2,has a girlfriend,doc-09-chunk-000
+qwen,Travis Kelce,3,has a game with,doc-09-chunk-000
+qwen,Jalen Hurts,1,Christian McCaffrey,doc-42-chunk-006
+qwen,Jalen Hurts,2,D'Andre Swift,doc-42-chunk-006
+qwen,Jalen Hurts,3,Philadelphia Eagles,doc-41-chunk-000
+qwen,Jalen Hurts,4,Eagles,doc-15-chunk-002
+qwen,Jalen Hurts,5,plays for,doc-15-chunk-000
+qwen,Jalen Hurts,6,has struggled,doc-09-chunk-000
+qwen,Jalen Hurts,7,led a touchdown drive,doc-15-chunk-000
+qwen,Jalen Hurts,8,A.J. Brown,doc-41-chunk-000
+qwen,Brock Purdy,1,San Francisco 49ers,doc-41-chunk-000
+qwen,Brock Purdy,2,is favored for,doc-09-chunk-000
+qwen,Brock Purdy,3,has a high QBR,doc-09-chunk-000
+qwen,Brock Purdy,4,has undergone,doc-09-chunk-000
+qwen,Brock Purdy,5,Kyle Shanahan,doc-41-chunk-000
+qwen,Las Vegas Raiders,1,Detroit Lions,doc-29-chunk-000
+qwen,Las Vegas Raiders,2,Josh Jacobs,doc-29-chunk-000
+qwen,Las Vegas Raiders,3,has a rivalry with,doc-09-chunk-000
+qwen,Las Vegas Raiders,4,Jimmy Garoppolo,doc-29-chunk-000
+qwen,Las Vegas Raiders,5,Davante Adams,doc-29-chunk-000
+qwen,Las Vegas Raiders,6,Cameron Sutton,doc-29-chunk-000
+qwen,Las Vegas Raiders,7,Monday Night Football,doc-29-chunk-000
+qwen,Las Vegas Raiders,8,AFC,doc-29-chunk-000
+qwen,New York Giants,1,has a history of losing to,doc-09-chunk-000
+qwen,New York Giants,2,allows,doc-09-chunk-000
+qwen,New York Giants,3,has a poor offense,doc-09-chunk-000
+qwen,New York Giants,4,has_defensive_strength,doc-13-chunk-001
+qwen,New York Giants,5,plans to draft,doc-20-chunk-000
+qwen,Passing Yards,1,Dobbs,doc-14-chunk-002
+qwen,Rushing Yards,1,Christian McCaffrey,doc-09-chunk-001
+qwen,Rushing Defense,1,Oregon State,doc-34-chunk-000
+qwen,Passer Rating,1,Baker Mayfield,doc-19-chunk-001
+qwen,Tush Push,1,Philadelphia Eagles,doc-41-chunk-000
+qwen,Lincoln Financial Field,1,Eagles,doc-15-chunk-002
+qwen,Lincoln Financial Field,2,Dolphins vs. Eagles,doc-15-chunk-003
+qwen,NBA,1,Kevin Durant,doc-17-chunk-000
+qwen,NFL,1,San Francisco 49ers,doc-41-chunk-000
+qwen,NFL,2,Buccaneers,doc-19-chunk-001
+qwen,NFL,3,Eagles,doc-15-chunk-002
+qwen,NFL,4,includes,doc-29-chunk-002
+qwen,Mark Andrews,1,Baltimore Ravens,doc-09-chunk-001
+qwen,has struggled,1,Alexander Mattison,doc-20-chunk-000
+qwen,has struggled,2,Jalen Hurts,doc-09-chunk-000
+qwen,leads,1,Christian McCaffrey,doc-09-chunk-000
+qwen,leads,2,Tommy DeVito,doc-09-chunk-000
+qwen,leads,3,FC Cincinnati,doc-25-chunk-001
+qwen,leads,4,CF Montreal,doc-25-chunk-001
+qwen,leads,5,Charlotte FC,doc-37-chunk-002
+qwen,will play,1,San Francisco 49ers,doc-09-chunk-000
+qwen,will play,2,Daniel Carlson,doc-29-chunk-003
+qwen,allows,1,New York Giants,doc-09-chunk-000
+qwen,allows,2,Niners defense,doc-42-chunk-005
+qwen,allows,3,Browns run defense,doc-42-chunk-005
+qwen,allows,4,Rams defense,doc-42-chunk-005
+qwen,allows,5,Browns offense,doc-42-chunk-005
+qwen,Third Down,1,Chicago Bears,doc-14-chunk-002
+qwen,Third Down,2,Notre Dame,doc-11-chunk-000
+qwen,Third Down,3,Fields,doc-14-chunk-001
+qwen,Quarterback,1,Carolina Panthers,doc-40-chunk-001
+qwen,Quarterback,2,Player Prop,doc-49-chunk-002
+qwen,Washington,1,USC,doc-11-chunk-001
+qwen,Washington,2,Williams,doc-11-chunk-002
+qwen,Washington,3,Pac-12,doc-34-chunk-000
+qwen,Washington,4,College Football Playoff,doc-45-chunk-000
+qwen,Washington,5,College Football Playoff Field,doc-45-chunk-000
+qwen,First Down,1,Josh Jacobs,doc-29-chunk-001
+qwen,First Down,2,Minnesota Vikings,doc-14-chunk-002
+qwen,First Down,3,Notre Dame,doc-11-chunk-001
+qwen,First Down,4,is achieved by,doc-29-chunk-002
+qwen,Defense,1,Washington Commanders,doc-13-chunk-000
+qwen,Defense,2,Houston Texans,doc-13-chunk-000
+qwen,Defense,3,Green Bay Packers,doc-13-chunk-000
+qwen,Defense,4,Notre Dame,doc-11-chunk-001
+qwen,Defense,5,is_effective_against_struggling_offenses,doc-13-chunk-001
+qwen,End Zone,1,Notre Dame,doc-11-chunk-001
+qwen,Return,1,Eagles,doc-15-chunk-002
+qwen,Pass,1,Robert Sánchez,doc-12-chunk-000
+qwen,Game Score,1,is determined by,doc-15-chunk-001
+qwen,Time,1,is,doc-37-chunk-004
+qwen,United States,1,Copa America 2024,doc-35-chunk-000
+qwen,Jon Dahl Tomasson,1,equalled,doc-44-chunk-000
+qwen,Jon Dahl Tomasson,2,retired,doc-44-chunk-000
+qwen,Darwin Núñez,1,Liverpool,doc-12-chunk-000
+qwen,Darwin Núñez,2,Liverpool FC,doc-38-chunk-000
+qwen,West Ham,1,Liverpool,doc-12-chunk-000
+qwen,West Ham,2,is furious about,doc-35-chunk-002
+qwen,Fulham,1,Mauricio Pochettino,doc-23-chunk-000
+qwen,Fulham,2,Everton,doc-12-chunk-000
+qwen,Carabao Cup,1,Chelsea,doc-12-chunk-000
+qwen,Carabao Cup,2,Mauricio Pochettino,doc-23-chunk-000
+qwen,Carabao Cup,3,Brighton,doc-23-chunk-001
+qwen,Old Trafford,1,Newcastle,doc-12-chunk-000
+qwen,Old Trafford,2,Manchester United,doc-36-chunk-000
+qwen,Anfield,1,Liverpool,doc-12-chunk-000
+qwen,Anfield,2,Liverpool FC,doc-38-chunk-000
+qwen,Save,1,Leopold Wahlstedt,doc-12-chunk-000
+qwen,Newcastle,1,Chelsea,doc-23-chunk-001
+qwen,Newcastle,2,Eddie Howe,doc-12-chunk-000
+qwen,Newcastle,3,Old Trafford,doc-12-chunk-000
+qwen,Matthew Stafford,1,Los Angeles Rams,doc-13-chunk-000
+qwen,Matthew Stafford,2,is_part_of,doc-13-chunk-001
+qwen,Matthew Stafford,3,throws_to,doc-42-chunk-005
+qwen,Matthew Stafford,4,has_performance,doc-42-chunk-005
+qwen,Deebo Samuel,1,San Francisco 49ers,doc-13-chunk-000 doc-41-chunk-000
+qwen,Deebo Samuel,2,has_high_floor_and_ceiling,doc-13-chunk-001
+qwen,Puka Nacua,1,Los Angeles Rams,doc-13-chunk-000
+qwen,Puka Nacua,2,is_part_of,doc-13-chunk-001
+qwen,Rashee Rice,1,Kansas City Chiefs,doc-13-chunk-000
+qwen,Rashee Rice,2,Dolphins,doc-28-chunk-001
+qwen,Rashee Rice,3,Chiefs,doc-28-chunk-001
+qwen,Rashee Rice,4,has_high_ceiling,doc-13-chunk-001
+qwen,Rashee Rice,5,SuperDraft,doc-28-chunk-001
+qwen,Rashee Rice,6,DK Metcalf,doc-42-chunk-000
+qwen,Rashee Rice,7,Lockett,doc-42-chunk-001
+qwen,Fantasy Football,1,Sleepers,doc-13-chunk-000
+qwen,Fantasy Football,2,Busts,doc-13-chunk-000
+qwen,Fantasy Football,3,Projections,doc-13-chunk-000
+qwen,Fantasy Football,4,Start-sit,doc-13-chunk-000
+qwen,Fantasy Football,5,Daily Fantasy Football,doc-13-chunk-000
+qwen,Fantasy Football,6,Week 15,doc-13-chunk-000
+qwen,Fantasy Football,7,QB,doc-13-chunk-000
+qwen,Fantasy Football,8,RB,doc-13-chunk-000
+qwen,FanDuel,1,DFS,doc-13-chunk-000
+qwen,FanDuel,2,Kentucky,doc-49-chunk-000
+qwen,FanDuel,3,Odds,doc-49-chunk-000
+qwen,FanDuel,4,Markets,doc-49-chunk-000
+qwen,FanDuel,5,Mobile Apps,doc-49-chunk-000
+qwen,FanDuel,6,Live Betting Markets,doc-49-chunk-001
+qwen,FanDuel,7,Interface,doc-49-chunk-001
+qwen,FanDuel,8,FanDuel iOS and Android apps,doc-49-chunk-001
+qwen,Fantasy Points,1,Denver Broncos,doc-42-chunk-001
+qwen,Fantasy Points,2,Player Performance,doc-13-chunk-000
+qwen,Fantasy Points,3,is_projected,doc-42-chunk-003
+qwen,Will Levis,1,sits_with,doc-42-chunk-003
+qwen,Jayden Reed,1,performs_well_against,doc-13-chunk-001
+qwen,Jayden Reed,2,Jordan Love,doc-42-chunk-006
+qwen,Christian Watson,1,is_injured,doc-13-chunk-001
+qwen,Christian Watson,2,has underachieved,doc-20-chunk-000
+qwen,Christian Watson,3,Jordan Love,doc-42-chunk-006
+qwen,Jordan Love,1,Patrick Mahomes,doc-42-chunk-006
+qwen,Jordan Love,2,Jayden Reed,doc-42-chunk-006
+qwen,Jordan Love,3,Christian Watson,doc-42-chunk-006
+qwen,Jordan Love,4,has_improved_performance,doc-13-chunk-001
+qwen,Jordan Love,5,Steve Spagnuolo's Defense,doc-42-chunk-006
+qwen,Jordan Love,6,L'Jarius Sneed,doc-42-chunk-006
+qwen,SuperDraft,1,Austin Ekeler,doc-28-chunk-001
+qwen,SuperDraft,2,Rashee Rice,doc-28-chunk-001
+qwen,SuperDraft,3,uses_point_multipliers,doc-13-chunk-001
+qwen,Tyler Conklin,1,has_high_multiplier,doc-13-chunk-001
+qwen,Tyler Conklin,2,sits_with,doc-42-chunk-003
+qwen,Matchup,1,Fantasy Football,doc-42-chunk-000
+qwen,Matchup,2,influences_player_performance,doc-13-chunk-001
+qwen,Matchup,3,Projected Points,doc-42-chunk-000
+qwen,Matchup,4,Offensive Scheme,doc-42-chunk-000
+qwen,Matchup,5,O/U 47.5,doc-42-chunk-000
+qwen,Matchup,6,Opposition WR Ranking,doc-42-chunk-000
+qwen,Player Performance,1,Target Share,doc-13-chunk-000
+qwen,Player Performance,2,Total Yards,doc-13-chunk-000
+qwen,Player Performance,3,Fantasy Points,doc-13-chunk-000
+qwen,Player Performance,4,YTD Stats,doc-42-chunk-000
+qwen,Player Performance,5,FPTS/G,doc-42-chunk-000
+qwen,has_defensive_strength,1,Pittsburgh,doc-42-chunk-003
+qwen,has_defensive_strength,2,New York Giants,doc-13-chunk-001
+qwen,Justin Fields,1,Hail Mary,doc-21-chunk-000
+qwen,Justin Fields,2,Chicago Bears,doc-14-chunk-000
+qwen,Justin Fields,3,Roschon Johnson,doc-14-chunk-003
+qwen,Justin Fields,4,Khalil Herbert,doc-14-chunk-003
+qwen,Justin Fields,5,D.J. Moore,doc-14-chunk-000
+qwen,Justin Fields,6,Ivan Pace Jr.,doc-14-chunk-003
+qwen,Monday Night Football,1,Chicago Bears,doc-14-chunk-000
+qwen,Monday Night Football,2,Detroit Lions,doc-29-chunk-000
+qwen,Monday Night Football,3,ESPN,doc-14-chunk-000
+qwen,Monday Night Football,4,Minnesota Vikings,doc-14-chunk-000
+qwen,Monday Night Football,5,Las Vegas Raiders,doc-29-chunk-000
+qwen,Monday Night Football,6,NFLPlus,doc-14-chunk-000
+qwen,Monday Night Football,7,is broadcast on,doc-29-chunk-003
+qwen,NFLPlus,1,Eagles,doc-15-chunk-002
+qwen,NFLPlus,2,Monday Night Football,doc-14-chunk-000
+qwen,NFLPlus,3,#CHIvsMIN,doc-14-chunk-002
+qwen,Mattison,1,Vikings,doc-20-chunk-001
+qwen,Mattison,2,Minnesota,doc-14-chunk-001
+qwen,Murphy,1,Fields,doc-14-chunk-001
+qwen,Murphy,2,FC Cincinnati,doc-25-chunk-004
+qwen,Santos,1,Bears,doc-14-chunk-001
+qwen,Santos,2,Field Goal,doc-14-chunk-001
+qwen,ABC,1,#CHIvsMIN,doc-14-chunk-001
+qwen,Red Zone,1,Detroit Lions,doc-29-chunk-000
+qwen,Red Zone,2,Lions,doc-29-chunk-001
+qwen,Red Zone,3,Eagles,doc-15-chunk-002
+qwen,Red Zone,4,Minnesota,doc-14-chunk-001
+qwen,Red Zone,5,is entered by,doc-29-chunk-002
+qwen,Red Zone,6,Jake Ferguson,doc-42-chunk-001
+qwen,Fourth Down,1,Bears,doc-14-chunk-001
+qwen,Fourth Down,2,occurs during,doc-15-chunk-001
+qwen,T.J. Hockenson,1,Joshua Dobbs,doc-14-chunk-003
+qwen,T.J. Hockenson,2,Minnesota Vikings,doc-14-chunk-002 doc-41-chunk-004
+qwen,Joe Buck,1,ESPN,doc-14-chunk-003
+qwen,Joe Buck,2,calls,doc-29-chunk-003
+qwen,Troy Aikman,1,ESPN,doc-14-chunk-003
+qwen,Troy Aikman,2,calls,doc-29-chunk-003
+qwen,Lisa Salters,1,ESPN,doc-14-chunk-003
+qwen,Lisa Salters,2,provides,doc-29-chunk-003
+qwen,A.J. Brown,1,plays for,doc-15-chunk-000
+qwen,A.J. Brown,2,Jalen Hurts,doc-41-chunk-000
+qwen,A.J. Brown,3,scored a touchdown,doc-15-chunk-000
+qwen,A.J. Brown,4,is associated with,doc-15-chunk-001
+qwen,Jaylen Waddle,1,Dolphins,doc-15-chunk-002
+qwen,Jaylen Waddle,2,plays for,doc-15-chunk-000 doc-42-chunk-004
+qwen,Jaylen Waddle,3,is associated with,doc-15-chunk-001
+qwen,Pick-six,1,occurred,doc-15-chunk-000
+qwen,Tyreek Hill,1,Philadelphia Eagles,doc-15-chunk-003
+qwen,Tyreek Hill,2,Dolphins,doc-15-chunk-002
+qwen,Tyreek Hill,3,Chiefs,doc-28-chunk-001
+qwen,Tyreek Hill,4,plays for,doc-42-chunk-004
+qwen,Tyreek Hill,5,is associated with,doc-15-chunk-001
+qwen,Tyreek Hill,6,"1,000 yards",doc-15-chunk-003
+qwen,Tyreek Hill,7,Don Hutson,doc-41-chunk-004
+qwen,Tyreek Hill,8,Receiving Yards Through Six NFL Games,doc-41-chunk-004
+qwen,Hurts,1,Philadelphia Eagles,doc-41-chunk-002
+qwen,Hurts,2,is associated with,doc-15-chunk-001
+qwen,DeVonta Smith,1,Eagles,doc-15-chunk-002
+qwen,DeVonta Smith,2,Jalen Hurts,doc-41-chunk-000
+qwen,DeVonta Smith,3,is associated with,doc-15-chunk-001
+qwen,Jaelan Phillips,1,is associated with,doc-15-chunk-001
+qwen,Jaelan Phillips,2,contributes_to,doc-42-chunk-003
+qwen,Dallas Goedert,1,Eagles,doc-15-chunk-002
+qwen,Dallas Goedert,2,Jalen Hurts,doc-41-chunk-000
+qwen,Tua Tagovailoa,1,Miami Dolphins,doc-41-chunk-001
+qwen,Tua Tagovailoa,2,Philadelphia Eagles,doc-15-chunk-003
+qwen,Tua Tagovailoa,3,Dolphins,doc-15-chunk-002
+qwen,Tua Tagovailoa,4,plays for,doc-42-chunk-004
+qwen,Jake Elliott,1,Eagles,doc-15-chunk-002
+qwen,featured,1,Sunday Night Football,doc-15-chunk-000
+qwen,featured,2,World Series 2023,doc-31-chunk-002
+qwen,ended with,1,Third quarter,doc-15-chunk-000
+qwen,ended with,2,Bottom of 3rd,doc-31-chunk-002
+qwen,is associated with,1,Raheem Mostert,doc-15-chunk-001
+qwen,is associated with,2,Shamar Nicholson,doc-35-chunk-001
+qwen,is associated with,3,Cyle Larin,doc-35-chunk-001
+qwen,is associated with,4,Alphonso Davies,doc-35-chunk-001
+qwen,is associated with,5,Andre Blake,doc-35-chunk-001
+qwen,is associated with,6,Ismael Kone,doc-35-chunk-001
+qwen,is associated with,7,Borjan,doc-35-chunk-001
+qwen,is associated with,8,David,doc-35-chunk-001
+qwen,occurs during,1,Touchdown,doc-15-chunk-001
+qwen,occurs during,2,Punt,doc-15-chunk-001
+qwen,occurs during,3,Sack,doc-15-chunk-001
+qwen,occurs during,4,Holding Penalty,doc-15-chunk-001
+qwen,occurs during,5,Fourth Down,doc-15-chunk-001
+qwen,occurs during,6,Facemask Contact,doc-15-chunk-001
+qwen,occurs during,7,Free Kick,doc-35-chunk-001
+qwen,occurs during,8,Deflection,doc-35-chunk-001 doc-37-chunk-002
+qwen,is used to,1,Defensive Play,doc-15-chunk-001
+qwen,is used to,2,Bunt,doc-43-chunk-001
+qwen,is made by,1,Interception,doc-29-chunk-002
+qwen,is made by,2,Play Call,doc-15-chunk-001
+qwen,Ella Toone,1,is_a_substitute_for,doc-26-chunk-001
+qwen,Chloe Kelly,1,plays_for,doc-26-chunk-001
+qwen,Georgia Stanway,1,plays_for,doc-26-chunk-001
+qwen,Alessia Russo,1,plays_for,doc-26-chunk-001
+qwen,Mary Earps,1,plays_for,doc-26-chunk-001
+qwen,Jess Carter,1,is_a_substitute_for,doc-26-chunk-001
+qwen,Esme Morgan,1,is_a_substitute_for,doc-26-chunk-001
+qwen,Alex Greenwood,1,England,doc-26-chunk-000
+qwen,Alex Greenwood,2,plays_for,doc-26-chunk-001
+qwen,Sarina Wiegman,1,England,doc-26-chunk-000
+qwen,Sarina Wiegman,2,U.S. Women's National Team,doc-39-chunk-000
+qwen,Kyle Larson,1,Phoenix Raceway,doc-18-chunk-000
+qwen,Kyle Larson,2,Brad Sweet,doc-47-chunk-000
+qwen,Kyle Larson,3,Dale Earnhardt Jr.,doc-47-chunk-000
+qwen,Kyle Larson,4,FloRacing,doc-47-chunk-000
+qwen,Kyle Larson,5,Texas Race,doc-47-chunk-000
+qwen,Kyle Larson,6,Cup Series,doc-47-chunk-000
+qwen,Cup Series,1,Kyle Larson,doc-47-chunk-000
+qwen,Cup Series,2,High Limits Racing Sprint Car Series,doc-47-chunk-000
+qwen,Baker Mayfield,1,Green Bay Packers,doc-19-chunk-000
+qwen,Baker Mayfield,2,Tampa Bay Buccaneers,doc-19-chunk-000
+qwen,Baker Mayfield,3,Rachaad White,doc-19-chunk-000
+qwen,Baker Mayfield,4,Buccaneers,doc-19-chunk-001
+qwen,Baker Mayfield,5,plays for,doc-42-chunk-004
+qwen,Baker Mayfield,6,Passer Rating,doc-19-chunk-001
+qwen,Baker Mayfield,7,Lambeau Field,doc-19-chunk-000
+qwen,Baker Mayfield,8,381 yards,doc-19-chunk-000
+qwen,NFC South,1,Carolina Panthers,doc-20-chunk-001 doc-40-chunk-000
+qwen,NFC South,2,New Orleans Saints,doc-20-chunk-001
+qwen,NFC South,3,Tampa Bay Buccaneers,doc-19-chunk-000 doc-20-chunk-001
+qwen,NFC South,4,Atlanta Falcons,doc-20-chunk-001
+qwen,Chris Godwin,1,plays for,doc-42-chunk-004
+qwen,Chris Godwin,2,Baker Mayfield,doc-19-chunk-000
+qwen,Mike Evans,1,plays for,doc-42-chunk-004
+qwen,Mike Evans,2,Baker Mayfield,doc-19-chunk-000
+qwen,Kirk Cousins,1,Minnesota Vikings,doc-41-chunk-004
+qwen,Kirk Cousins,2,Baker Mayfield,doc-19-chunk-000
+qwen,Kirk Cousins,3,Draft Order,doc-41-chunk-004
+qwen,DaRon Bland,1,DK Metcalf,doc-42-chunk-000
+qwen,Daniel Jones,1,Giants,doc-28-chunk-001
+qwen,Daniel Jones,2,is out for season,doc-20-chunk-000
+qwen,Kyler Murray,1,has opportunity to prove,doc-20-chunk-000
+qwen,Kyler Murray,2,starts_with,doc-42-chunk-003
+qwen,Kyler Murray,3,has_rushing_touchdown,doc-42-chunk-003
+qwen,Cooper Kupp,1,has declined in performance,doc-20-chunk-000
+qwen,Cooper Kupp,2,plays_with,doc-42-chunk-005
+qwen,Cooper Kupp,3,has_performance,doc-42-chunk-005
+qwen,Cooper Kupp,4,is_targeted_by,doc-42-chunk-005
+qwen,Cooper Kupp,5,has_target_volume,doc-42-chunk-005
+qwen,Cooper Kupp,6,is_expected_to_perform,doc-42-chunk-005
+qwen,Cooper Kupp,7,is_expected_to_improve,doc-42-chunk-005
+qwen,Cooper Kupp,8,is_compared_to,doc-42-chunk-005
+qwen,Kyle Shanahan,1,San Francisco 49ers,doc-41-chunk-000
+qwen,Kyle Shanahan,2,Brock Purdy,doc-41-chunk-000
+qwen,Kyle Shanahan,3,has not won,doc-20-chunk-000
+qwen,Geno Smith,1,Seahawks,doc-28-chunk-000
+qwen,Geno Smith,2,has regressed,doc-20-chunk-000
+qwen,Geno Smith,3,Cowboys DST,doc-42-chunk-000
+qwen,Geno Smith,4,Lockett,doc-42-chunk-001
+qwen,Desmond Ridder,1,Atlanta Falcons,doc-20-chunk-001
+qwen,Desmond Ridder,2,has shown inconsistency,doc-20-chunk-000
+qwen,Desmond Ridder,3,Atlanta,doc-41-chunk-004
+qwen,Super Bowl,1,San Francisco 49ers,doc-41-chunk-000
+qwen,Super Bowl,2,Kansas City Chiefs,doc-41-chunk-000
+qwen,Super Bowl,3,Philadelphia Eagles,doc-41-chunk-000
+qwen,Super Bowl,4,Dolphins,doc-41-chunk-000
+qwen,Super Bowl,5,Lions,doc-41-chunk-000
+qwen,Super Bowl,6,Giants,doc-41-chunk-000
+qwen,Super Bowl,7,Cowboys,doc-41-chunk-000
+qwen,Super Bowl,8,Ravens,doc-41-chunk-000
+qwen,David Tepper,1,Carolina Panthers,doc-20-chunk-001
+qwen,David Tepper,2,Frank Reich,doc-40-chunk-000
+qwen,David Tepper,3,Matt Rhule,doc-40-chunk-000
+qwen,David Tepper,4,Adam Schefter,doc-40-chunk-000
+qwen,Joe Flacco,1,Hail Mary,doc-21-chunk-000
+qwen,Joe Flacco,2,throws_deep,doc-42-chunk-005
+qwen,Joe Flacco,3,focuses_on,doc-42-chunk-005
+qwen,Myles Garrett,1,Hail Mary,doc-21-chunk-000
+qwen,Myles Garrett,2,Cleveland,doc-41-chunk-000
+qwen,Playoff,1,Cleveland Browns,doc-21-chunk-000
+qwen,Playoff,2,Chicago Bears,doc-21-chunk-000
+qwen,Playoff,3,Chicago,doc-21-chunk-001
+qwen,Playoff,4,Regular Season,doc-45-chunk-001
+qwen,Try,1,France,doc-30-chunk-000
+qwen,Chelsea FC,1,Reece James,doc-23-chunk-000
+qwen,Chelsea FC,2,Chelsea DNA,doc-23-chunk-000
+qwen,Chelsea FC,3,Emma Hayes,doc-39-chunk-001
+qwen,Aston Villa,1,Reece James,doc-23-chunk-000
+qwen,Aston Villa,2,Liverpool FC,doc-38-chunk-000
+qwen,Burnley,1,Reece James,doc-23-chunk-000
+qwen,Burnley,2,Sean Dyche,doc-38-chunk-000
+qwen,Hamstring Injury,1,Reece James,doc-23-chunk-000
+qwen,Brentford,1,Chelsea,doc-23-chunk-001
+qwen,Brentford,2,Manchester United,doc-36-chunk-000
+qwen,Brighton,1,Chelsea,doc-23-chunk-001
+qwen,Brighton,2,Carabao Cup,doc-23-chunk-001
+qwen,Brighton,3,Liverpool FC,doc-38-chunk-001
+qwen,Manchester United,1,Chelsea,doc-23-chunk-001
+qwen,Manchester United,2,Manchester City,doc-36-chunk-000
+qwen,Manchester United,3,Team,doc-36-chunk-001
+qwen,Manchester United,4,Old Trafford,doc-36-chunk-000
+qwen,Manchester United,5,Brentford,doc-36-chunk-000
+qwen,Manchester United,6,André Onana,doc-36-chunk-000
+qwen,Manchester United,7,Sheffield United,doc-36-chunk-000
+qwen,Manchester United,8,FC Copenhagen,doc-36-chunk-000
+qwen,Michigan,1,has,doc-24-chunk-000
+qwen,Michigan,2,beats,doc-24-chunk-000
+qwen,Michigan,3,uses,doc-24-chunk-000
+qwen,Michigan,4,is set to face,doc-24-chunk-000
+qwen,Michigan,5,is compared to,doc-24-chunk-000
+qwen,Michigan,6,is known for,doc-24-chunk-000
+qwen,Michigan,7,Harbaugh,doc-24-chunk-001
+qwen,Michigan,8,College Football Playoff committee,doc-24-chunk-001
+qwen,Jim Harbaugh,1,Ohio State Buckeyes,doc-48-chunk-000
+qwen,Jim Harbaugh,2,In-Person Scouting Scandal,doc-48-chunk-000
+qwen,Ohio State,1,has,doc-24-chunk-000
+qwen,Ohio State,2,Michigan,doc-48-chunk-001
+qwen,Ohio State,3,Michigan State,doc-34-chunk-001
+qwen,Ohio State,4,Alabama,doc-45-chunk-001
+qwen,Penn State,1,has,doc-24-chunk-000
+qwen,Penn State,2,Michigan State,doc-34-chunk-001
+qwen,Penn State,3,Michigan Wolverines,doc-48-chunk-000
+qwen,Sherrone Moore,1,expresses,doc-24-chunk-000
+qwen,Sherrone Moore,2,Michigan Wolverines,doc-48-chunk-000
+qwen,Sherrone Moore,3,Blake Corum,doc-48-chunk-000
+qwen,Blake Corum,1,Sherrone Moore,doc-48-chunk-000
+qwen,Blake Corum,2,Zak Zinter,doc-48-chunk-000
+qwen,Blake Corum,3,Michigan Wolverines,doc-48-chunk-000
+qwen,J.J. McCarthy,1,Zak Zinter,doc-48-chunk-000
+qwen,J.J. McCarthy,2,Roman Wilson,doc-48-chunk-000
+qwen,Conor Stallions,1,In-Person Scouting Scandal,doc-48-chunk-001
+qwen,College Football Playoff,1,Team Performance,doc-45-chunk-000
+qwen,College Football Playoff,2,Washington,doc-45-chunk-000
+qwen,College Football Playoff,3,Michigan,doc-45-chunk-000
+qwen,College Football Playoff,4,Jonathan Smith,doc-34-chunk-000
+qwen,College Football Playoff,5,Florida State Seminoles,doc-45-chunk-000
+qwen,College Football Playoff,6,Texas Longhorns,doc-45-chunk-000
+qwen,College Football Playoff,7,Alabama Crimson Tide,doc-45-chunk-000
+qwen,College Football Playoff,8,Boo Corrigan,doc-45-chunk-000
+qwen,Big Ten Conference,1,has,doc-24-chunk-000
+qwen,Big Ten Conference,2,issues,doc-24-chunk-000
+qwen,Big Ten Conference,3,Big Ten East division,doc-34-chunk-001
+qwen,Big Ten Conference,4,Expansion,doc-34-chunk-001
+qwen,Marvin Harrison Jr.,1,plays,doc-24-chunk-000
+qwen,Marvin Harrison Jr.,2,Wolverines,doc-48-chunk-001
+qwen,Fox,1,World Series,doc-31-chunk-003 doc-31-chunk-004
+qwen,Fox,2,Fox Sports app,doc-31-chunk-003
+qwen,Fox,3,TBS,doc-31-chunk-003
+qwen,Fox,4,FS1,doc-31-chunk-003
+qwen,Fox,5,Rangers,doc-31-chunk-004
+qwen,Harbaugh,1,Michigan,doc-24-chunk-001
+qwen,Harbaugh,2,The Game,doc-24-chunk-001
+qwen,Harbaugh,3,Big Ten,doc-24-chunk-001
+qwen,Harbaugh,4,NCAA,doc-24-chunk-001
+qwen,Harbaugh,5,Santa Ono,doc-24-chunk-001
+qwen,Harbaugh,6,Warde Manuel,doc-24-chunk-001
+qwen,Harbaugh,7,In-Person Scouting Scandal,doc-48-chunk-001
+qwen,Harbaugh,8,Return to Team,doc-48-chunk-001
+qwen,Georgia,1,Michigan,doc-24-chunk-001
+qwen,Georgia,2,Buckeyes,doc-24-chunk-001
+qwen,Georgia,3,U.S. Soccer,doc-39-chunk-000
+qwen,Georgia,4,Crimson Tide,doc-45-chunk-001
+qwen,Big Ten,1,Tony Petitti,doc-24-chunk-001
+qwen,Big Ten,2,Harbaugh,doc-24-chunk-001
+qwen,Big Ten,3,Michigan State,doc-34-chunk-000
+qwen,plays,1,Canada,doc-35-chunk-002
+qwen,plays,2,Jamaica,doc-35-chunk-002
+qwen,plays,3,Marvin Harrison Jr.,doc-24-chunk-000
+qwen,uses,1,Michigan,doc-24-chunk-000
+qwen,uses,2,Rams passing game,doc-42-chunk-005
+qwen,uses,3,Browns defense,doc-42-chunk-005
+qwen,Inter Miami,1,First Half,doc-25-chunk-000
+qwen,Inter Miami,2,FC Cincinnati,doc-25-chunk-000 doc-25-chunk-003 doc-25-chunk-004 doc-25-chunk-005
+qwen,Inter Miami,3,Lionel Messi,doc-25-chunk-000 doc-25-chunk-003 doc-25-chunk-004 doc-33-chunk-000
+qwen,Inter Miami,4,Drake Callender,doc-25-chunk-000 doc-37-chunk-000
+qwen,Inter Miami,5,DRV PNK Stadium,doc-25-chunk-000 doc-25-chunk-003
+qwen,Inter Miami,6,CF Montreal,doc-25-chunk-000 doc-25-chunk-003
+qwen,Inter Miami,7,MLS Playoff Race,doc-25-chunk-000
+qwen,Inter Miami,8,Starting Lineup,doc-25-chunk-000
+qwen,FC Cincinnati,1,Final Score,doc-25-chunk-000
+qwen,FC Cincinnati,2,Second Half,doc-25-chunk-000
+qwen,FC Cincinnati,3,has,doc-25-chunk-001
+qwen,FC Cincinnati,4,leads,doc-25-chunk-001
+qwen,FC Cincinnati,5,Murphy,doc-25-chunk-004
+qwen,FC Cincinnati,6,Inter Miami,doc-25-chunk-000 doc-25-chunk-003 doc-25-chunk-004 doc-25-chunk-005
+qwen,FC Cincinnati,7,Alvaro Barreal,doc-25-chunk-000 doc-25-chunk-004
+qwen,FC Cincinnati,8,Supporters' Shield,doc-25-chunk-000 doc-25-chunk-003
+qwen,Lionel Messi,1,Injury,doc-25-chunk-000
+qwen,Lionel Messi,2,Substitution,doc-25-chunk-000
+qwen,Lionel Messi,3,Penalty Area,doc-25-chunk-000
+qwen,Lionel Messi,4,FIFA World Cup,doc-37-chunk-003
+qwen,Lionel Messi,5,Inter Miami,doc-25-chunk-000 doc-25-chunk-003 doc-25-chunk-004 doc-33-chunk-000
+qwen,Lionel Messi,6,Set-Piece,doc-25-chunk-000
+qwen,Lionel Messi,7,enters,doc-25-chunk-001
+qwen,Lionel Messi,8,is brought on,doc-25-chunk-001
+qwen,Drake Callender,1,Inter Miami,doc-25-chunk-000 doc-37-chunk-000
+qwen,Drake Callender,2,absorbs,doc-25-chunk-001
+qwen,Drake Callender,3,makes,doc-25-chunk-001
+qwen,Drake Callender,4,stops,doc-25-chunk-001
+qwen,Drake Callender,5,deflects ball from,doc-37-chunk-001
+qwen,Drake Callender,6,misreads,doc-37-chunk-002
+qwen,CF Montreal,1,leads,doc-25-chunk-001
+qwen,CF Montreal,2,Inter Miami,doc-25-chunk-000 doc-25-chunk-003
+qwen,CF Montreal,3,creates,doc-25-chunk-001
+qwen,CF Montreal,4,equalizes against,doc-37-chunk-001
+qwen,MLS,1,includes,doc-37-chunk-004
+qwen,Starting Lineup,1,includes,doc-33-chunk-001
+qwen,Starting Lineup,2,Inter Miami,doc-25-chunk-000
+qwen,Counter-Attack,1,FC Cincinnati,doc-25-chunk-000
+qwen,Counter-Attack,2,is used by,doc-35-chunk-001
+qwen,Tomas Aviles,1,Inter Miami,doc-25-chunk-004
+qwen,Tomas Aviles,2,is replaced,doc-25-chunk-001
+qwen,Tomas Aviles,3,is suspended,doc-37-chunk-004
+qwen,Josef Martinez,1,is replaced,doc-25-chunk-001
+qwen,Josef Martinez,2,creates opportunity for,doc-37-chunk-001
+qwen,Robert Taylor,1,enters,doc-25-chunk-001
+qwen,Robert Taylor,2,passes to,doc-37-chunk-001
+qwen,Major League Soccer,1,Match,doc-37-chunk-000
+qwen,Major League Soccer,2,broadcasts,doc-37-chunk-001
+qwen,Major League Soccer,3,Kei Kamara,doc-37-chunk-003
+qwen,Playoff race,1,Inter Miami,doc-25-chunk-003
+qwen,Facundo Farias,1,Inter Miami,doc-37-chunk-000
+qwen,Sergio Busquets,1,Inter Miami,doc-37-chunk-000
+qwen,Free Kick,1,occurs during,doc-35-chunk-001
+qwen,Miami Herald,1,Michelle Kaufman,doc-25-chunk-003
+qwen,Chicago Fire,1,Substitution,doc-37-chunk-000
+qwen,Chicago Fire,2,Inter Miami,doc-25-chunk-003 doc-37-chunk-000
+qwen,Chicago Fire,3,Xherdan Shaqiri,doc-37-chunk-000 doc-37-chunk-003
+qwen,Chicago Fire,4,Maren Haile-Selassie,doc-37-chunk-000
+qwen,Chicago Fire,5,Soldier Field,doc-37-chunk-000 doc-37-chunk-003
+qwen,Chicago Fire,6,Frank Klopas,doc-37-chunk-000 doc-37-chunk-003
+qwen,Chicago Fire,7,Miguel Navarro,doc-37-chunk-000
+qwen,Chicago Fire,8,Playoff Position,doc-37-chunk-000
+qwen,Charlotte FC,1,leads,doc-37-chunk-002
+qwen,Charlotte FC,2,Inter Miami,doc-25-chunk-003
+qwen,Charlotte FC,3,defeats,doc-37-chunk-001
+qwen,Michelle Kaufman,1,Lionel Messi,doc-37-chunk-003
+qwen,Michelle Kaufman,2,Miami Herald,doc-25-chunk-003
+qwen,Callender,1,Inter Miami,doc-25-chunk-004
+qwen,Callender,2,starts,doc-37-chunk-004
+qwen,Yedlin,1,Inter Miami,doc-25-chunk-004
+qwen,Yedlin,2,starts,doc-37-chunk-004
+qwen,Gregore,1,Inter Miami,doc-25-chunk-004
+qwen,Gregore,2,has returned to training,doc-37-chunk-004
+qwen,Jordi Alba,1,Inter Miami,doc-25-chunk-004
+qwen,Jordi Alba,2,Xherdan Shaqiri,doc-37-chunk-003
+qwen,Jordi Alba,3,is out,doc-37-chunk-004
+qwen,Leonardo Campana,1,Inter Miami,doc-25-chunk-004
+qwen,Leonardo Campana,2,is out,doc-37-chunk-004
+qwen,Gerardo Martino,1,Inter Miami,doc-25-chunk-004
+qwen,Gerardo Martino,2,Lionel Messi,doc-37-chunk-003
+qwen,Gerardo Martino,3,comments on,doc-37-chunk-001
+qwen,Kryvtsov,1,starts,doc-37-chunk-004
+qwen,Allen,1,starts,doc-37-chunk-004
+qwen,Busquets,1,starts,doc-37-chunk-004
+qwen,Cremaschi,1,starts,doc-37-chunk-004
+qwen,Farias,1,starts,doc-37-chunk-004
+qwen,Martinez,1,starts,doc-37-chunk-004
+qwen,Dos Santos,1,is a substitute,doc-37-chunk-004
+qwen,Sailor,1,is a substitute,doc-37-chunk-004
+qwen,Taylor,1,starts,doc-37-chunk-004
+qwen,Arroyo,1,starts,doc-37-chunk-004
+qwen,Ulloa,1,is a substitute,doc-37-chunk-004
+qwen,Sports Interaction,1,provides odds for,doc-33-chunk-001
+qwen,Apple TV+,1,broadcasts,doc-37-chunk-001
+qwen,Apple TV+,2,offers,doc-37-chunk-004
+qwen,takes,1,Johnson,doc-35-chunk-002
+qwen,takes,2,Jean Mota,doc-25-chunk-001
+qwen,misses,1,Cory Burke,doc-35-chunk-002
+qwen,misses,2,FC Cincinnati,doc-25-chunk-001
+qwen,misses,3,Amari'i Bell,doc-35-chunk-002
+qwen,faces,1,Inter Miami,doc-25-chunk-001
+qwen,faces,2,Commanders,doc-42-chunk-003
+qwen,faces,3,Pérez,doc-43-chunk-001
+qwen,faces,4,Stratton,doc-43-chunk-001
+qwen,creates,1,CF Montreal,doc-25-chunk-001
+qwen,creates,2,Bases Loaded,doc-43-chunk-001
+qwen,gets,1,Brandon Vazquez,doc-25-chunk-001
+qwen,gets,2,Saalfrank,doc-43-chunk-001
+qwen,attempts,1,Yuya Kubo,doc-25-chunk-001
+qwen,attempts,2,Fabian Herbers,doc-37-chunk-002
+qwen,Handball,1,Stephen Eustaquio,doc-35-chunk-000
+qwen,Millie Bright,1,plays_for,doc-26-chunk-001
+qwen,Millie Bright,2,Emma Hayes,doc-39-chunk-002
+qwen,St. Louis Cardinals,1,Kentucky,doc-49-chunk-002
+qwen,Commanders,1,faces,doc-42-chunk-003
+qwen,Commanders,2,Jahan Dotson,doc-28-chunk-001
+qwen,Commanders,3,Over/Under,doc-28-chunk-001
+qwen,Caesars,1,Kentucky,doc-49-chunk-000
+qwen,Caesars,2,Odds,doc-49-chunk-000
+qwen,Caesars,3,Casino Games,doc-49-chunk-000
+qwen,Caesars,4,Mobile Apps,doc-49-chunk-000
+qwen,Caesars,5,Rewards Program,doc-49-chunk-001
+qwen,Caesars,6,New Customer Offer,doc-49-chunk-001
+qwen,Caesars,7,Caesars iOS and Android apps,doc-49-chunk-001
+qwen,Bryce Young,1,Colts,doc-28-chunk-000
+qwen,Bryce Young,2,Frank Reich,doc-40-chunk-000
+qwen,Bryce Young,3,Kenny Moore,doc-40-chunk-000
+qwen,Gardner Minshew,1,Indianapolis Colts,doc-41-chunk-004
+qwen,Gardner Minshew,2,Colts,doc-28-chunk-000
+qwen,DK Metcalf,1,Seahawks,doc-28-chunk-000
+qwen,DK Metcalf,2,Courtland Sutton,doc-42-chunk-000
+qwen,DK Metcalf,3,Rashee Rice,doc-42-chunk-000
+qwen,DK Metcalf,4,DaRon Bland,doc-42-chunk-000
+qwen,DK Metcalf,5,Cowboys DST,doc-42-chunk-000
+qwen,Germany,1,Dolphins vs. Chiefs Game,doc-28-chunk-000
+qwen,Germany,2,United States men's national team,doc-32-chunk-000
+qwen,Germany,3,Niclas Fullkrug,doc-32-chunk-000
+qwen,Germany,4,Jamal Musiala,doc-32-chunk-000
+qwen,Week 9,1,Chiefs,doc-28-chunk-001
+qwen,Week 9,2,Las Vegas Raiders,doc-29-chunk-000
+qwen,Week 9,3,NFL Best Bets,doc-28-chunk-000
+qwen,Week 9,4,Reich,doc-40-chunk-001
+qwen,Spread,1,Colts vs. Panthers,doc-28-chunk-000
+qwen,Spread,2,Dolphin,doc-41-chunk-004
+qwen,Jahan Dotson,1,Patriots,doc-28-chunk-001
+qwen,Jahan Dotson,2,Commanders,doc-28-chunk-001
+qwen,Jahan Dotson,3,is a sleeper for,doc-42-chunk-004
+qwen,Terry McLaurin,1,Patriots,doc-28-chunk-001
+qwen,Terry McLaurin,2,plays for,doc-42-chunk-004
+qwen,Jimmy Garoppolo,1,Raiders,doc-28-chunk-001
+qwen,Jimmy Garoppolo,2,Las Vegas Raiders,doc-29-chunk-000
+qwen,Over/Under,1,Saints,doc-28-chunk-001
+qwen,Over/Under,2,Raiders,doc-28-chunk-001
+qwen,Over/Under,3,Colts,doc-28-chunk-001
+qwen,Over/Under,4,Commanders,doc-28-chunk-001
+qwen,Over/Under,5,Basketball Game,doc-49-chunk-002
+qwen,Bettor,1,Bankroll,doc-28-chunk-000
+qwen,Bettor,2,Push,doc-49-chunk-003
+qwen,Jared Goff,1,Detroit Lions,doc-29-chunk-000 doc-41-chunk-004
+qwen,Adam Schefter,1,Carolina Panthers,doc-40-chunk-000
+qwen,Adam Schefter,2,David Tepper,doc-40-chunk-000
+qwen,Adam Schefter,3,Pat McAfee,doc-40-chunk-000
+qwen,plays against,1,Lions,doc-29-chunk-002
+qwen,plays against,2,Raiders,doc-29-chunk-002
+qwen,plays against,3,Inter Miami,doc-37-chunk-004
+qwen,plays against,4,Chicago Fire,doc-37-chunk-004
+qwen,plays against,5,Norway,doc-44-chunk-001
+qwen,Italy,1,France,doc-30-chunk-000
+qwen,Italy,2,All Blacks,doc-30-chunk-000
+qwen,Italy,3,Kieran Crowley,doc-30-chunk-000
+qwen,Italy,4,Namibia,doc-30-chunk-000
+qwen,Italy,5,Uruguay,doc-30-chunk-000
+qwen,Italy,6,Ange Capuozzo,doc-30-chunk-000
+qwen,Italy,7,Simone Ferrari,doc-30-chunk-000
+qwen,Italy,8,Manuel Zuliani,doc-30-chunk-000
+qwen,World Series,1,Arizona Diamondbacks,doc-43-chunk-000
+qwen,World Series,2,Ken Rosenthal,doc-31-chunk-003
+qwen,World Series,3,Fubo,doc-31-chunk-003
+qwen,World Series,4,Fox,doc-31-chunk-003 doc-31-chunk-004
+qwen,World Series,5,Rangers,doc-31-chunk-003 doc-31-chunk-004
+qwen,World Series,6,Diamondbacks,doc-31-chunk-003 doc-31-chunk-004
+qwen,World Series,7,Sportsnet,doc-31-chunk-003
+qwen,World Series,8,Sportsnet NOW,doc-31-chunk-003
+qwen,Max Scherzer,1,Texas Rangers,doc-43-chunk-000
+qwen,Max Scherzer,2,Geraldo Perdomo,doc-31-chunk-001
+qwen,Max Scherzer,3,Corbin Carroll,doc-31-chunk-001
+qwen,Max Scherzer,4,Ketel Marte,doc-31-chunk-001
+qwen,Max Scherzer,5,Tommy Pham,doc-31-chunk-001
+qwen,Max Scherzer,6,Evan Longoria,doc-31-chunk-001
+qwen,Max Scherzer,7,struck out,doc-31-chunk-002
+qwen,Max Scherzer,8,walked,doc-31-chunk-002
+qwen,Game 3,1,World Series,doc-31-chunk-003 doc-43-chunk-000
+qwen,Game 3,2,scheduled for,doc-31-chunk-002
+qwen,Game 3,3,First pitch,doc-31-chunk-003
+qwen,Game 3,4,October 30,doc-31-chunk-003
+qwen,Brandon Pfaadt,1,Arizona Diamondbacks,doc-43-chunk-000
+qwen,Brandon Pfaadt,2,Mitch Garver,doc-31-chunk-001
+qwen,Brandon Pfaadt,3,Evan Carter,doc-31-chunk-001
+qwen,Brandon Pfaadt,4,Adolis Garcia,doc-31-chunk-001
+qwen,Brandon Pfaadt,5,struck out,doc-31-chunk-002
+qwen,Brandon Pfaadt,6,grounded out,doc-31-chunk-002
+qwen,Brandon Pfaadt,7,breezed through,doc-31-chunk-002
+qwen,Rangers,1,Fox,doc-31-chunk-004
+qwen,Rangers,2,World Series,doc-31-chunk-003 doc-31-chunk-004
+qwen,Rangers,3,played against,doc-31-chunk-002
+qwen,Rangers,4,Chase Field,doc-31-chunk-003
+qwen,Rangers,5,Astros,doc-31-chunk-003
+qwen,Rangers,6,Diamondbacks,doc-31-chunk-004
+qwen,Rangers,7,October 27,doc-31-chunk-004
+qwen,Rangers,8,October 28,doc-31-chunk-004
+qwen,Diamondbacks,1,World Series,doc-31-chunk-003 doc-31-chunk-004
+qwen,Diamondbacks,2,Rangers,doc-31-chunk-004
+qwen,Diamondbacks,3,Chase Field,doc-31-chunk-003
+qwen,Diamondbacks,4,Phillies,doc-31-chunk-003 doc-31-chunk-004
+qwen,Diamondbacks,5,TBS,doc-31-chunk-004
+qwen,Diamondbacks,6,October 23,doc-31-chunk-004
+qwen,Diamondbacks,7,October 24,doc-31-chunk-004
+qwen,Diamondbacks,8,November 3,doc-31-chunk-004
+qwen,Arizona,1,Arizona Diamondbacks,doc-43-chunk-000
+qwen,Arizona,2,contains,doc-31-chunk-002
+qwen,Arizona,3,has_allowed,doc-42-chunk-003
+qwen,Arizona,4,has_become,doc-42-chunk-003
+qwen,Arizona,5,has_weak_run_defense,doc-42-chunk-003
+qwen,Arizona,6,has_efficient_tight_end_defense,doc-42-chunk-003
+qwen,Arizona,7,has_increased_pass_rate,doc-42-chunk-003
+qwen,Arizona,8,SportsBetting,doc-49-chunk-003
+qwen,Gregg Berhalter,1,United States men's national team,doc-32-chunk-000
+qwen,Gregg Berhalter,2,U.S. Men's National Team,doc-39-chunk-000
+qwen,Midfield,1,United States men's national team,doc-32-chunk-000
+qwen,Midfield,2,has sloppy start,doc-37-chunk-002
+qwen,Berhalter,1,emphasized,doc-32-chunk-001
+qwen,Berhalter,2,Emma Hayes,doc-39-chunk-001
+qwen,Paraguay,1,Daniel Garnero,doc-33-chunk-000
+qwen,Paraguay,2,Miguel Almiron,doc-33-chunk-000
+qwen,Paraguay,3,Antony Silva,doc-33-chunk-000
+qwen,Paraguay,4,Carlos Coronel,doc-33-chunk-000
+qwen,Paraguay,5,World Cup Qualifying Match,doc-33-chunk-000
+qwen,Paraguay,6,CONMEBOL 2026 World Cup Qualifying,doc-33-chunk-000
+qwen,Paraguay,7,Diego Gomez,doc-33-chunk-000
+qwen,Paraguay,8,Adam Bareiro,doc-33-chunk-000
+qwen,New York Red Bulls,1,defeats,doc-37-chunk-001
+qwen,New York Red Bulls,2,jump above,doc-37-chunk-002
+qwen,is used in,1,Cross,doc-35-chunk-001
+qwen,is used in,2,5-4-1 Formation,doc-33-chunk-001
+qwen,AP Top 25,1,University of Louisville,doc-49-chunk-002
+qwen,Contract Extension,1,Jonathan Smith,doc-34-chunk-000
+qwen,Contract Extension,2,Mel Tucker,doc-34-chunk-000
+qwen,Lowe,1,makes connection with,doc-35-chunk-002
+qwen,Lowe,2,grounds out to,doc-43-chunk-001
+qwen,Deflection,1,occurs during,doc-35-chunk-001 doc-37-chunk-002
+qwen,Kamal Miller,1,receives,doc-35-chunk-002
+qwen,Kamal Miller,2,blocks,doc-37-chunk-002
+qwen,is used by,1,Counter-Attack,doc-35-chunk-001
+qwen,is used by,2,Vertical Pass,doc-37-chunk-001
+qwen,is involved in,1,Shamar Nicholson,doc-35-chunk-001
+qwen,is involved in,2,Cyle Larin,doc-35-chunk-001
+qwen,is involved in,3,Alphonso Davies,doc-35-chunk-001
+qwen,is involved in,4,Ismael Kone,doc-35-chunk-001
+qwen,is involved in,5,Borjan,doc-35-chunk-001
+qwen,is involved in,6,David,doc-35-chunk-001
+qwen,is involved in,7,Gray,doc-35-chunk-001
+qwen,is involved in,8,Tajon Buchanan,doc-35-chunk-001
+qwen,passes to,1,Buchanan,doc-35-chunk-002
+qwen,passes to,2,Robert Taylor,doc-37-chunk-001
+qwen,broadcasts,1,Fubo,doc-35-chunk-002
+qwen,broadcasts,2,OneSoccer,doc-35-chunk-002
+qwen,broadcasts,3,Paramount+,doc-35-chunk-002
+qwen,broadcasts,4,Major League Soccer,doc-37-chunk-001
+qwen,broadcasts,5,Apple TV+,doc-37-chunk-001
+qwen,Champions League,1,André Onana,doc-36-chunk-000
+qwen,Champions League,2,Emma Hayes,doc-39-chunk-000
+qwen,Derby,1,Manchester United,doc-36-chunk-000
+qwen,Derby,2,Everton FC,doc-38-chunk-000
+qwen,Derby,3,Liverpool FC,doc-38-chunk-000
+qwen,Eastern Conference,1,includes,doc-37-chunk-001
+qwen,Cristiano Ronaldo,1,has a goalscoring record,doc-44-chunk-001
+qwen,emphasizes,1,Frank Klopas,doc-37-chunk-001
+qwen,emphasizes,2,Offensive Scheme,doc-42-chunk-003
+qwen,has managed,1,Frank Klopas,doc-37-chunk-004
+qwen,has managed,2,Egil Olsen,doc-44-chunk-001
+qwen,Atlanta,1,Desmond Ridder,doc-41-chunk-004
+qwen,Atlanta,2,Emma Hayes,doc-39-chunk-000
+qwen,Matt Rhule,1,David Tepper,doc-40-chunk-000
+qwen,Adam Thielen,1,plays for,doc-42-chunk-004
+qwen,Adam Thielen,2,Lockett,doc-42-chunk-001
+qwen,Offensive line,1,Carolina Panthers,doc-40-chunk-000
+qwen,Offensive line,2,74 pressures,doc-40-chunk-000
+qwen,Offensive line,3,Joe Burrow,doc-41-chunk-002
+qwen,Postseason,1,Indianapolis Colts,doc-40-chunk-001
+qwen,Postseason,2,Reich,doc-40-chunk-001
+qwen,BetMGM,1,Super Bowl future odds,doc-41-chunk-000
+qwen,BetMGM,2,Kentucky,doc-49-chunk-000
+qwen,BetMGM,3,Same Game Parlays,doc-49-chunk-000
+qwen,BetMGM,4,Mobile Apps,doc-49-chunk-000
+qwen,BetMGM,5,Risk-Free Offer,doc-49-chunk-001
+qwen,BetMGM,6,Rewards Program,doc-49-chunk-001
+qwen,BetMGM,7,BetMGM iOS and Android apps,doc-49-chunk-001
+qwen,Jaguars,1,Super Bowl,doc-41-chunk-000
+qwen,Cincinnati Bengals,1,Jacksonville Jaguars,doc-42-chunk-006
+qwen,Cincinnati Bengals,2,Joe Mixon,doc-42-chunk-006
+qwen,Cincinnati Bengals,3,Steelers,doc-42-chunk-006
+qwen,Cincinnati Bengals,4,Buffalo Bills,doc-41-chunk-001
+qwen,Cincinnati Bengals,5,Joe Burrow,doc-41-chunk-002
+qwen,Cincinnati Bengals,6,Schedule,doc-41-chunk-002
+qwen,Cincinnati Bengals,7,Ja'Marr Chase,doc-42-chunk-006
+qwen,Cincinnati Bengals,8,Kentucky,doc-49-chunk-002
+qwen,Josh Allen,1,Buffalo Bills,doc-41-chunk-004
+qwen,influences,1,PPR,doc-42-chunk-004
+qwen,influences,2,Game Situation,doc-43-chunk-001
+qwen,Texas,1,Texas Rangers,doc-43-chunk-000
+qwen,Texas,2,Alabama,doc-45-chunk-001
+qwen,Texas,3,SEC,doc-45-chunk-001
+qwen,Kane,1,has a higher goals per game rate,doc-44-chunk-001
+qwen,Kane,2,Alex DeBrincat,doc-46-chunk-001
+qwen,Kane,3,Detroit Red Wings,doc-46-chunk-001
+qwen,Kane,4,Dallas Stars,doc-46-chunk-001
+qwen,Ohio State Buckeyes,1,Jim Harbaugh,doc-48-chunk-000
+qwen,Ohio State Buckeyes,2,Big Ten Title Game,doc-45-chunk-000
+qwen,Ohio State Buckeyes,3,Michigan Wolverines,doc-48-chunk-000
+qwen,Ohio State Buckeyes,4,Will Johnson,doc-48-chunk-000
+qwen,Ohio State Buckeyes,5,TreVeyon Henderson,doc-48-chunk-000
+qwen,Ohio State Buckeyes,6,Jayden Fielding,doc-48-chunk-000
+deepseek,Tottenham,1,Chelsea,doc-00-chunk-000 doc-23-chunk-001
+deepseek,Tottenham,2,Dejan Kulusevski,doc-00-chunk-000
+deepseek,Tottenham,3,Ange Postecoglou,doc-00-chunk-000 doc-00-chunk-001
+deepseek,Tottenham,4,Son Heung-min,doc-00-chunk-000
+deepseek,Tottenham,5,Destiny Udogie,doc-00-chunk-000
+deepseek,Tottenham,6,Mickey van de Ven,doc-00-chunk-000
+deepseek,Tottenham,7,James Maddison,doc-00-chunk-000
+deepseek,Tottenham,8,Wolves,doc-00-chunk-001
+deepseek,Chelsea,1,Tottenham,doc-00-chunk-000 doc-23-chunk-001
+deepseek,Chelsea,2,Nicolas Jackson,doc-00-chunk-000 doc-12-chunk-000
+deepseek,Chelsea,3,Mauricio Pochettino,doc-00-chunk-000 doc-00-chunk-001 doc-12-chunk-000 doc-23-chunk-000 doc-23-chunk-001
+deepseek,Chelsea,4,Cole Palmer,doc-00-chunk-000 doc-12-chunk-000
+deepseek,Chelsea,5,Crystal Palace,doc-00-chunk-000
+deepseek,Chelsea,6,Manchester City,doc-00-chunk-001 doc-23-chunk-001
+deepseek,Chelsea,7,Raheem Sterling,doc-12-chunk-000
+deepseek,Chelsea,8,Benoît Badiashile,doc-12-chunk-000
+deepseek,Nicolas Jackson,1,Chelsea,doc-00-chunk-000 doc-12-chunk-000
+deepseek,Nicolas Jackson,2,Raheem Sterling,doc-00-chunk-000 doc-00-chunk-001
+deepseek,Nicolas Jackson,3,Moises Caicedo,doc-00-chunk-000
+deepseek,Nicolas Jackson,4,James,doc-00-chunk-001
+deepseek,Nicolas Jackson,5,Vicario,doc-00-chunk-001
+deepseek,Nicolas Jackson,6,Connor Gallagher,doc-00-chunk-001
+deepseek,Nicolas Jackson,7,Cole Palmer,doc-00-chunk-001
+deepseek,Raheem Sterling,1,Chelsea,doc-12-chunk-000
+deepseek,Raheem Sterling,2,Nicolas Jackson,doc-00-chunk-000 doc-00-chunk-001
+deepseek,Raheem Sterling,3,Cole Palmer,doc-12-chunk-000
+deepseek,Mauricio Pochettino,1,Chelsea,doc-00-chunk-000 doc-00-chunk-001 doc-12-chunk-000 doc-23-chunk-000 doc-23-chunk-001
+deepseek,Mauricio Pochettino,2,Tottenham Hotspur,doc-12-chunk-000
+deepseek,Mauricio Pochettino,3,Reece James,doc-23-chunk-000
+deepseek,Mauricio Pochettino,4,Mikel Arteta,doc-23-chunk-000
+deepseek,Mauricio Pochettino,5,Paris Saint-Germain,doc-23-chunk-000
+deepseek,Mauricio Pochettino,6,James,doc-23-chunk-001
+deepseek,Cole Palmer,1,Chelsea,doc-00-chunk-000 doc-12-chunk-000
+deepseek,Cole Palmer,2,Nicolas Jackson,doc-00-chunk-001
+deepseek,Cole Palmer,3,Raheem Sterling,doc-12-chunk-000
+deepseek,Cole Palmer,4,Vicario,doc-00-chunk-001
+deepseek,Cole Palmer,5,Benoît Badiashile,doc-12-chunk-000
+deepseek,Reece James,1,Chelsea,doc-12-chunk-000 doc-23-chunk-000
+deepseek,Reece James,2,Mauricio Pochettino,doc-23-chunk-000
+deepseek,Reece James,3,Destiny Udogie,doc-00-chunk-000
+deepseek,Reece James,4,Football Association,doc-23-chunk-000
+deepseek,Reece James,5,Stamford Bridge,doc-23-chunk-000
+deepseek,Premier League,1,Liverpool,doc-38-chunk-000
+deepseek,Premier League,2,Everton,doc-38-chunk-000
+deepseek,James,1,Chelsea,doc-23-chunk-001
+deepseek,James,2,Nicolas Jackson,doc-00-chunk-001
+deepseek,James,3,Mauricio Pochettino,doc-23-chunk-001
+deepseek,Manchester City,1,Chelsea,doc-00-chunk-001 doc-23-chunk-001
+deepseek,Manchester City,2,Newcastle United,doc-12-chunk-000
+deepseek,Manchester City,3,Manchester United,doc-36-chunk-000
+deepseek,Manchester City,4,Champions League Final,doc-36-chunk-000
+deepseek,Manchester City,5,Erling Haaland,doc-44-chunk-001
+deepseek,Stamford Bridge,1,Chelsea,doc-12-chunk-000
+deepseek,Stamford Bridge,2,Reece James,doc-23-chunk-000
+deepseek,Christian McCaffrey,1,Seattle Seahawks,doc-03-chunk-000
+deepseek,Christian McCaffrey,2,San Francisco 49ers,doc-03-chunk-001 doc-09-chunk-000 doc-41-chunk-000
+deepseek,Christian McCaffrey,3,Offensive Player of the Year Award,doc-09-chunk-000 doc-09-chunk-001
+deepseek,Christian McCaffrey,4,Brock Purdy,doc-09-chunk-001
+deepseek,Austin Ekeler,1,Denver Broncos,doc-03-chunk-000
+deepseek,Austin Ekeler,2,Los Angeles Chargers,doc-03-chunk-001 doc-28-chunk-001
+deepseek,Austin Ekeler,3,New York Jets,doc-28-chunk-001
+deepseek,Austin Ekeler,4,Chicago Bears,doc-28-chunk-001
+deepseek,Austin Ekeler,5,Justin Herbert,doc-42-chunk-002
+deepseek,Kyren Williams,1,Baltimore Ravens,doc-03-chunk-000
+deepseek,Kyren Williams,2,Los Angeles Rams,doc-03-chunk-001 doc-03-chunk-002
+deepseek,Kyren Williams,3,Rams,doc-42-chunk-005
+deepseek,David Montgomery,1,Chicago Bears,doc-03-chunk-000
+deepseek,David Montgomery,2,Jahmyr Gibbs,doc-03-chunk-000 doc-29-chunk-000
+deepseek,David Montgomery,3,Detroit Lions,doc-03-chunk-001 doc-42-chunk-002
+deepseek,Jahmyr Gibbs,1,David Montgomery,doc-03-chunk-000 doc-29-chunk-000
+deepseek,Jahmyr Gibbs,2,Chicago Bears,doc-03-chunk-000
+deepseek,Jahmyr Gibbs,3,Detroit Lions,doc-03-chunk-001 doc-03-chunk-002 doc-29-chunk-000 doc-29-chunk-001 doc-42-chunk-002
+deepseek,Jahmyr Gibbs,4,Jared Goff,doc-29-chunk-002
+deepseek,Raheem Mostert,1,Tennessee Titans,doc-03-chunk-000
+deepseek,Raheem Mostert,2,De'Von Achane,doc-03-chunk-000
+deepseek,Raheem Mostert,3,Miami Dolphins,doc-03-chunk-001 doc-03-chunk-002 doc-15-chunk-000 doc-15-chunk-002 doc-28-chunk-001
+deepseek,Raheem Mostert,4,Kansas City Chiefs,doc-28-chunk-001
+deepseek,De'Von Achane,1,Raheem Mostert,doc-03-chunk-000
+deepseek,De'Von Achane,2,Tennessee Titans,doc-03-chunk-000
+deepseek,De'Von Achane,3,Miami Dolphins,doc-03-chunk-001 doc-03-chunk-002
+deepseek,Breece Hall,1,Houston Texans,doc-03-chunk-000
+deepseek,Breece Hall,2,New York Jets,doc-03-chunk-001 doc-03-chunk-002 doc-13-chunk-000 doc-42-chunk-002
+deepseek,Breece Hall,3,Miami Dolphins,doc-13-chunk-000
+deepseek,Alvin Kamara,1,Carolina Panthers,doc-03-chunk-000
+deepseek,Alvin Kamara,2,New Orleans Saints,doc-03-chunk-001 doc-03-chunk-002 doc-20-chunk-001 doc-42-chunk-002
+deepseek,Alvin Kamara,3,Dennis Allen,doc-20-chunk-001
+deepseek,Derrick Henry,1,Tyjae Spears,doc-03-chunk-000
+deepseek,Derrick Henry,2,Tennessee Titans,doc-03-chunk-001 doc-03-chunk-002 doc-13-chunk-001 doc-42-chunk-003
+deepseek,Rhamondre Stevenson,1,Ezekiel Elliott,doc-03-chunk-000
+deepseek,Rhamondre Stevenson,2,New England Patriots,doc-03-chunk-001 doc-42-chunk-002
+deepseek,James Conner,1,Week 14,doc-03-chunk-000
+deepseek,James Conner,2,Arizona Cardinals,doc-42-chunk-003
+deepseek,Antonio Gibson,1,Week 14,doc-03-chunk-000
+deepseek,Seattle Seahawks,1,Christian McCaffrey,doc-03-chunk-000
+deepseek,Seattle Seahawks,2,Zach Charbonnet,doc-03-chunk-001 doc-03-chunk-002 doc-42-chunk-000
+deepseek,Seattle Seahawks,3,Kenneth Walker III,doc-03-chunk-001 doc-03-chunk-002
+deepseek,Seattle Seahawks,4,DeeJay Dallas,doc-03-chunk-001
+deepseek,Seattle Seahawks,5,Geno Smith,doc-20-chunk-000 doc-42-chunk-000
+deepseek,Seattle Seahawks,6,NFC West,doc-20-chunk-000
+deepseek,Seattle Seahawks,7,Yardbarker,doc-20-chunk-000
+deepseek,Seattle Seahawks,8,DK Metcalf,doc-42-chunk-000
+deepseek,Denver Broncos,1,Austin Ekeler,doc-03-chunk-000
+deepseek,Denver Broncos,2,Javonte Williams,doc-03-chunk-002 doc-05-chunk-001 doc-42-chunk-001
+deepseek,Denver Broncos,3,Minnesota Vikings,doc-05-chunk-000
+deepseek,Denver Broncos,4,Russell Wilson,doc-05-chunk-000 doc-05-chunk-001 doc-05-chunk-002 doc-28-chunk-001 doc-41-chunk-003 doc-42-chunk-001
+deepseek,Denver Broncos,5,Courtland Sutton,doc-05-chunk-000 doc-05-chunk-001 doc-42-chunk-001
+deepseek,Denver Broncos,6,Samaje Perine,doc-05-chunk-000
+deepseek,Denver Broncos,7,Will Lutz,doc-05-chunk-000 doc-05-chunk-001 doc-05-chunk-002
+deepseek,Denver Broncos,8,Marvin Mims Jr.,doc-05-chunk-000 doc-05-chunk-001
+deepseek,Cleveland Browns,1,Travis Etienne Jr.,doc-03-chunk-000
+deepseek,Cleveland Browns,2,Jerome Ford,doc-03-chunk-001 doc-03-chunk-002
+deepseek,Cleveland Browns,3,Kareem Hunt,doc-03-chunk-001 doc-03-chunk-002
+deepseek,Cleveland Browns,4,Chicago Bears,doc-21-chunk-000
+deepseek,Cleveland Browns,5,Joe Flacco,doc-21-chunk-000
+deepseek,Cleveland Browns,6,Myles Garrett,doc-21-chunk-000
+deepseek,Cleveland Browns,7,David Njoku,doc-21-chunk-000
+deepseek,Cleveland Browns,8,Jaylen Warren,doc-42-chunk-004
+deepseek,Baltimore Ravens,1,Kyren Williams,doc-03-chunk-000
+deepseek,Baltimore Ravens,2,Keaton Mitchell,doc-03-chunk-001 doc-03-chunk-002
+deepseek,Baltimore Ravens,3,Lamar Jackson,doc-03-chunk-001 doc-09-chunk-000 doc-41-chunk-001
+deepseek,Baltimore Ravens,4,Gus Edwards,doc-03-chunk-001 doc-03-chunk-002
+deepseek,Baltimore Ravens,5,San Francisco 49ers,doc-09-chunk-000 doc-09-chunk-001
+deepseek,Baltimore Ravens,6,Detroit Lions,doc-29-chunk-003
+deepseek,Baltimore Ravens,7,Odell Beckham Jr.,doc-41-chunk-001
+deepseek,Chicago Bears,1,Austin Ekeler,doc-28-chunk-001
+deepseek,Chicago Bears,2,David Montgomery,doc-03-chunk-000
+deepseek,Chicago Bears,3,Jahmyr Gibbs,doc-03-chunk-000
+deepseek,Chicago Bears,4,Cleveland Browns,doc-21-chunk-000
+deepseek,Chicago Bears,5,Roschon Johnson,doc-03-chunk-001 doc-03-chunk-002 doc-14-chunk-002 doc-14-chunk-003
+deepseek,Chicago Bears,6,Khalil Herbert,doc-03-chunk-001 doc-14-chunk-003
+deepseek,Chicago Bears,7,D'Onta Foreman,doc-03-chunk-001 doc-03-chunk-002
+deepseek,Chicago Bears,8,Minnesota Vikings,doc-14-chunk-000 doc-14-chunk-001 doc-14-chunk-002 doc-14-chunk-003 doc-21-chunk-000
+deepseek,Tennessee Titans,1,Raheem Mostert,doc-03-chunk-000
+deepseek,Tennessee Titans,2,De'Von Achane,doc-03-chunk-000
+deepseek,Tennessee Titans,3,Tyjae Spears,doc-03-chunk-001 doc-03-chunk-002
+deepseek,Tennessee Titans,4,Derrick Henry,doc-03-chunk-001 doc-03-chunk-002 doc-13-chunk-001 doc-42-chunk-003
+deepseek,Tennessee Titans,5,Chig Okonkwo,doc-13-chunk-000
+deepseek,Tennessee Titans,6,Indianapolis Colts,doc-42-chunk-003
+deepseek,Tennessee Titans,7,Kentucky,doc-49-chunk-002
+deepseek,Houston Texans,1,Breece Hall,doc-03-chunk-000
+deepseek,Houston Texans,2,Denver Broncos,doc-42-chunk-002
+deepseek,Houston Texans,3,Dameon Pierce,doc-03-chunk-002
+deepseek,Houston Texans,4,Devin Singletary,doc-03-chunk-002 doc-42-chunk-001 doc-42-chunk-002
+deepseek,Houston Texans,5,Chig Okonkwo,doc-13-chunk-000
+deepseek,Houston Texans,6,Okonkwo,doc-13-chunk-001
+deepseek,Houston Texans,7,C.J. Stroud,doc-42-chunk-001
+deepseek,Houston Texans,8,Tank Dell,doc-42-chunk-001
+deepseek,Carolina Panthers,1,Alvin Kamara,doc-03-chunk-000
+deepseek,Carolina Panthers,2,Chicago Bears,doc-40-chunk-000
+deepseek,Carolina Panthers,3,Chuba Hubbard,doc-03-chunk-001 doc-03-chunk-002
+deepseek,Carolina Panthers,4,Miles Sanders,doc-03-chunk-001 doc-40-chunk-000
+deepseek,Carolina Panthers,5,Scott Fitterer,doc-20-chunk-001
+deepseek,Carolina Panthers,6,David Tepper,doc-20-chunk-001 doc-40-chunk-000
+deepseek,Carolina Panthers,7,Eric Smithling,doc-20-chunk-001
+deepseek,Carolina Panthers,8,Frank Reich,doc-40-chunk-000 doc-40-chunk-001
+deepseek,Green Bay Packers,1,Saquon Barkley,doc-03-chunk-000
+deepseek,Green Bay Packers,2,Chicago Bears,doc-21-chunk-000
+deepseek,Green Bay Packers,3,Aaron Jones,doc-03-chunk-001 doc-03-chunk-002
+deepseek,Green Bay Packers,4,AJ Dillon,doc-03-chunk-002
+deepseek,Green Bay Packers,5,Rachaad White,doc-13-chunk-000
+deepseek,Green Bay Packers,6,Jayden Reed,doc-13-chunk-001
+deepseek,Green Bay Packers,7,Christian Watson,doc-13-chunk-001 doc-20-chunk-000
+deepseek,Green Bay Packers,8,Tampa Bay Buccaneers,doc-13-chunk-001
+deepseek,Miami Dolphins,1,Raheem Mostert,doc-03-chunk-001 doc-03-chunk-002 doc-15-chunk-000 doc-15-chunk-002 doc-28-chunk-001
+deepseek,Miami Dolphins,2,De'Von Achane,doc-03-chunk-001 doc-03-chunk-002
+deepseek,Miami Dolphins,3,Breece Hall,doc-13-chunk-000
+deepseek,Miami Dolphins,4,Tyjae Spears,doc-03-chunk-000
+deepseek,Miami Dolphins,5,Philadelphia Eagles,doc-15-chunk-000 doc-15-chunk-001 doc-15-chunk-002 doc-15-chunk-003 doc-41-chunk-001
+deepseek,Miami Dolphins,6,Jerome Baker,doc-15-chunk-000
+deepseek,Miami Dolphins,7,Tua Tagovailoa,doc-15-chunk-000 doc-15-chunk-002 doc-15-chunk-003 doc-41-chunk-001
+deepseek,Miami Dolphins,8,Jaylen Waddle,doc-15-chunk-000 doc-15-chunk-002
+deepseek,Detroit Lions,1,David Montgomery,doc-03-chunk-001 doc-42-chunk-002
+deepseek,Detroit Lions,2,Jahmyr Gibbs,doc-03-chunk-001 doc-03-chunk-002 doc-29-chunk-000 doc-29-chunk-001 doc-42-chunk-002
+deepseek,Detroit Lions,3,Baltimore Ravens,doc-29-chunk-003
+deepseek,Detroit Lions,4,Aaron Glenn,doc-20-chunk-000
+deepseek,Detroit Lions,5,NFC North,doc-20-chunk-000
+deepseek,Detroit Lions,6,Yardbarker,doc-20-chunk-000
+deepseek,Detroit Lions,7,Las Vegas Raiders,doc-29-chunk-000 doc-29-chunk-002 doc-29-chunk-003
+deepseek,Detroit Lions,8,Jared Goff,doc-29-chunk-000 doc-29-chunk-001 doc-41-chunk-004 doc-42-chunk-002
+deepseek,Los Angeles Rams,1,Kyren Williams,doc-03-chunk-001 doc-03-chunk-002
+deepseek,Los Angeles Rams,2,Keaton Mitchell,doc-03-chunk-000
+deepseek,Los Angeles Rams,3,Cleveland Browns,doc-42-chunk-004
+deepseek,Los Angeles Rams,4,Matthew Stafford,doc-13-chunk-000 doc-13-chunk-001
+deepseek,Los Angeles Rams,5,Puka Nacua,doc-13-chunk-000 doc-13-chunk-001
+deepseek,Los Angeles Rams,6,Cooper Kupp,doc-20-chunk-000
+deepseek,Los Angeles Rams,7,NFC West,doc-20-chunk-000
+deepseek,Los Angeles Rams,8,Yardbarker,doc-20-chunk-000
+deepseek,Pittsburgh Steelers,1,Ezekiel Elliott,doc-03-chunk-000
+deepseek,Pittsburgh Steelers,2,Jaylen Warren,doc-03-chunk-002
+deepseek,Pittsburgh Steelers,3,Najee Harris,doc-03-chunk-002 doc-42-chunk-003
+deepseek,Pittsburgh Steelers,4,Kenny Pickett,doc-42-chunk-003
+deepseek,Pittsburgh Steelers,5,Arizona Cardinals,doc-42-chunk-003
+deepseek,Arizona Cardinals,1,James Conner,doc-42-chunk-003
+deepseek,Arizona Cardinals,2,Pittsburgh Steelers,doc-42-chunk-003
+deepseek,Arizona Cardinals,3,Deebo Samuel,doc-13-chunk-000
+deepseek,Arizona Cardinals,4,Kyler Murray,doc-20-chunk-000 doc-42-chunk-003
+deepseek,Arizona Cardinals,5,NFC West,doc-20-chunk-000
+deepseek,Arizona Cardinals,6,Yardbarker,doc-20-chunk-000
+deepseek,Washington Commanders,1,Seattle Seahawks,doc-42-chunk-004
+deepseek,Washington Commanders,2,Miami Dolphins,doc-42-chunk-003
+deepseek,Washington Commanders,3,Matthew Stafford,doc-13-chunk-000
+deepseek,Washington Commanders,4,Josh Harris,doc-20-chunk-000
+deepseek,Washington Commanders,5,NFC East,doc-20-chunk-000
+deepseek,Washington Commanders,6,Yardbarker,doc-20-chunk-000
+deepseek,Washington Commanders,7,Jahan Dotson,doc-28-chunk-001
+deepseek,Washington Commanders,8,Curtis Samuel,doc-28-chunk-001
+deepseek,Lamar Jackson,1,Baltimore Ravens,doc-03-chunk-001 doc-09-chunk-000 doc-41-chunk-001
+deepseek,Lamar Jackson,2,Todd Monken,doc-09-chunk-000
+deepseek,Lamar Jackson,3,MVP Award,doc-09-chunk-000
+deepseek,Lamar Jackson,4,Louisville Cardinals,doc-49-chunk-001 doc-49-chunk-002
+deepseek,Roschon Johnson,1,Chicago Bears,doc-03-chunk-001 doc-03-chunk-002 doc-14-chunk-002 doc-14-chunk-003
+deepseek,Roschon Johnson,2,Justin Fields,doc-14-chunk-002
+deepseek,Khalil Herbert,1,Chicago Bears,doc-03-chunk-001 doc-14-chunk-003
+deepseek,Zach Charbonnet,1,Seattle Seahawks,doc-03-chunk-001 doc-03-chunk-002 doc-42-chunk-000
+deepseek,Jerome Ford,1,Cleveland Browns,doc-03-chunk-001 doc-03-chunk-002
+deepseek,Jerome Ford,2,Browns,doc-42-chunk-005
+deepseek,Chuba Hubbard,1,Carolina Panthers,doc-03-chunk-001 doc-03-chunk-002
+deepseek,Chuba Hubbard,2,Thomas Brown,doc-42-chunk-004
+deepseek,Miles Sanders,1,Carolina Panthers,doc-03-chunk-001 doc-40-chunk-000
+deepseek,D'Andre Swift,1,Philadelphia Eagles,doc-03-chunk-001 doc-03-chunk-002 doc-15-chunk-000 doc-15-chunk-002
+deepseek,D'Andre Swift,2,Eagles,doc-42-chunk-006
+deepseek,D'Andre Swift,3,Niners,doc-42-chunk-006
+deepseek,Kenneth Gainwell,1,Philadelphia Eagles,doc-03-chunk-001 doc-15-chunk-000
+deepseek,Boston Scott,1,Philadelphia Eagles,doc-03-chunk-001 doc-15-chunk-002
+deepseek,Jonathan Taylor,1,Indianapolis Colts,doc-03-chunk-001
+deepseek,Jonathan Taylor,2,Colts,doc-28-chunk-000
+deepseek,Zack Moss,1,Indianapolis Colts,doc-03-chunk-001 doc-03-chunk-002 doc-42-chunk-003
+deepseek,Zack Moss,2,Colts,doc-28-chunk-000
+deepseek,Kenneth Walker III,1,Seattle Seahawks,doc-03-chunk-001 doc-03-chunk-002
+deepseek,Kenneth Walker III,2,Seahawks,doc-28-chunk-000
+deepseek,Travis Etienne,1,Jacksonville Jaguars,doc-03-chunk-001
+deepseek,Travis Etienne,2,Jacksonville,doc-42-chunk-006
+deepseek,Tony Pollard,1,Dallas Cowboys,doc-03-chunk-001 doc-03-chunk-002 doc-42-chunk-000
+deepseek,Bijan Robinson,1,Atlanta Falcons,doc-03-chunk-001 doc-03-chunk-002 doc-13-chunk-001 doc-42-chunk-002
+deepseek,Josh Jacobs,1,Las Vegas Raiders,doc-03-chunk-002 doc-29-chunk-000 doc-29-chunk-001
+deepseek,Rachaad White,1,Green Bay Packers,doc-13-chunk-000
+deepseek,Rachaad White,2,Tampa Bay Buccaneers,doc-03-chunk-002 doc-13-chunk-000 doc-13-chunk-001
+deepseek,Rachaad White,3,Baker Mayfield,doc-19-chunk-000
+deepseek,Joe Mixon,1,Cincinnati Bengals,doc-03-chunk-002
+deepseek,Joe Mixon,2,Bengals,doc-42-chunk-006
+deepseek,Javonte Williams,1,Denver Broncos,doc-03-chunk-002 doc-05-chunk-001 doc-42-chunk-001
+deepseek,Jaylen Warren,1,Cleveland Browns,doc-42-chunk-004
+deepseek,Jaylen Warren,2,Pittsburgh Steelers,doc-03-chunk-002
+deepseek,Jaylen Warren,3,Steelers,doc-42-chunk-005
+deepseek,Alexander Mattison,1,Denver Broncos,doc-05-chunk-001
+deepseek,Alexander Mattison,2,Minnesota Vikings,doc-03-chunk-002 doc-05-chunk-001 doc-05-chunk-002 doc-14-chunk-002 doc-20-chunk-000 doc-20-chunk-001
+deepseek,Alexander Mattison,3,Ty Chandler,doc-20-chunk-001
+deepseek,Alexander Mattison,4,Mike Santa Barbara,doc-20-chunk-001
+deepseek,Najee Harris,1,Pittsburgh Steelers,doc-03-chunk-002 doc-42-chunk-003
+deepseek,Dameon Pierce,1,Houston Texans,doc-03-chunk-002
+deepseek,Dameon Pierce,2,Devin Singletary,doc-42-chunk-002
+deepseek,Tyler Allgeier,1,Atlanta Falcons,doc-03-chunk-002 doc-42-chunk-002
+deepseek,Devin Singletary,1,Houston Texans,doc-03-chunk-002 doc-42-chunk-001 doc-42-chunk-002
+deepseek,Devin Singletary,2,Dameon Pierce,doc-42-chunk-002
+deepseek,Buffalo Bills,1,Miami Dolphins,doc-15-chunk-002
+deepseek,Buffalo Bills,2,James Cook,doc-03-chunk-001 doc-03-chunk-002
+deepseek,Buffalo Bills,3,New England Patriots,doc-15-chunk-002
+deepseek,Buffalo Bills,4,Matt Milano,doc-41-chunk-001
+deepseek,Buffalo Bills,5,Tre'Davious White,doc-41-chunk-001
+deepseek,Buffalo Bills,6,Sean McDermott,doc-41-chunk-003 doc-41-chunk-004
+deepseek,Buffalo Bills,7,Josh Allen,doc-41-chunk-003 doc-41-chunk-004
+deepseek,New England Patriots,1,Ezekiel Elliott,doc-03-chunk-001 doc-03-chunk-002
+deepseek,New England Patriots,2,Rhamondre Stevenson,doc-03-chunk-001 doc-42-chunk-002
+deepseek,New England Patriots,3,Miami Dolphins,doc-15-chunk-000
+deepseek,New England Patriots,4,Washington Commanders,doc-28-chunk-001
+deepseek,New England Patriots,5,Buffalo Bills,doc-15-chunk-002
+deepseek,New England Patriots,6,Rashee Rice,doc-13-chunk-000
+deepseek,New England Patriots,7,Jahan Dotson,doc-28-chunk-001
+deepseek,New England Patriots,8,Justin Herbert,doc-42-chunk-002
+deepseek,Philadelphia Eagles,1,Miami Dolphins,doc-15-chunk-000 doc-15-chunk-001 doc-15-chunk-002 doc-15-chunk-003 doc-41-chunk-001
+deepseek,Philadelphia Eagles,2,D'Andre Swift,doc-03-chunk-001 doc-03-chunk-002 doc-15-chunk-000 doc-15-chunk-002
+deepseek,Philadelphia Eagles,3,Kenneth Gainwell,doc-03-chunk-001 doc-15-chunk-000
+deepseek,Philadelphia Eagles,4,Boston Scott,doc-03-chunk-001 doc-15-chunk-002
+deepseek,Philadelphia Eagles,5,Matt Patricia,doc-09-chunk-000
+deepseek,Philadelphia Eagles,6,Jalen Hurts,doc-09-chunk-000 doc-15-chunk-000 doc-15-chunk-002 doc-41-chunk-000
+deepseek,Philadelphia Eagles,7,A.J. Brown,doc-15-chunk-000 doc-41-chunk-000
+deepseek,Philadelphia Eagles,8,DeVonta Smith,doc-15-chunk-000 doc-15-chunk-002 doc-41-chunk-000
+deepseek,Indianapolis Colts,1,Tennessee Titans,doc-42-chunk-003
+deepseek,Indianapolis Colts,2,Jonathan Taylor,doc-03-chunk-001
+deepseek,Indianapolis Colts,3,Zack Moss,doc-03-chunk-001 doc-03-chunk-002 doc-42-chunk-003
+deepseek,Indianapolis Colts,4,Frank Reich,doc-40-chunk-000 doc-40-chunk-001
+deepseek,Indianapolis Colts,5,Anthony Richardson,doc-41-chunk-004
+deepseek,Indianapolis Colts,6,Gardner Minshew,doc-41-chunk-004
+deepseek,Indianapolis Colts,7,Kentucky,doc-49-chunk-002
+deepseek,San Francisco 49ers,1,Christian McCaffrey,doc-03-chunk-001 doc-09-chunk-000 doc-41-chunk-000
+deepseek,San Francisco 49ers,2,Baltimore Ravens,doc-09-chunk-000 doc-09-chunk-001
+deepseek,San Francisco 49ers,3,Brock Purdy,doc-09-chunk-000 doc-41-chunk-000
+deepseek,San Francisco 49ers,4,Deebo Samuel,doc-13-chunk-000 doc-13-chunk-001 doc-41-chunk-000
+deepseek,San Francisco 49ers,5,Kyle Shanahan,doc-20-chunk-000 doc-41-chunk-000
+deepseek,San Francisco 49ers,6,NFC West,doc-20-chunk-000
+deepseek,San Francisco 49ers,7,Yardbarker,doc-20-chunk-000
+deepseek,San Francisco 49ers,8,Cleveland,doc-41-chunk-000
+deepseek,Los Angeles Chargers,1,Austin Ekeler,doc-03-chunk-001 doc-28-chunk-001
+deepseek,Los Angeles Chargers,2,Justin Herbert,doc-28-chunk-001
+deepseek,Los Angeles Chargers,3,New York Jets,doc-28-chunk-001
+deepseek,Jacksonville Jaguars,1,Travis Etienne,doc-03-chunk-001
+deepseek,Jacksonville Jaguars,2,Trevor Lawrence,doc-41-chunk-001
+deepseek,Jacksonville Jaguars,3,Doug Pederson,doc-41-chunk-001 doc-41-chunk-002
+deepseek,New York Jets,1,Austin Ekeler,doc-28-chunk-001
+deepseek,New York Jets,2,Breece Hall,doc-03-chunk-001 doc-03-chunk-002 doc-13-chunk-000 doc-42-chunk-002
+deepseek,New York Jets,3,Miami Dolphins,doc-42-chunk-004
+deepseek,New York Jets,4,Dalvin Cook,doc-03-chunk-002
+deepseek,New York Jets,5,Philadelphia Eagles,doc-41-chunk-002
+deepseek,New York Jets,6,Los Angeles Chargers,doc-28-chunk-001
+deepseek,New York Jets,7,Tyler Conklin,doc-13-chunk-001 doc-42-chunk-002
+deepseek,New York Jets,8,Garrett Wilson,doc-42-chunk-002
+deepseek,New Orleans Saints,1,Alvin Kamara,doc-03-chunk-001 doc-03-chunk-002 doc-20-chunk-001 doc-42-chunk-002
+deepseek,New Orleans Saints,2,Detroit Lions,doc-42-chunk-002
+deepseek,New Orleans Saints,3,New York Giants,doc-13-chunk-001
+deepseek,New Orleans Saints,4,Derek Carr,doc-13-chunk-001 doc-42-chunk-002
+deepseek,New Orleans Saints,5,Desmond Ridder,doc-20-chunk-001
+deepseek,New Orleans Saints,6,Dennis Allen,doc-20-chunk-001
+deepseek,New Orleans Saints,7,Eric Smithling,doc-20-chunk-001
+deepseek,New Orleans Saints,8,Sean Payton,doc-41-chunk-003
+deepseek,New York Giants,1,Saquon Barkley,doc-03-chunk-001 doc-03-chunk-002
+deepseek,New York Giants,2,Washington Commanders,doc-42-chunk-004
+deepseek,New York Giants,3,New Orleans Saints,doc-13-chunk-001
+deepseek,New York Giants,4,Tommy DeVito,doc-09-chunk-000
+deepseek,New York Giants,5,Daniel Jones,doc-20-chunk-000 doc-28-chunk-001
+deepseek,New York Giants,6,NFC East,doc-20-chunk-000
+deepseek,New York Giants,7,Yardbarker,doc-20-chunk-000
+deepseek,New York Giants,8,Las Vegas Raiders,doc-28-chunk-001 doc-29-chunk-000
+deepseek,Dallas Cowboys,1,Seattle Seahawks,doc-42-chunk-000
+deepseek,Dallas Cowboys,2,Washington Commanders,doc-42-chunk-004
+deepseek,Dallas Cowboys,3,Tony Pollard,doc-03-chunk-001 doc-03-chunk-002 doc-42-chunk-000
+deepseek,Dallas Cowboys,4,San Francisco 49ers,doc-41-chunk-001
+deepseek,Dallas Cowboys,5,Trevon Diggs,doc-20-chunk-000
+deepseek,Dallas Cowboys,6,DaRon Bland,doc-20-chunk-000 doc-42-chunk-000
+deepseek,Dallas Cowboys,7,NFC East,doc-20-chunk-000
+deepseek,Dallas Cowboys,8,Yardbarker,doc-20-chunk-000
+deepseek,Atlanta Falcons,1,Bijan Robinson,doc-03-chunk-001 doc-03-chunk-002 doc-13-chunk-001 doc-42-chunk-002
+deepseek,Atlanta Falcons,2,Tyler Allgeier,doc-03-chunk-002 doc-42-chunk-002
+deepseek,Atlanta Falcons,3,New Orleans Saints,doc-42-chunk-002
+deepseek,Atlanta Falcons,4,Desmond Ridder,doc-20-chunk-000 doc-20-chunk-001
+deepseek,Atlanta Falcons,5,NFC South,doc-20-chunk-000
+deepseek,Atlanta Falcons,6,Yardbarker,doc-20-chunk-000
+deepseek,Atlanta Falcons,7,Eric Smithling,doc-20-chunk-001
+deepseek,Atlanta Falcons,8,Drake London,doc-42-chunk-002
+deepseek,Las Vegas Raiders,1,Detroit Lions,doc-29-chunk-000 doc-29-chunk-002 doc-29-chunk-003
+deepseek,Las Vegas Raiders,2,Josh Jacobs,doc-03-chunk-002 doc-29-chunk-000 doc-29-chunk-001
+deepseek,Las Vegas Raiders,3,New York Giants,doc-28-chunk-001 doc-29-chunk-000
+deepseek,Las Vegas Raiders,4,Aidan O'Connell,doc-09-chunk-000 doc-28-chunk-001 doc-29-chunk-003
+deepseek,Las Vegas Raiders,5,Jimmy Garoppolo,doc-28-chunk-001 doc-29-chunk-000 doc-29-chunk-001 doc-29-chunk-003
+deepseek,Las Vegas Raiders,6,Davante Adams,doc-29-chunk-000 doc-29-chunk-001
+deepseek,Las Vegas Raiders,7,Jakobi Meyers,doc-29-chunk-000
+deepseek,Las Vegas Raiders,8,Marcus Peters,doc-29-chunk-001
+deepseek,Tampa Bay Buccaneers,1,Green Bay Packers,doc-13-chunk-001
+deepseek,Tampa Bay Buccaneers,2,Rachaad White,doc-03-chunk-002 doc-13-chunk-000 doc-13-chunk-001
+deepseek,Tampa Bay Buccaneers,3,Baker Mayfield,doc-19-chunk-000 doc-19-chunk-001
+deepseek,Tampa Bay Buccaneers,4,NFC South,doc-19-chunk-000
+deepseek,Tampa Bay Buccaneers,5,Todd Bowles,doc-20-chunk-001
+deepseek,Tampa Bay Buccaneers,6,Eric Smithling,doc-20-chunk-001
+deepseek,Tampa Bay Buccaneers,7,Lavonte David,doc-42-chunk-004
+deepseek,Tampa Bay Buccaneers,8,Devin White,doc-42-chunk-004
+deepseek,Cincinnati Bengals,1,Joe Mixon,doc-03-chunk-002
+deepseek,Cincinnati Bengals,2,Chase Brown,doc-03-chunk-002
+deepseek,Cincinnati Bengals,3,Joe Burrow,doc-41-chunk-002 doc-49-chunk-002
+deepseek,Cincinnati Bengals,4,Marvin Lewis,doc-49-chunk-002
+deepseek,Cincinnati Bengals,5,Ja'Marr Chase,doc-49-chunk-002
+deepseek,Cincinnati Bengals,6,Kentucky,doc-49-chunk-002
+deepseek,Minnesota Vikings,1,Denver Broncos,doc-05-chunk-000
+deepseek,Minnesota Vikings,2,Chicago Bears,doc-14-chunk-000 doc-14-chunk-001 doc-14-chunk-002 doc-14-chunk-003 doc-21-chunk-000
+deepseek,Minnesota Vikings,3,Alexander Mattison,doc-03-chunk-002 doc-05-chunk-001 doc-05-chunk-002 doc-14-chunk-002 doc-20-chunk-000 doc-20-chunk-001
+deepseek,Minnesota Vikings,4,Joshua Dobbs,doc-05-chunk-000 doc-05-chunk-001 doc-05-chunk-002 doc-14-chunk-000 doc-14-chunk-002 doc-14-chunk-003
+deepseek,Minnesota Vikings,5,Ty Chandler,doc-05-chunk-000 doc-05-chunk-002 doc-20-chunk-001
+deepseek,Minnesota Vikings,6,Greg Joseph,doc-05-chunk-000 doc-05-chunk-001 doc-05-chunk-002 doc-14-chunk-002
+deepseek,Minnesota Vikings,7,Mekhi Blackmon,doc-05-chunk-000
+deepseek,Minnesota Vikings,8,Kevin O'Connell,doc-05-chunk-000 doc-14-chunk-000 doc-14-chunk-001
+deepseek,Kansas City Chiefs,1,Raheem Mostert,doc-28-chunk-001
+deepseek,Kansas City Chiefs,2,Denver Broncos,doc-28-chunk-001 doc-41-chunk-003
+deepseek,Kansas City Chiefs,3,Miami Dolphins,doc-28-chunk-001
+deepseek,Kansas City Chiefs,4,Clyde Edwards-Helaire,doc-03-chunk-002
+deepseek,Kansas City Chiefs,5,Jerick McKinnon,doc-03-chunk-002
+deepseek,Kansas City Chiefs,6,Rashee Rice,doc-13-chunk-000 doc-13-chunk-001 doc-28-chunk-001
+deepseek,Kansas City Chiefs,7,Travis Kelce,doc-13-chunk-000 doc-41-chunk-000
+deepseek,Kansas City Chiefs,8,Tyreek Hill,doc-28-chunk-001
+deepseek,Shohei Ohtani,1,MLB Winter Meetings,doc-04-chunk-000
+deepseek,Shohei Ohtani,2,Jon Morosi,doc-04-chunk-000
+deepseek,Shohei Ohtani,3,Los Angeles Dodgers,doc-04-chunk-002 doc-04-chunk-004
+deepseek,Shohei Ohtani,4,Chicago Cubs,doc-04-chunk-002 doc-04-chunk-004
+deepseek,Shohei Ohtani,5,Toronto Blue Jays,doc-04-chunk-002 doc-04-chunk-003 doc-04-chunk-004
+deepseek,Shohei Ohtani,6,Atlanta Braves,doc-04-chunk-002 doc-04-chunk-003
+deepseek,Shohei Ohtani,7,San Francisco Giants,doc-04-chunk-003 doc-04-chunk-004
+deepseek,Shohei Ohtani,8,Los Angeles Angels,doc-04-chunk-004 doc-27-chunk-000
+deepseek,Arizona Diamondbacks,1,Eduardo Rodriguez,doc-04-chunk-000
+deepseek,Arizona Diamondbacks,2,Texas Rangers,doc-31-chunk-000 doc-31-chunk-002 doc-31-chunk-004 doc-43-chunk-000
+deepseek,Arizona Diamondbacks,3,Geraldo Perdomo,doc-31-chunk-000
+deepseek,Arizona Diamondbacks,4,Emmanuel Rivera,doc-31-chunk-000
+deepseek,Arizona Diamondbacks,5,Luis Frias,doc-31-chunk-000
+deepseek,Arizona Diamondbacks,6,Andrew Saalfrank,doc-31-chunk-000
+deepseek,Arizona Diamondbacks,7,Ketel Marte,doc-31-chunk-000 doc-31-chunk-002
+deepseek,Arizona Diamondbacks,8,Christian Walker,doc-31-chunk-000 doc-31-chunk-002
+deepseek,San Diego Padres,1,Juan Soto,doc-04-chunk-000 doc-04-chunk-003 doc-04-chunk-004
+deepseek,San Diego Padres,2,New York Yankees,doc-04-chunk-000
+deepseek,San Diego Padres,3,Trent Grisham,doc-04-chunk-000 doc-04-chunk-003 doc-04-chunk-004
+deepseek,San Diego Padres,4,Bob Melvin,doc-27-chunk-001
+deepseek,San Diego Padres,5,Mike Shildt,doc-27-chunk-001
+deepseek,San Diego Padres,6,A. J. Preller,doc-27-chunk-001
+deepseek,San Diego Padres,7,Ryan Flaherty,doc-27-chunk-001
+deepseek,Ken Rosenthal,1,Craig Kimbrel,doc-04-chunk-000
+deepseek,Ken Rosenthal,2,Orioles,doc-04-chunk-001
+deepseek,Ken Rosenthal,3,Kirby Yates,doc-04-chunk-001
+deepseek,Ken Rosenthal,4,2023 World Series,doc-31-chunk-003
+deepseek,New York Mets,1,Shohei Ohtani,doc-04-chunk-004
+deepseek,New York Mets,2,Yoshinobu Yamamoto,doc-04-chunk-000
+deepseek,New York Mets,3,Buck Showalter,doc-27-chunk-000 doc-27-chunk-001
+deepseek,New York Mets,4,David Stearns,doc-27-chunk-000 doc-27-chunk-001
+deepseek,Rangers,1,Kirby Yates,doc-04-chunk-001
+deepseek,Rangers,2,Diamondbacks,doc-43-chunk-001 doc-43-chunk-002
+deepseek,Rangers,3,Pérez,doc-43-chunk-001
+deepseek,Rangers,4,Lowe,doc-43-chunk-001
+deepseek,Rangers,5,Chris Stratton,doc-43-chunk-001 doc-43-chunk-002
+deepseek,Rangers,6,Heim,doc-43-chunk-002
+deepseek,Texas Rangers,1,Shohei Ohtani,doc-04-chunk-004
+deepseek,Texas Rangers,2,Arizona Diamondbacks,doc-31-chunk-000 doc-31-chunk-002 doc-31-chunk-004 doc-43-chunk-000
+deepseek,Texas Rangers,3,Kirby Yates,doc-04-chunk-002
+deepseek,Texas Rangers,4,Marcus Semien,doc-31-chunk-000 doc-31-chunk-002
+deepseek,Texas Rangers,5,Corey Seager,doc-31-chunk-000 doc-31-chunk-002
+deepseek,Texas Rangers,6,Max Scherzer,doc-31-chunk-000 doc-31-chunk-002 doc-43-chunk-000
+deepseek,Texas Rangers,7,Jon Gray,doc-31-chunk-000
+deepseek,Texas Rangers,8,José Leclerc,doc-31-chunk-000
+deepseek,Cincinnati Reds,1,Tyler Glasnow,doc-04-chunk-002
+deepseek,Cincinnati Reds,2,Kentucky,doc-49-chunk-002
+deepseek,Bob Nightengale,1,USA Today Sports,doc-27-chunk-001
+deepseek,San Francisco Giants,1,Shohei Ohtani,doc-04-chunk-003 doc-04-chunk-004
+deepseek,San Francisco Giants,2,Yoshinobu Yamamoto,doc-04-chunk-003
+deepseek,San Francisco Giants,3,Bob Melvin,doc-27-chunk-001
+deepseek,Los Angeles Angels,1,Shohei Ohtani,doc-04-chunk-004 doc-27-chunk-000
+deepseek,Los Angeles Angels,2,Phil Nevin,doc-27-chunk-000
+deepseek,Los Angeles Angels,3,Mike Trout,doc-27-chunk-000
+deepseek,Los Angeles Angels,4,Ray Montgomery,doc-27-chunk-000
+deepseek,Los Angeles Angels,5,Walt Weiss,doc-27-chunk-000
+deepseek,Los Angeles Angels,6,Ron Washington,doc-27-chunk-000
+deepseek,Los Angeles Angels,7,Clayton McCullough,doc-27-chunk-000
+deepseek,Los Angeles Angels,8,Joe Maddon,doc-27-chunk-000
+deepseek,Milwaukee Brewers,1,Corbin Burnes,doc-04-chunk-004
+deepseek,Milwaukee Brewers,2,Wade Miley,doc-04-chunk-002
+deepseek,Milwaukee Brewers,3,David Stearns,doc-27-chunk-001
+deepseek,Milwaukee Brewers,4,Craig Counsell,doc-27-chunk-001
+deepseek,Cleveland Guardians,1,Emmanuel Clase,doc-04-chunk-004
+deepseek,Cleveland Guardians,2,Shane Bieber,doc-04-chunk-004
+deepseek,Cleveland Guardians,3,Terry Francona,doc-27-chunk-000
+deepseek,Cleveland Guardians,4,Craig Albernaz,doc-27-chunk-000
+deepseek,Cleveland Guardians,5,Carlos Mendoza,doc-27-chunk-000
+deepseek,Russell Wilson,1,Denver Broncos,doc-05-chunk-000 doc-05-chunk-001 doc-05-chunk-002 doc-28-chunk-001 doc-41-chunk-003 doc-42-chunk-001
+deepseek,Russell Wilson,2,Houston Texans,doc-42-chunk-001
+deepseek,Russell Wilson,3,Courtland Sutton,doc-05-chunk-000 doc-05-chunk-001 doc-05-chunk-002
+deepseek,Russell Wilson,4,Samaje Perine,doc-05-chunk-000
+deepseek,Russell Wilson,5,D.J. Wonnum,doc-05-chunk-001
+deepseek,Russell Wilson,6,Jerry Jeudy,doc-05-chunk-001
+deepseek,Russell Wilson,7,Sean Payton,doc-41-chunk-003
+deepseek,Courtland Sutton,1,Denver Broncos,doc-05-chunk-000 doc-05-chunk-001 doc-42-chunk-001
+deepseek,Courtland Sutton,2,Russell Wilson,doc-05-chunk-000 doc-05-chunk-001 doc-05-chunk-002
+deepseek,Courtland Sutton,3,Mekhi Blackmon,doc-05-chunk-000
+deepseek,Joshua Dobbs,1,Minnesota Vikings,doc-05-chunk-000 doc-05-chunk-001 doc-05-chunk-002 doc-14-chunk-000 doc-14-chunk-002 doc-14-chunk-003
+deepseek,Joshua Dobbs,2,Ja'Quan McMillan,doc-05-chunk-001
+deepseek,Joshua Dobbs,3,Josey Jewell,doc-05-chunk-001
+deepseek,Joshua Dobbs,4,Jordan Addison,doc-05-chunk-001 doc-14-chunk-002
+deepseek,Joshua Dobbs,5,TJ Hockenson,doc-05-chunk-001 doc-05-chunk-002
+deepseek,Joshua Dobbs,6,Garrett Bradbury,doc-05-chunk-001
+deepseek,Joshua Dobbs,7,Josh Oliver,doc-05-chunk-002
+deepseek,Joshua Dobbs,8,Jaylon Johnson,doc-14-chunk-002
+deepseek,Ty Chandler,1,Alexander Mattison,doc-20-chunk-001
+deepseek,Ty Chandler,2,Minnesota Vikings,doc-05-chunk-000 doc-05-chunk-002 doc-20-chunk-001
+deepseek,Ty Chandler,3,Kevin O'Connell,doc-05-chunk-000
+deepseek,Greg Joseph,1,Minnesota Vikings,doc-05-chunk-000 doc-05-chunk-001 doc-05-chunk-002 doc-14-chunk-002
+deepseek,Kevin O'Connell,1,Minnesota Vikings,doc-05-chunk-000 doc-14-chunk-000 doc-14-chunk-001
+deepseek,Kevin O'Connell,2,Ty Chandler,doc-05-chunk-000
+deepseek,The Sporting News,1,NFL,doc-05-chunk-000
+deepseek,The Sporting News,2,Notre Dame Fighting Irish,doc-11-chunk-000
+deepseek,The Sporting News,3,USC Trojans,doc-11-chunk-000
+deepseek,The Sporting News,4,Monday Night Football,doc-14-chunk-000
+deepseek,The Sporting News,5,World Series 2023,doc-31-chunk-000
+deepseek,The Sporting News,6,Adolis Garcia,doc-31-chunk-001
+deepseek,The Sporting News,7,Chicago Fire,doc-37-chunk-000
+deepseek,The Sporting News,8,Inter Miami,doc-37-chunk-000
+deepseek,NFL,1,Detroit Lions,doc-29-chunk-003
+deepseek,NFL,2,The Sporting News,doc-05-chunk-000
+deepseek,NFL,3,CHIvsMIN,doc-14-chunk-001 doc-14-chunk-002
+deepseek,NFL,4,Baker Mayfield,doc-19-chunk-000 doc-19-chunk-001
+deepseek,Jerry Jeudy,1,Denver Broncos,doc-05-chunk-001 doc-42-chunk-001
+deepseek,Jerry Jeudy,2,Russell Wilson,doc-05-chunk-001
+deepseek,Jordan Addison,1,Minnesota Vikings,doc-05-chunk-001 doc-14-chunk-002
+deepseek,Jordan Addison,2,Joshua Dobbs,doc-05-chunk-001 doc-14-chunk-002
+deepseek,Jordan Addison,3,Jaquan Brisker,doc-14-chunk-002
+deepseek,Brandon Powell,1,Minnesota Vikings,doc-05-chunk-001 doc-05-chunk-002 doc-14-chunk-002
+deepseek,Brandon Powell,2,Joshua Dobbs,doc-14-chunk-002
+deepseek,D.J. Wonnum,1,Minnesota Vikings,doc-05-chunk-001 doc-14-chunk-002
+deepseek,D.J. Wonnum,2,Russell Wilson,doc-05-chunk-001
+deepseek,Sean Payton,1,Denver Broncos,doc-05-chunk-001 doc-41-chunk-003
+deepseek,Sean Payton,2,New Orleans Saints,doc-41-chunk-003
+deepseek,Sean Payton,3,Russell Wilson,doc-41-chunk-003
+deepseek,Sean Payton,4,Drew Brees,doc-41-chunk-003
+deepseek,Justin Jefferson,1,Minnesota Vikings,doc-05-chunk-002 doc-14-chunk-003 doc-41-chunk-004
+deepseek,Justin Jefferson,2,Peyton Manning,doc-05-chunk-002
+deepseek,Justin Jefferson,3,Adam Schefter,doc-14-chunk-003
+deepseek,Mike Tirico,1,NBC,doc-05-chunk-002 doc-15-chunk-003
+deepseek,Mike Tirico,2,Al Michaels,doc-15-chunk-003
+deepseek,Cris Collinsworth,1,NBC,doc-05-chunk-002 doc-15-chunk-003
+deepseek,Melissa Stark,1,NBC,doc-05-chunk-002 doc-15-chunk-003
+deepseek,Melissa Stark,2,Michele Tafoya,doc-15-chunk-003
+deepseek,NBC,1,Denver Broncos,doc-05-chunk-002
+deepseek,NBC,2,Miami Dolphins,doc-15-chunk-003
+deepseek,NBC,3,Philadelphia Eagles,doc-15-chunk-003
+deepseek,NBC,4,Minnesota Vikings,doc-05-chunk-002
+deepseek,NBC,5,Mike Tirico,doc-05-chunk-002 doc-15-chunk-003
+deepseek,NBC,6,Cris Collinsworth,doc-05-chunk-002 doc-15-chunk-003
+deepseek,NBC,7,Melissa Stark,doc-05-chunk-002 doc-15-chunk-003
+deepseek,NBC,8,Fubo,doc-05-chunk-002
+deepseek,Fubo,1,Miami Dolphins,doc-15-chunk-003
+deepseek,Fubo,2,Philadelphia Eagles,doc-15-chunk-003
+deepseek,Fubo,3,Las Vegas Raiders,doc-29-chunk-003
+deepseek,Fubo,4,NBC,doc-05-chunk-002
+deepseek,Fubo,5,USC,doc-11-chunk-005
+deepseek,Fubo,6,Notre Dame,doc-11-chunk-005
+deepseek,Fubo,7,2023 World Series,doc-31-chunk-003
+deepseek,Fubo,8,Argentina National Football Team,doc-33-chunk-000
+deepseek,DAZN,1,Miami Dolphins,doc-15-chunk-003
+deepseek,DAZN,2,Philadelphia Eagles,doc-15-chunk-003
+deepseek,DAZN,3,Las Vegas Raiders,doc-29-chunk-003
+deepseek,DAZN,4,NFL Game Pass,doc-05-chunk-002
+deepseek,Wallabies,1,Samu Kerevi,doc-06-chunk-000
+deepseek,Wallabies,2,Eddie Jones,doc-06-chunk-000 doc-10-chunk-000
+deepseek,Wallabies,3,Fiji,doc-06-chunk-000
+deepseek,Wallabies,4,Wales,doc-06-chunk-000
+deepseek,Wallabies,5,Saint-Galmier,doc-06-chunk-000
+deepseek,Wallabies,6,Andrezieux-Boutheon Rugby Club,doc-06-chunk-000
+deepseek,Wallabies,7,Stade Roger Baudras,doc-06-chunk-000
+deepseek,Wallabies,8,Wallabies Fans,doc-06-chunk-001
+deepseek,Eddie Jones,1,Wallabies,doc-06-chunk-000 doc-10-chunk-000
+deepseek,Eddie Jones,2,Will Skelton,doc-06-chunk-001
+deepseek,Eddie Jones,3,Stade Roger Baudras,doc-06-chunk-001
+deepseek,Eddie Jones,4,England Rugby Team,doc-08-chunk-001
+deepseek,Jamaica,1,Canada,doc-07-chunk-000 doc-07-chunk-001 doc-07-chunk-002 doc-35-chunk-001 doc-35-chunk-002
+deepseek,Jamaica,2,Shamar Nicholson,doc-07-chunk-000 doc-07-chunk-001 doc-07-chunk-002
+deepseek,Jamaica,3,Leon Bailey,doc-07-chunk-000 doc-07-chunk-001 doc-07-chunk-002 doc-35-chunk-002
+deepseek,Jamaica,4,Michail Antonio,doc-07-chunk-000 doc-07-chunk-002 doc-35-chunk-002
+deepseek,Jamaica,5,CONCACAF Nations League,doc-07-chunk-000 doc-35-chunk-002
+deepseek,Jamaica,6,Independence Park,doc-07-chunk-000
+deepseek,Jamaica,7,Andre Blake,doc-07-chunk-001 doc-07-chunk-002
+deepseek,Jamaica,8,Mary Penso,doc-07-chunk-001
+deepseek,Canada,1,Jamaica,doc-07-chunk-000 doc-07-chunk-001 doc-07-chunk-002 doc-35-chunk-001 doc-35-chunk-002
+deepseek,Canada,2,Stephen Eustaquio,doc-07-chunk-000 doc-07-chunk-001
+deepseek,Canada,3,Jonathan David,doc-07-chunk-000 doc-07-chunk-001 doc-07-chunk-002 doc-35-chunk-002
+deepseek,Canada,4,Milan Borjan,doc-07-chunk-000 doc-07-chunk-001 doc-07-chunk-002
+deepseek,Canada,5,Copa America 2024,doc-07-chunk-000 doc-07-chunk-001
+deepseek,Canada,6,CONCACAF Nations League,doc-07-chunk-000 doc-35-chunk-002
+deepseek,Canada,7,BMO Field,doc-07-chunk-000 doc-35-chunk-001 doc-35-chunk-002
+deepseek,Canada,8,Richie Laryea,doc-07-chunk-001
+deepseek,Stephen Eustaquio,1,Canada,doc-07-chunk-000 doc-07-chunk-001
+deepseek,Stephen Eustaquio,2,Richie Laryea,doc-07-chunk-000 doc-07-chunk-001
+deepseek,Stephen Eustaquio,3,Canada Men's National Soccer Team,doc-35-chunk-000
+deepseek,Jonathan David,1,Canada,doc-07-chunk-000 doc-07-chunk-001 doc-07-chunk-002 doc-35-chunk-002
+deepseek,Jonathan David,2,Cyle Larin,doc-07-chunk-000 doc-07-chunk-001 doc-07-chunk-002
+deepseek,Jonathan David,3,Alphonso Davies,doc-07-chunk-000
+deepseek,Shamar Nicholson,1,Jamaica,doc-07-chunk-000 doc-07-chunk-001 doc-07-chunk-002
+deepseek,Shamar Nicholson,2,Daniel Johnson,doc-07-chunk-000 doc-07-chunk-001
+deepseek,Shamar Nicholson,3,Mary Penso,doc-07-chunk-000
+deepseek,Shamar Nicholson,4,Jamaica Men's National Soccer Team,doc-35-chunk-000
+deepseek,Shamar Nicholson,5,Gray,doc-35-chunk-001
+deepseek,CONCACAF Nations League,1,Jamaica,doc-07-chunk-000 doc-35-chunk-002
+deepseek,CONCACAF Nations League,2,Canada,doc-07-chunk-000 doc-35-chunk-002
+deepseek,CONCACAF Nations League,3,Canada Men's National Team,doc-07-chunk-004
+deepseek,CONCACAF Nations League,4,Jamaica Men's National Team,doc-07-chunk-004
+deepseek,CONCACAF Nations League,5,Copa America,doc-07-chunk-004
+deepseek,CONCACAF Nations League,6,Canada National Soccer Team,doc-07-chunk-005
+deepseek,CONCACAF Nations League,7,Jamaica National Soccer Team,doc-07-chunk-005
+deepseek,CONCACAF Nations League,8,Jamaica Men's National Soccer Team,doc-35-chunk-000
+deepseek,Copa America 2024,1,Canada,doc-07-chunk-000 doc-07-chunk-001
+deepseek,Copa America 2024,2,Concacaf Nations League,doc-07-chunk-001
+deepseek,Copa America 2024,3,Jamaica Men's National Soccer Team,doc-35-chunk-000
+deepseek,BMO Field,1,Jamaica,doc-35-chunk-001 doc-35-chunk-002
+deepseek,BMO Field,2,Canada,doc-07-chunk-000 doc-35-chunk-001 doc-35-chunk-002
+deepseek,BMO Field,3,Canada Men's National Soccer Team,doc-35-chunk-000
+deepseek,BMO Field,4,Jamaica Men's National Soccer Team,doc-35-chunk-000
+deepseek,BMO Field,5,Toronto,doc-35-chunk-002
+deepseek,Cyle Larin,1,Canada,doc-07-chunk-001 doc-07-chunk-002 doc-35-chunk-001
+deepseek,Cyle Larin,2,Jonathan David,doc-07-chunk-000 doc-07-chunk-001 doc-07-chunk-002
+deepseek,Cyle Larin,3,Andre Blake,doc-35-chunk-001
+deepseek,Leon Bailey,1,Jamaica,doc-07-chunk-000 doc-07-chunk-001 doc-07-chunk-002 doc-35-chunk-002
+deepseek,Leon Bailey,2,Bobby Decordova-Reid,doc-07-chunk-000
+deepseek,Leon Bailey,3,Jamaica National Football Team,doc-07-chunk-003
+deepseek,Leon Bailey,4,Borjan,doc-35-chunk-001
+deepseek,Michail Antonio,1,Jamaica,doc-07-chunk-000 doc-07-chunk-002 doc-35-chunk-002
+deepseek,Michail Antonio,2,West Ham,doc-35-chunk-002
+deepseek,Alphonso Davies,1,Canada,doc-07-chunk-001 doc-07-chunk-002 doc-35-chunk-002
+deepseek,Alphonso Davies,2,Jonathan David,doc-07-chunk-000
+deepseek,Alphonso Davies,3,Canada Men's National Soccer Team,doc-35-chunk-000
+deepseek,Alphonso Davies,4,Ismael Kone,doc-35-chunk-001
+deepseek,Alphonso Davies,5,David,doc-35-chunk-001
+deepseek,Alphonso Davies,6,Andre Blake,doc-35-chunk-001
+deepseek,Steven Vitoria,1,Canada,doc-07-chunk-002 doc-35-chunk-002
+deepseek,Andre Blake,1,Jamaica,doc-07-chunk-001 doc-07-chunk-002
+deepseek,Andre Blake,2,Cyle Larin,doc-35-chunk-001
+deepseek,Andre Blake,3,Alphonso Davies,doc-35-chunk-001
+deepseek,Andre Blake,4,Jamaica Men's National Soccer Team,doc-35-chunk-000
+deepseek,Trivante Stewart,1,Jamaica,doc-07-chunk-002 doc-35-chunk-002
+deepseek,Bobby De Cordova-Reid,1,Jamaica,doc-07-chunk-002 doc-35-chunk-002
+deepseek,Bobby De Cordova-Reid,2,Jamaica Men's National Soccer Team,doc-35-chunk-000
+deepseek,Ismael Kone,1,Canada,doc-07-chunk-002
+deepseek,Ismael Kone,2,Alphonso Davies,doc-35-chunk-001
+deepseek,Ismael Kone,3,Canada Men's National Soccer Team,doc-35-chunk-000
+deepseek,OneSoccer,1,Fubo,doc-35-chunk-002
+deepseek,OneSoccer,2,Canada,doc-35-chunk-002
+deepseek,OneSoccer,3,Canada Men's National Team,doc-07-chunk-004
+deepseek,OneSoccer,4,Canada National Soccer Team,doc-07-chunk-005
+deepseek,Sportsnet,1,Mark-Anthony Kaye,doc-07-chunk-005
+deepseek,Sportsnet,2,2023 World Series,doc-31-chunk-003
+deepseek,Cory Burke,1,Jamaica,doc-35-chunk-002
+deepseek,Cory Burke,2,Jamaica National Soccer Team,doc-07-chunk-005
+deepseek,Paramount+,1,Jamaica National Soccer Team,doc-07-chunk-005
+deepseek,Paramount+,2,United States,doc-35-chunk-002
+deepseek,Peacock,1,Miami Dolphins,doc-15-chunk-003
+deepseek,Peacock,2,Philadelphia Eagles,doc-15-chunk-003
+deepseek,Peacock,3,2023 Rugby World Cup,doc-08-chunk-000
+deepseek,Peacock,4,Notre Dame Fighting Irish,doc-11-chunk-004
+deepseek,Peacock,5,USC,doc-11-chunk-005
+deepseek,Peacock,6,Notre Dame,doc-11-chunk-005
+deepseek,South Africa Rugby Team,1,Stade de France,doc-08-chunk-001
+deepseek,South Africa Rugby Team,2,England Rugby Team,doc-08-chunk-001
+deepseek,South Africa Rugby Team,3,Jacques Nienaber,doc-08-chunk-001
+deepseek,South Africa Rugby Team,4,Eben Etzebeth,doc-08-chunk-001
+deepseek,South Africa Rugby Team,5,France Rugby Team,doc-08-chunk-001
+deepseek,South Africa Rugby Team,6,Twickenham,doc-08-chunk-001
+deepseek,South Africa Rugby Team,7,New Zealand All Blacks,doc-22-chunk-000
+deepseek,France Rugby Team,1,South Africa Rugby Team,doc-08-chunk-001
+deepseek,France Rugby Team,2,New Zealand All Blacks,doc-22-chunk-000
+deepseek,Thomas Ramos,1,Cheslin Kolbe,doc-08-chunk-001
+deepseek,Thomas Ramos,2,France National Rugby Union Team,doc-30-chunk-000
+deepseek,Thomas Ramos,3,Gaël Fickou,doc-30-chunk-000
+deepseek,All Blacks,1,England Rugby Team,doc-08-chunk-001
+deepseek,All Blacks,2,Ardie Savea,doc-22-chunk-001
+deepseek,All Blacks,3,Aaron Smith,doc-22-chunk-001
+deepseek,All Blacks,4,Mo'unga,doc-22-chunk-001
+deepseek,All Blacks,5,Will Jordan,doc-22-chunk-001
+deepseek,All Blacks,6,Codie Taylor,doc-22-chunk-001
+deepseek,All Blacks,7,Jordie Barrett,doc-22-chunk-001
+deepseek,All Blacks,8,Ireland,doc-22-chunk-001
+deepseek,Patrick Mahomes,1,Denver Broncos,doc-42-chunk-001
+deepseek,Patrick Mahomes,2,Kansas City Chiefs,doc-28-chunk-001 doc-41-chunk-000
+deepseek,Patrick Mahomes,3,Maxx Crosby,doc-09-chunk-000
+deepseek,Patrick Mahomes,4,Chiefs,doc-28-chunk-000
+deepseek,Maxx Crosby,1,Las Vegas Raiders,doc-29-chunk-001
+deepseek,Maxx Crosby,2,Patrick Mahomes,doc-09-chunk-000
+deepseek,Maxx Crosby,3,Craig Reynolds,doc-29-chunk-001
+deepseek,Maxx Crosby,4,Jameson Williams,doc-29-chunk-002
+deepseek,Aidan O'Connell,1,Las Vegas Raiders,doc-09-chunk-000 doc-28-chunk-001 doc-29-chunk-003
+deepseek,Travis Kelce,1,Kansas City Chiefs,doc-13-chunk-000 doc-41-chunk-000
+deepseek,Travis Kelce,2,Taylor Swift,doc-09-chunk-000
+deepseek,Jalen Hurts,1,Philadelphia Eagles,doc-09-chunk-000 doc-15-chunk-000 doc-15-chunk-002 doc-41-chunk-000
+deepseek,Jalen Hurts,2,Jerome Baker,doc-15-chunk-000 doc-15-chunk-001
+deepseek,Jalen Hurts,3,A.J. Brown,doc-15-chunk-000 doc-15-chunk-001
+deepseek,Jalen Hurts,4,Brotherly Shove,doc-15-chunk-000
+deepseek,Jalen Hurts,5,Kader Kohou,doc-15-chunk-001
+deepseek,Jalen Hurts,6,Zach Sieler,doc-15-chunk-001
+deepseek,Jalen Hurts,7,Jaelan Phillips,doc-15-chunk-001
+deepseek,Jalen Hurts,8,DeVonta Smith,doc-15-chunk-001
+deepseek,Brock Purdy,1,Christian McCaffrey,doc-09-chunk-001
+deepseek,Brock Purdy,2,San Francisco 49ers,doc-09-chunk-000 doc-41-chunk-000
+deepseek,Brock Purdy,3,MVP Award,doc-09-chunk-000
+deepseek,Brock Purdy,4,Kyle Shanahan,doc-41-chunk-000
+deepseek,Brock Purdy,5,Myles Garrett,doc-41-chunk-000
+deepseek,Mark Andrews,1,Seattle Seahawks,doc-42-chunk-001
+deepseek,Mark Andrews,2,Isaiah Likely,doc-09-chunk-001
+deepseek,Jackson,1,Chelsea,doc-12-chunk-001
+deepseek,Jackson,2,USC Trojans,doc-11-chunk-001
+deepseek,Jackson,3,Williams,doc-11-chunk-001
+deepseek,Jon Dahl Tomasson,1,Blackburn Rovers,doc-12-chunk-000
+deepseek,Jon Dahl Tomasson,2,Denmark,doc-44-chunk-000
+deepseek,Carabao Cup,1,Chelsea,doc-12-chunk-000
+deepseek,Carabao Cup,2,Blackburn Rovers,doc-12-chunk-000
+deepseek,Todd Boehly,1,Chelsea,doc-12-chunk-000 doc-39-chunk-002
+deepseek,Newcastle United,1,Chelsea,doc-12-chunk-000
+deepseek,Newcastle United,2,Manchester City,doc-12-chunk-000
+deepseek,Newcastle United,3,Eddie Howe,doc-12-chunk-000
+deepseek,Newcastle United,4,Miguel Almirón,doc-12-chunk-000
+deepseek,Newcastle United,5,Lewis Hall,doc-12-chunk-000
+deepseek,Newcastle United,6,Joe Willock,doc-12-chunk-000
+deepseek,Newcastle United,7,Manchester United,doc-12-chunk-000
+deepseek,Liverpool,1,Tottenham,doc-38-chunk-001
+deepseek,Liverpool,2,Chelsea,doc-23-chunk-000
+deepseek,Liverpool,3,Premier League,doc-38-chunk-000
+deepseek,Liverpool,4,West Ham United,doc-12-chunk-000
+deepseek,Liverpool,5,Darwin Núñez,doc-12-chunk-000 doc-38-chunk-000
+deepseek,Liverpool,6,Bournemouth,doc-12-chunk-000
+deepseek,Liverpool,7,Everton,doc-38-chunk-000
+deepseek,Liverpool,8,Jürgen Klopp,doc-38-chunk-000
+deepseek,Everton,1,Premier League,doc-38-chunk-000
+deepseek,Everton,2,Liverpool,doc-38-chunk-000
+deepseek,Everton,3,Fulham,doc-12-chunk-000
+deepseek,Everton,4,Sean Dyche,doc-38-chunk-000
+deepseek,Everton,5,Bournemouth,doc-38-chunk-000
+deepseek,Fulham,1,Chelsea,doc-23-chunk-000 doc-23-chunk-001
+deepseek,Fulham,2,Everton,doc-12-chunk-000
+deepseek,Darwin Núñez,1,Liverpool,doc-12-chunk-000 doc-38-chunk-000
+deepseek,Manchester United,1,Chelsea,doc-23-chunk-001
+deepseek,Manchester United,2,Manchester City,doc-36-chunk-000
+deepseek,Manchester United,3,Newcastle United,doc-12-chunk-000
+deepseek,Manchester United,4,André Onana,doc-36-chunk-000
+deepseek,Manchester United,5,Sir Jim Ratcliffe,doc-36-chunk-000
+deepseek,Manchester United,6,Sheffield United,doc-36-chunk-000
+deepseek,Manchester United,7,Brentford,doc-36-chunk-000
+deepseek,Manchester United,8,FC Copenhagen,doc-36-chunk-000
+deepseek,Arsenal,1,Chelsea,doc-23-chunk-001
+deepseek,Arsenal,2,West Ham United,doc-12-chunk-000
+deepseek,Arsenal,3,Mikel Arteta,doc-23-chunk-000
+deepseek,Bournemouth,1,Liverpool,doc-12-chunk-000
+deepseek,Bournemouth,2,Everton,doc-38-chunk-000
+deepseek,FanDuel,1,Kentucky Sports Betting,doc-49-chunk-000
+deepseek,Matthew Stafford,1,Los Angeles Rams,doc-13-chunk-000 doc-13-chunk-001
+deepseek,Matthew Stafford,2,Washington Commanders,doc-13-chunk-000
+deepseek,Matthew Stafford,3,SoFi Stadium,doc-13-chunk-000
+deepseek,Matthew Stafford,4,Puka Nacua,doc-13-chunk-001
+deepseek,Matthew Stafford,5,Rams,doc-42-chunk-005
+deepseek,Deebo Samuel,1,Arizona Cardinals,doc-13-chunk-000
+deepseek,Deebo Samuel,2,San Francisco 49ers,doc-13-chunk-000 doc-13-chunk-001 doc-41-chunk-000
+deepseek,Puka Nacua,1,Los Angeles Rams,doc-13-chunk-000 doc-13-chunk-001
+deepseek,Puka Nacua,2,Matthew Stafford,doc-13-chunk-001
+deepseek,Puka Nacua,3,Rams,doc-42-chunk-005
+deepseek,Rashee Rice,1,Miami Dolphins,doc-28-chunk-001
+deepseek,Rashee Rice,2,New England Patriots,doc-13-chunk-000
+deepseek,Rashee Rice,3,Kansas City Chiefs,doc-13-chunk-000 doc-13-chunk-001 doc-28-chunk-001
+deepseek,Will Levis,1,Chig Okonkwo,doc-13-chunk-000
+deepseek,Will Levis,2,Okonkwo,doc-13-chunk-001
+deepseek,Jayden Reed,1,Green Bay Packers,doc-13-chunk-001
+deepseek,Jayden Reed,2,Christian Watson,doc-13-chunk-001
+deepseek,Jayden Reed,3,Jordan Love,doc-13-chunk-001
+deepseek,Jayden Reed,4,L'Jarius Sneed,doc-42-chunk-006
+deepseek,Christian Watson,1,Green Bay Packers,doc-13-chunk-001 doc-20-chunk-000
+deepseek,Christian Watson,2,Jayden Reed,doc-13-chunk-001
+deepseek,Christian Watson,3,L'Jarius Sneed,doc-42-chunk-006
+deepseek,Jordan Love,1,Green Bay Packers,doc-13-chunk-001
+deepseek,Jordan Love,2,Jayden Reed,doc-13-chunk-001
+deepseek,Jordan Love,3,Chiefs,doc-42-chunk-006
+deepseek,Derek Carr,1,New Orleans Saints,doc-13-chunk-001 doc-42-chunk-002
+deepseek,Tyler Conklin,1,New York Jets,doc-13-chunk-001 doc-42-chunk-002
+deepseek,Monday Night Football,1,The Sporting News,doc-14-chunk-000
+deepseek,Justin Fields,1,Chicago Bears,doc-14-chunk-000 doc-14-chunk-002 doc-14-chunk-003 doc-21-chunk-000
+deepseek,Justin Fields,2,Roschon Johnson,doc-14-chunk-002
+deepseek,Justin Fields,3,D.J. Moore,doc-14-chunk-000 doc-14-chunk-001 doc-14-chunk-002
+deepseek,Justin Fields,4,Sheldon Day,doc-14-chunk-001
+deepseek,Justin Fields,5,Josh Metellus,doc-14-chunk-001
+deepseek,Justin Fields,6,Darnell Mooney,doc-14-chunk-001 doc-21-chunk-000
+deepseek,Justin Fields,7,Cole Kmet,doc-14-chunk-002
+deepseek,T.J. Hockenson,1,Minnesota Vikings,doc-14-chunk-000 doc-14-chunk-002 doc-14-chunk-003 doc-41-chunk-004
+deepseek,T.J. Hockenson,2,Josh Dobbs,doc-14-chunk-001
+deepseek,T.J. Hockenson,3,Kyler Gordon,doc-14-chunk-002
+deepseek,NFC North,1,Chicago Bears,doc-14-chunk-000 doc-20-chunk-000
+deepseek,NFC North,2,Green Bay Packers,doc-20-chunk-000
+deepseek,NFC North,3,Detroit Lions,doc-20-chunk-000
+deepseek,NFC North,4,Minnesota Vikings,doc-14-chunk-000 doc-20-chunk-000
+deepseek,Matt Eberflus,1,Chicago Bears,doc-14-chunk-001 doc-20-chunk-000 doc-21-chunk-000
+deepseek,Darnell Mooney,1,Chicago Bears,doc-14-chunk-002 doc-21-chunk-000
+deepseek,Darnell Mooney,2,Justin Fields,doc-14-chunk-001 doc-21-chunk-000
+deepseek,Darnell Mooney,3,D'Anthony Bell,doc-21-chunk-000
+deepseek,Joe Buck,1,Las Vegas Raiders,doc-29-chunk-003
+deepseek,Joe Buck,2,ESPN,doc-14-chunk-003
+deepseek,Troy Aikman,1,Las Vegas Raiders,doc-29-chunk-003
+deepseek,Troy Aikman,2,ESPN,doc-14-chunk-003
+deepseek,Lisa Salters,1,Las Vegas Raiders,doc-29-chunk-003
+deepseek,Lisa Salters,2,ESPN,doc-14-chunk-003
+deepseek,Adam Schefter,1,Justin Jefferson,doc-14-chunk-003
+deepseek,Adam Schefter,2,Daniel Carlson,doc-29-chunk-003
+deepseek,Adam Schefter,3,Frank Reich,doc-40-chunk-000
+deepseek,Adam Schefter,4,David Tepper,doc-40-chunk-000
+deepseek,Adam Schefter,5,Pat McAfee Show,doc-40-chunk-000
+deepseek,A.J. Brown,1,Philadelphia Eagles,doc-15-chunk-000 doc-41-chunk-000
+deepseek,A.J. Brown,2,Jalen Hurts,doc-15-chunk-000 doc-15-chunk-001
+deepseek,Tua Tagovailoa,1,Miami Dolphins,doc-15-chunk-000 doc-15-chunk-002 doc-15-chunk-003 doc-41-chunk-001
+deepseek,Tua Tagovailoa,2,Jalen Hurts,doc-15-chunk-002
+deepseek,Tua Tagovailoa,3,Darius Slay,doc-15-chunk-000
+deepseek,Tua Tagovailoa,4,Tyreek Hill,doc-15-chunk-001
+deepseek,Tua Tagovailoa,5,Cedrick Wilson,doc-15-chunk-001
+deepseek,Tua Tagovailoa,6,Nolan Smith,doc-15-chunk-001
+deepseek,Tua Tagovailoa,7,Alabama,doc-15-chunk-002
+deepseek,DeVonta Smith,1,Philadelphia Eagles,doc-15-chunk-000 doc-15-chunk-002 doc-41-chunk-000
+deepseek,DeVonta Smith,2,Jalen Hurts,doc-15-chunk-001
+deepseek,Jaylen Waddle,1,Miami Dolphins,doc-15-chunk-000 doc-15-chunk-002
+deepseek,Dallas Goedert,1,Philadelphia Eagles,doc-15-chunk-000 doc-15-chunk-002 doc-41-chunk-000
+deepseek,Dallas Goedert,2,National Tight Ends Day,doc-15-chunk-002
+deepseek,Mike McDaniel,1,Miami Dolphins,doc-15-chunk-000 doc-28-chunk-001
+deepseek,Mike McDaniel,2,Dolphins,doc-28-chunk-000
+deepseek,Tyreek Hill,1,Miami Dolphins,doc-15-chunk-002 doc-15-chunk-003 doc-28-chunk-001 doc-41-chunk-004
+deepseek,Tyreek Hill,2,Kansas City Chiefs,doc-28-chunk-001
+deepseek,Tyreek Hill,3,Tua Tagovailoa,doc-15-chunk-001
+deepseek,Jaelan Phillips,1,Miami Dolphins,doc-15-chunk-002 doc-42-chunk-003
+deepseek,Jaelan Phillips,2,Jalen Hurts,doc-15-chunk-001
+deepseek,Jake Elliott,1,Philadelphia Eagles,doc-15-chunk-002
+deepseek,England Women's National Football Team,1,Ella Toone,doc-16-chunk-000
+deepseek,England Women's National Football Team,2,Beth Mead,doc-16-chunk-000
+deepseek,England Women's National Football Team,3,Chloe Kelly,doc-16-chunk-000 doc-26-chunk-000
+deepseek,England Women's National Football Team,4,Georgia Stanway,doc-16-chunk-000 doc-26-chunk-000
+deepseek,England Women's National Football Team,5,Alessia Russo,doc-16-chunk-000 doc-26-chunk-000
+deepseek,England Women's National Football Team,6,Lauren James,doc-16-chunk-000
+deepseek,England Women's National Football Team,7,Jess Carter,doc-16-chunk-000
+deepseek,England Women's National Football Team,8,Esme Morgan,doc-16-chunk-000
+deepseek,Ella Toone,1,England Women's National Football Team,doc-16-chunk-000
+deepseek,Ella Toone,2,Alessia Russo,doc-16-chunk-000
+deepseek,Ella Toone,3,Fran Kirby,doc-26-chunk-001
+deepseek,Chloe Kelly,1,England Women's National Football Team,doc-16-chunk-000 doc-26-chunk-000
+deepseek,Chloe Kelly,2,Laura De Neve,doc-26-chunk-000
+deepseek,Georgia Stanway,1,England Women's National Football Team,doc-16-chunk-000 doc-26-chunk-000
+deepseek,Georgia Stanway,2,Tessa Wullaert,doc-26-chunk-000
+deepseek,Alessia Russo,1,England Women's National Football Team,doc-16-chunk-000 doc-26-chunk-000
+deepseek,Alessia Russo,2,Ella Toone,doc-16-chunk-000
+deepseek,Alessia Russo,3,Rachel Daly,doc-26-chunk-001
+deepseek,Jess Carter,1,England Women's National Football Team,doc-16-chunk-000
+deepseek,Jess Carter,2,Alex Greenwood,doc-26-chunk-001
+deepseek,Esme Morgan,1,England Women's National Football Team,doc-16-chunk-000
+deepseek,Alex Greenwood,1,England Women's National Football Team,doc-16-chunk-000 doc-26-chunk-000
+deepseek,Alex Greenwood,2,Jess Carter,doc-26-chunk-001
+deepseek,Alex Greenwood,3,Jassina Blom,doc-26-chunk-000
+deepseek,Mary Earps,1,England Women's National Football Team,doc-16-chunk-000 doc-26-chunk-000
+deepseek,Sarina Wiegman,1,England Women's National Football Team,doc-16-chunk-000 doc-26-chunk-000
+deepseek,Sarina Wiegman,2,U.S. Soccer,doc-39-chunk-000
+deepseek,Netherlands Women's National Football Team,1,England Women's National Football Team,doc-16-chunk-000 doc-26-chunk-000
+deepseek,Netherlands Women's National Football Team,2,Lineth Beerensteyn,doc-16-chunk-000
+deepseek,Netherlands Women's National Football Team,3,Belgium Women's National Football Team,doc-26-chunk-000
+deepseek,Wembley Stadium,1,England Women's National Football Team,doc-16-chunk-000 doc-26-chunk-000
+deepseek,Kyle Larson,1,High Limits Racing Sprint Car Series,doc-47-chunk-000
+deepseek,Kyle Larson,2,Brad Sweet,doc-47-chunk-000
+deepseek,Kyle Larson,3,Commonwealth Clash,doc-47-chunk-000
+deepseek,Kyle Larson,4,Hendrick Motorsports,doc-47-chunk-000
+deepseek,Kyle Larson,5,NASCAR Cup Series,doc-47-chunk-000
+deepseek,Baker Mayfield,1,Green Bay Packers,doc-19-chunk-000
+deepseek,Baker Mayfield,2,Rachaad White,doc-19-chunk-000
+deepseek,Baker Mayfield,3,Tampa Bay Buccaneers,doc-19-chunk-000 doc-19-chunk-001
+deepseek,Baker Mayfield,4,NFL,doc-19-chunk-000 doc-19-chunk-001
+deepseek,Baker Mayfield,5,Lambeau Field,doc-19-chunk-000
+deepseek,Baker Mayfield,6,Chris Godwin,doc-19-chunk-000
+deepseek,Baker Mayfield,7,Joe Barry,doc-19-chunk-000
+deepseek,Baker Mayfield,8,Kirk Cousins,doc-19-chunk-000
+deepseek,NFC South,1,Atlanta Falcons,doc-20-chunk-000
+deepseek,NFC South,2,Tampa Bay Buccaneers,doc-19-chunk-000
+deepseek,Chris Godwin,1,Baker Mayfield,doc-19-chunk-000
+deepseek,Kirk Cousins,1,Minnesota Vikings,doc-41-chunk-004
+deepseek,Kirk Cousins,2,Baker Mayfield,doc-19-chunk-000
+deepseek,Mike Evans,1,Baker Mayfield,doc-19-chunk-000
+deepseek,DaRon Bland,1,Dallas Cowboys,doc-20-chunk-000 doc-42-chunk-000
+deepseek,DaRon Bland,2,DK Metcalf,doc-42-chunk-000
+deepseek,Daniel Jones,1,New York Giants,doc-20-chunk-000 doc-28-chunk-001
+deepseek,Kyler Murray,1,Arizona Cardinals,doc-20-chunk-000 doc-42-chunk-003
+deepseek,Cooper Kupp,1,Los Angeles Rams,doc-20-chunk-000
+deepseek,Cooper Kupp,2,Rams,doc-42-chunk-005
+deepseek,Kyle Shanahan,1,San Francisco 49ers,doc-20-chunk-000 doc-41-chunk-000
+deepseek,Kyle Shanahan,2,Brock Purdy,doc-41-chunk-000
+deepseek,Geno Smith,1,Seattle Seahawks,doc-20-chunk-000 doc-42-chunk-000
+deepseek,Geno Smith,2,Seahawks,doc-28-chunk-000
+deepseek,Geno Smith,3,Lockett,doc-42-chunk-001
+deepseek,Desmond Ridder,1,New Orleans Saints,doc-20-chunk-001
+deepseek,Desmond Ridder,2,Atlanta Falcons,doc-20-chunk-000 doc-20-chunk-001
+deepseek,David Tepper,1,Carolina Panthers,doc-20-chunk-001 doc-40-chunk-000
+deepseek,David Tepper,2,Adam Schefter,doc-40-chunk-000
+deepseek,David Tepper,3,Scott Fitterer,doc-20-chunk-001
+deepseek,David Tepper,4,Frank Reich,doc-40-chunk-000
+deepseek,David Tepper,5,Matt Rhule,doc-40-chunk-000
+deepseek,David Njoku,1,Seattle Seahawks,doc-42-chunk-001
+deepseek,David Njoku,2,Cleveland Browns,doc-21-chunk-000
+deepseek,David Njoku,3,Zac Jackson,doc-21-chunk-000
+deepseek,David Njoku,4,Browns,doc-42-chunk-005
+deepseek,Joe Flacco,1,Cleveland Browns,doc-21-chunk-000
+deepseek,Joe Flacco,2,Browns,doc-42-chunk-005
+deepseek,Joe Flacco,3,Amari Cooper,doc-42-chunk-005
+deepseek,Joe Flacco,4,Jets,doc-42-chunk-005
+deepseek,Joe Flacco,5,Garrett Wilson,doc-42-chunk-005
+deepseek,Myles Garrett,1,Cleveland Browns,doc-21-chunk-000
+deepseek,Myles Garrett,2,Brock Purdy,doc-41-chunk-000
+deepseek,Rugby World Cup,1,Ireland Rugby Team,doc-22-chunk-000
+deepseek,Rugby World Cup,2,Fabien Galthié,doc-30-chunk-001
+deepseek,Aston Villa,1,Chelsea,doc-23-chunk-000
+deepseek,Aston Villa,2,Liverpool,doc-38-chunk-000
+deepseek,Burnley,1,Chelsea,doc-23-chunk-000 doc-23-chunk-001
+deepseek,Burnley,2,Sean Dyche,doc-38-chunk-000
+deepseek,Brentford,1,Chelsea,doc-23-chunk-001
+deepseek,Brentford,2,Manchester United,doc-36-chunk-000
+deepseek,Newcastle,1,Chelsea,doc-23-chunk-001
+deepseek,Newcastle,2,Liverpool,doc-38-chunk-000
+deepseek,Brighton,1,Chelsea,doc-23-chunk-000 doc-23-chunk-001
+deepseek,Brighton,2,Liverpool,doc-38-chunk-000 doc-38-chunk-001
+deepseek,Michigan Wolverines,1,Penn State Nittany Lions,doc-24-chunk-000
+deepseek,Michigan Wolverines,2,Jim Harbaugh,doc-24-chunk-000 doc-24-chunk-001 doc-48-chunk-000
+deepseek,Michigan Wolverines,3,Sherrone Moore,doc-24-chunk-000 doc-48-chunk-000
+deepseek,Michigan Wolverines,4,Ohio State Buckeyes,doc-24-chunk-000 doc-24-chunk-001 doc-48-chunk-000
+deepseek,Michigan Wolverines,5,Blake Corum,doc-24-chunk-000 doc-48-chunk-000
+deepseek,Michigan Wolverines,6,Donovan Edwards,doc-24-chunk-000
+deepseek,Michigan Wolverines,7,J.J. McCarthy,doc-24-chunk-000 doc-48-chunk-000
+deepseek,Michigan Wolverines,8,Conor Stallions,doc-24-chunk-000 doc-48-chunk-000
+deepseek,Jim Harbaugh,1,Michigan Wolverines,doc-24-chunk-000 doc-24-chunk-001 doc-48-chunk-000
+deepseek,Jim Harbaugh,2,Big Ten Conference,doc-24-chunk-000 doc-48-chunk-000
+deepseek,Jim Harbaugh,3,Tony Petitti,doc-24-chunk-001
+deepseek,Jim Harbaugh,4,The Game,doc-24-chunk-001
+deepseek,Jim Harbaugh,5,Sherrone Moore,doc-24-chunk-001
+deepseek,Jim Harbaugh,6,Santa Ono,doc-24-chunk-001
+deepseek,Jim Harbaugh,7,Warde Manuel,doc-24-chunk-001
+deepseek,Penn State Nittany Lions,1,Michigan Wolverines,doc-24-chunk-000
+deepseek,Penn State Nittany Lions,2,Drew Allar,doc-24-chunk-000
+deepseek,Penn State Nittany Lions,3,James Franklin,doc-24-chunk-000
+deepseek,Sherrone Moore,1,Michigan Wolverines,doc-24-chunk-000 doc-48-chunk-000
+deepseek,Sherrone Moore,2,Jim Harbaugh,doc-24-chunk-001
+deepseek,Sherrone Moore,3,Jenny Taft,doc-24-chunk-000
+deepseek,Sherrone Moore,4,Ryan Day,doc-48-chunk-000
+deepseek,Ohio State Buckeyes,1,Michigan Wolverines,doc-24-chunk-000 doc-24-chunk-001 doc-48-chunk-000
+deepseek,Ohio State Buckeyes,2,Marvin Harrison Jr.,doc-24-chunk-000 doc-48-chunk-001
+deepseek,Ohio State Buckeyes,3,Georgia Bulldogs,doc-24-chunk-001
+deepseek,Ohio State Buckeyes,4,College Football Playoff,doc-45-chunk-000
+deepseek,Ohio State Buckeyes,5,Ryan Day,doc-48-chunk-000
+deepseek,Ohio State Buckeyes,6,Kyle McCord,doc-48-chunk-000
+deepseek,Ohio State Buckeyes,7,TreVeyon Henderson,doc-48-chunk-000
+deepseek,Ohio State Buckeyes,8,Jayden Fielding,doc-48-chunk-000
+deepseek,Conor Stallions,1,Michigan Wolverines,doc-24-chunk-000 doc-48-chunk-000
+deepseek,Conor Stallions,2,Wolverines,doc-48-chunk-001
+deepseek,Big Ten Conference,1,Michigan Wolverines,doc-48-chunk-000
+deepseek,Big Ten Conference,2,Jim Harbaugh,doc-24-chunk-000 doc-48-chunk-000
+deepseek,Big Ten Conference,3,Ohio State Buckeyes,doc-48-chunk-000
+deepseek,Big Ten Conference,4,Tony Petitti,doc-24-chunk-000
+deepseek,Big Ten Conference,5,Connor Stalions,doc-24-chunk-001
+deepseek,Big Ten Conference,6,Pac-12 Conference,doc-34-chunk-000 doc-34-chunk-001
+deepseek,Big Ten Conference,7,Big Ten East Division,doc-34-chunk-001
+deepseek,Blake Corum,1,Michigan Wolverines,doc-24-chunk-000 doc-48-chunk-000
+deepseek,Blake Corum,2,Abdul Carter,doc-24-chunk-000
+deepseek,Blake Corum,3,Zak Zinter,doc-48-chunk-000
+deepseek,J.J. McCarthy,1,Michigan Wolverines,doc-24-chunk-000 doc-48-chunk-000
+deepseek,J.J. McCarthy,2,Roman Wilson,doc-48-chunk-000
+deepseek,Marvin Harrison Jr.,1,Ohio State Buckeyes,doc-24-chunk-000 doc-48-chunk-001
+deepseek,The Game,1,Michigan Wolverines,doc-48-chunk-000
+deepseek,The Game,2,Jim Harbaugh,doc-24-chunk-001
+deepseek,The Game,3,Ohio State Buckeyes,doc-48-chunk-000
+deepseek,NCAA,1,Connor Stalions,doc-24-chunk-001
+deepseek,NCAA,2,Wolverines,doc-48-chunk-001
+deepseek,College Football Playoff Committee,1,Michigan Wolverines,doc-24-chunk-001
+deepseek,College Football Playoff Committee,2,Alabama Crimson Tide,doc-45-chunk-001
+deepseek,College Football Playoff Committee,3,SEC,doc-45-chunk-001
+deepseek,Georgia Bulldogs,1,Michigan Wolverines,doc-24-chunk-001
+deepseek,Georgia Bulldogs,2,Ohio State Buckeyes,doc-24-chunk-001
+deepseek,Georgia Bulldogs,3,Alabama Crimson Tide,doc-45-chunk-000
+deepseek,Inter Miami,1,The Sporting News,doc-37-chunk-000
+deepseek,Inter Miami,2,FC Cincinnati,doc-25-chunk-000 doc-25-chunk-001 doc-25-chunk-002 doc-25-chunk-003 doc-25-chunk-004 doc-25-chunk-005
+deepseek,Inter Miami,3,Lionel Messi,doc-25-chunk-000 doc-25-chunk-001 doc-25-chunk-002 doc-25-chunk-003 doc-25-chunk-004 doc-33-chunk-000 doc-33-chunk-001 doc-37-chunk-000 doc-37-chunk-004
+deepseek,Inter Miami,4,Drake Callender,doc-25-chunk-000 doc-25-chunk-001 doc-25-chunk-002 doc-37-chunk-000 doc-37-chunk-001 doc-37-chunk-002
+deepseek,Inter Miami,5,DRV PNK Stadium,doc-25-chunk-000 doc-25-chunk-002 doc-25-chunk-003 doc-25-chunk-004
+deepseek,Inter Miami,6,MLS Playoffs,doc-25-chunk-000
+deepseek,Inter Miami,7,Rubiel Vazquez,doc-25-chunk-000
+deepseek,Inter Miami,8,Tom Bogert,doc-25-chunk-000
+deepseek,FC Cincinnati,1,Inter Miami,doc-25-chunk-000 doc-25-chunk-001 doc-25-chunk-002 doc-25-chunk-003 doc-25-chunk-004 doc-25-chunk-005
+deepseek,FC Cincinnati,2,Alvaro Barreal,doc-25-chunk-000 doc-25-chunk-001 doc-25-chunk-004
+deepseek,FC Cincinnati,3,MLS Playoffs,doc-25-chunk-000
+deepseek,FC Cincinnati,4,Roman Celentano,doc-25-chunk-000 doc-25-chunk-001 doc-25-chunk-002 doc-25-chunk-003
+deepseek,FC Cincinnati,5,Matt Miazga,doc-25-chunk-000 doc-25-chunk-001 doc-25-chunk-002
+deepseek,FC Cincinnati,6,Yuya Kubo,doc-25-chunk-000 doc-25-chunk-001
+deepseek,FC Cincinnati,7,Luciano Acosta,doc-25-chunk-000 doc-25-chunk-001 doc-25-chunk-003 doc-25-chunk-004
+deepseek,FC Cincinnati,8,Brandon Vazquez,doc-25-chunk-000 doc-25-chunk-001 doc-25-chunk-002 doc-25-chunk-003
+deepseek,Lionel Messi,1,Inter Miami,doc-25-chunk-000 doc-25-chunk-001 doc-25-chunk-002 doc-25-chunk-003 doc-25-chunk-004 doc-33-chunk-000 doc-33-chunk-001 doc-37-chunk-000 doc-37-chunk-004
+deepseek,Lionel Messi,2,Matt Miazga,doc-25-chunk-001
+deepseek,Lionel Messi,3,Gerardo Martino,doc-25-chunk-001 doc-37-chunk-003
+deepseek,Lionel Messi,4,Gaston Edul,doc-25-chunk-004
+deepseek,Lionel Messi,5,Argentina National Football Team,doc-33-chunk-000
+deepseek,Lionel Messi,6,Xherdan Shaqiri,doc-37-chunk-002 doc-37-chunk-003
+deepseek,Lionel Messi,7,Inter Miami CF,doc-37-chunk-003
+deepseek,Lionel Messi,8,Michelle Kaufman,doc-37-chunk-003
+deepseek,Drake Callender,1,Inter Miami,doc-25-chunk-000 doc-25-chunk-001 doc-25-chunk-002 doc-37-chunk-000 doc-37-chunk-001 doc-37-chunk-002
+deepseek,Drake Callender,2,Alvaro Barreal,doc-25-chunk-001
+deepseek,CF Montreal,1,MLS Playoffs,doc-25-chunk-000
+deepseek,CF Montreal,2,Portland Timbers,doc-25-chunk-001
+deepseek,Josef Martinez,1,Inter Miami,doc-25-chunk-001 doc-25-chunk-002 doc-37-chunk-001 doc-37-chunk-002
+deepseek,Josef Martinez,2,Matt Miazga,doc-25-chunk-002
+deepseek,Josef Martinez,3,Junior Moreno,doc-25-chunk-002
+deepseek,Robert Taylor,1,Inter Miami,doc-25-chunk-001 doc-37-chunk-002
+deepseek,DeAndre Yedlin,1,Inter Miami,doc-25-chunk-001 doc-25-chunk-002 doc-37-chunk-001 doc-37-chunk-002
+deepseek,DeAndre Yedlin,2,Noah Allen,doc-25-chunk-002
+deepseek,Tomas Aviles,1,Inter Miami,doc-25-chunk-001 doc-25-chunk-002 doc-25-chunk-004
+deepseek,Tomas Aviles,2,Gerardo Martino,doc-25-chunk-001
+deepseek,Tomas Aviles,3,Sergio Santos,doc-25-chunk-002
+deepseek,Gerardo Martino,1,Inter Miami,doc-25-chunk-001 doc-25-chunk-004 doc-37-chunk-000 doc-37-chunk-001
+deepseek,Gerardo Martino,2,Lionel Messi,doc-25-chunk-001 doc-37-chunk-003
+deepseek,Gerardo Martino,3,Jean Mota,doc-25-chunk-001
+deepseek,Gerardo Martino,4,Tomas Aviles,doc-25-chunk-001
+deepseek,Gerardo Martino,5,David Ruiz,doc-25-chunk-001
+deepseek,Gerardo Martino,6,Inter Miami CF,doc-37-chunk-003
+deepseek,Major League Soccer,1,Inter Miami,doc-37-chunk-001
+deepseek,Major League Soccer,2,Chicago Fire,doc-37-chunk-001
+deepseek,MLS Playoff Race,1,Inter Miami,doc-25-chunk-001 doc-37-chunk-002
+deepseek,MLS Playoff Race,2,Chicago Fire,doc-37-chunk-002
+deepseek,Facundo Farias,1,Inter Miami,doc-25-chunk-002 doc-37-chunk-000 doc-37-chunk-002
+deepseek,Facundo Farias,2,Roman Celentano,doc-25-chunk-002
+deepseek,Facundo Farias,3,Obinna Nwobodo,doc-25-chunk-002
+deepseek,Benja Cremaschi,1,Inter Miami,doc-25-chunk-002
+deepseek,Sergio Busquets,1,Inter Miami,doc-25-chunk-002 doc-37-chunk-000 doc-37-chunk-001 doc-37-chunk-002
+deepseek,Sergio Busquets,2,Miguel Navarro,doc-37-chunk-000
+deepseek,Sergio Busquets,3,Joe Dickerson,doc-37-chunk-000
+deepseek,Noah Allen,1,Inter Miami,doc-25-chunk-002 doc-37-chunk-002
+deepseek,Noah Allen,2,DeAndre Yedlin,doc-25-chunk-002
+deepseek,Inter Miami CF,1,Inter Miami,doc-25-chunk-002
+deepseek,Inter Miami CF,2,Lionel Messi,doc-37-chunk-003
+deepseek,Inter Miami CF,3,Gerardo Martino,doc-37-chunk-003
+deepseek,Inter Miami CF,4,Chicago Fire FC,doc-37-chunk-003
+deepseek,Michelle Kaufman,1,Lionel Messi,doc-37-chunk-003
+deepseek,Michelle Kaufman,2,Miami Herald,doc-25-chunk-003
+deepseek,Chicago Fire,1,The Sporting News,doc-37-chunk-000
+deepseek,Chicago Fire,2,Inter Miami,doc-37-chunk-000 doc-37-chunk-001 doc-37-chunk-002 doc-37-chunk-004
+deepseek,Chicago Fire,3,Major League Soccer,doc-37-chunk-001
+deepseek,Chicago Fire,4,MLS Playoff Race,doc-37-chunk-002
+deepseek,Chicago Fire,5,Xherdan Shaqiri,doc-37-chunk-000 doc-37-chunk-001 doc-37-chunk-002
+deepseek,Chicago Fire,6,Maren Haile-Selassie,doc-37-chunk-000 doc-37-chunk-001
+deepseek,Chicago Fire,7,Gaston Gimenez,doc-37-chunk-000 doc-37-chunk-002
+deepseek,Chicago Fire,8,Fabian Herbers,doc-37-chunk-000 doc-37-chunk-002
+deepseek,Charlotte FC,1,Inter Miami,doc-37-chunk-002
+deepseek,Jordi Alba,1,Inter Miami,doc-25-chunk-004
+deepseek,Leonardo Campana,1,Inter Miami,doc-25-chunk-004
+deepseek,Gregore,1,Inter Miami,doc-25-chunk-004
+deepseek,MLS Season Pass,1,Inter Miami,doc-25-chunk-004
+deepseek,MLS Season Pass,2,FC Cincinnati,doc-25-chunk-004
+deepseek,MLS Season Pass,3,Chicago Fire,doc-37-chunk-004
+deepseek,MLS Season Pass,4,Apple TV+,doc-37-chunk-004
+deepseek,Millie Bright,1,Emma Hayes,doc-39-chunk-002
+deepseek,St. Louis Cardinals,1,Mike Shildt,doc-27-chunk-001
+deepseek,St. Louis Cardinals,2,Kentucky,doc-49-chunk-002
+deepseek,Chiefs,1,Patrick Mahomes,doc-28-chunk-000
+deepseek,Chiefs,2,Jordan Love,doc-42-chunk-006
+deepseek,Chiefs,3,NFL Best Bets Week 9,doc-28-chunk-000
+deepseek,Chiefs,4,Dolphins,doc-28-chunk-000
+deepseek,Chiefs,5,Germany,doc-28-chunk-000
+deepseek,Chiefs,6,Steve Spagnuolo,doc-42-chunk-006
+deepseek,Chiefs,7,L'Jarius Sneed,doc-42-chunk-006
+deepseek,Seahawks,1,Kenneth Walker III,doc-28-chunk-000
+deepseek,Seahawks,2,Geno Smith,doc-28-chunk-000
+deepseek,Seahawks,3,NFL Best Bets Week 9,doc-28-chunk-000
+deepseek,Seahawks,4,Ravens,doc-28-chunk-000
+deepseek,Seahawks,5,DK Metcalf,doc-28-chunk-000
+deepseek,Seahawks,6,Zack Charbonnet,doc-28-chunk-000
+deepseek,Ravens,1,NFL Best Bets Week 9,doc-28-chunk-000
+deepseek,Ravens,2,Seahawks,doc-28-chunk-000
+deepseek,Ravens,3,Browns,doc-42-chunk-005
+deepseek,Bryce Young,1,Carolina Panthers,doc-40-chunk-000
+deepseek,Bryce Young,2,Panthers,doc-28-chunk-000
+deepseek,Bryce Young,3,Frank Reich,doc-40-chunk-000 doc-40-chunk-001
+deepseek,Bryce Young,4,Kenny Moore,doc-40-chunk-000
+deepseek,Gardner Minshew,1,Indianapolis Colts,doc-41-chunk-004
+deepseek,Gardner Minshew,2,Colts,doc-28-chunk-000
+deepseek,DK Metcalf,1,Seattle Seahawks,doc-42-chunk-000
+deepseek,DK Metcalf,2,DaRon Bland,doc-42-chunk-000
+deepseek,DK Metcalf,3,Seahawks,doc-28-chunk-000
+deepseek,Caesars Sportsbook,1,Kentucky Sports Betting,doc-49-chunk-000
+deepseek,Caesars Sportsbook,2,BetMGM Sportsbook,doc-49-chunk-001
+deepseek,Germany,1,Dolphins,doc-28-chunk-000
+deepseek,Germany,2,Chiefs,doc-28-chunk-000
+deepseek,Germany,3,USMNT,doc-32-chunk-000
+deepseek,Germany,4,Niclas Fullkrug,doc-32-chunk-000
+deepseek,Germany,5,Jamal Musiala,doc-32-chunk-000
+deepseek,Germany,6,Marc-Andre Ter Stegen,doc-32-chunk-000
+deepseek,Jahan Dotson,1,Washington Commanders,doc-28-chunk-001
+deepseek,Jahan Dotson,2,New England Patriots,doc-28-chunk-001
+deepseek,Jimmy Garoppolo,1,Las Vegas Raiders,doc-28-chunk-001 doc-29-chunk-000 doc-29-chunk-001 doc-29-chunk-003
+deepseek,Jimmy Garoppolo,2,Davante Adams,doc-29-chunk-000
+deepseek,Jimmy Garoppolo,3,Alim McNeill,doc-29-chunk-001
+deepseek,Jimmy Garoppolo,4,Julian Okwara,doc-29-chunk-001
+deepseek,Jimmy Garoppolo,5,Kerby Joseph,doc-29-chunk-002
+deepseek,Justin Herbert,1,Austin Ekeler,doc-42-chunk-002
+deepseek,Justin Herbert,2,New England Patriots,doc-42-chunk-002
+deepseek,Justin Herbert,3,Los Angeles Chargers,doc-28-chunk-001
+deepseek,Justin Herbert,4,Keenan Allen,doc-42-chunk-002
+deepseek,Curtis Samuel,1,Washington Commanders,doc-28-chunk-001
+deepseek,Terry McLaurin,1,Washington Commanders,doc-28-chunk-001
+deepseek,Jared Goff,1,Jahmyr Gibbs,doc-29-chunk-002
+deepseek,Jared Goff,2,Detroit Lions,doc-29-chunk-000 doc-29-chunk-001 doc-41-chunk-004 doc-42-chunk-002
+deepseek,Jared Goff,3,Marcus Peters,doc-29-chunk-001
+deepseek,Jared Goff,4,Amon-Ra St. Brown,doc-29-chunk-002
+deepseek,Jared Goff,5,Kalif Raymond,doc-29-chunk-002
+deepseek,Jared Goff,6,Sam LaPorta,doc-29-chunk-002
+deepseek,Amon-Ra St. Brown,1,Detroit Lions,doc-29-chunk-000 doc-29-chunk-001 doc-29-chunk-003 doc-42-chunk-002
+deepseek,Amon-Ra St. Brown,2,Jared Goff,doc-29-chunk-002
+deepseek,Alex Anzalone,1,Detroit Lions,doc-29-chunk-000 doc-42-chunk-002
+deepseek,Sam LaPorta,1,Detroit Lions,doc-29-chunk-001 doc-42-chunk-002
+deepseek,Sam LaPorta,2,Jared Goff,doc-29-chunk-002
+deepseek,Max Scherzer,1,Texas Rangers,doc-31-chunk-000 doc-31-chunk-002 doc-43-chunk-000
+deepseek,Max Scherzer,2,Evan Longoria,doc-31-chunk-001
+deepseek,Max Scherzer,3,Geraldo Perdomo,doc-31-chunk-001
+deepseek,Max Scherzer,4,Corbin Carroll,doc-31-chunk-001
+deepseek,Max Scherzer,5,Ketel Marte,doc-31-chunk-001
+deepseek,Max Scherzer,6,Gabriel Moreno,doc-31-chunk-001
+deepseek,Max Scherzer,7,Christian Walker,doc-31-chunk-001
+deepseek,Max Scherzer,8,Tommy Pham,doc-31-chunk-001
+deepseek,Emmanuel Rivera,1,Arizona Diamondbacks,doc-31-chunk-000
+deepseek,Emmanuel Rivera,2,Pérez,doc-43-chunk-001
+deepseek,Andrew Saalfrank,1,Arizona Diamondbacks,doc-31-chunk-000
+deepseek,Andrew Saalfrank,2,Diamondbacks,doc-43-chunk-001
+deepseek,Andrew Saalfrank,3,Kelly,doc-43-chunk-001
+deepseek,Ketel Marte,1,Arizona Diamondbacks,doc-31-chunk-000 doc-31-chunk-002
+deepseek,Ketel Marte,2,Max Scherzer,doc-31-chunk-001
+deepseek,Ketel Marte,3,Diamondbacks,doc-43-chunk-001
+deepseek,Pavin Smith,1,Arizona Diamondbacks,doc-31-chunk-000
+deepseek,Pavin Smith,2,Diamondbacks,doc-43-chunk-001
+deepseek,Brandon Pfaadt,1,Arizona Diamondbacks,doc-31-chunk-002 doc-43-chunk-000
+deepseek,Brandon Pfaadt,2,Marcus Semien,doc-31-chunk-001
+deepseek,Brandon Pfaadt,3,Adolis Garcia,doc-31-chunk-001
+deepseek,Brandon Pfaadt,4,Nathaniel Lowe,doc-31-chunk-001
+deepseek,Brandon Pfaadt,5,Jonah Heim,doc-31-chunk-001
+deepseek,Brandon Pfaadt,6,Mitch Garver,doc-31-chunk-001
+deepseek,Brandon Pfaadt,7,Evan Carter,doc-31-chunk-001
+deepseek,Brandon Pfaadt,8,Josh Jung,doc-31-chunk-001
+deepseek,2023 World Series,1,Arizona Diamondbacks,doc-31-chunk-003 doc-31-chunk-004
+deepseek,2023 World Series,2,Ken Rosenthal,doc-31-chunk-003
+deepseek,2023 World Series,3,Texas Rangers,doc-31-chunk-003 doc-31-chunk-004
+deepseek,2023 World Series,4,Fubo,doc-31-chunk-003
+deepseek,2023 World Series,5,Sportsnet,doc-31-chunk-003
+deepseek,2023 World Series,6,Chase Field,doc-31-chunk-002
+deepseek,2023 World Series,7,Game 3,doc-31-chunk-003
+deepseek,2023 World Series,8,Fox,doc-31-chunk-003 doc-31-chunk-004
+deepseek,Gregg Berhalter,1,USMNT,doc-32-chunk-000
+deepseek,Gregg Berhalter,2,Niclas Fullkrug,doc-32-chunk-001
+deepseek,Gregg Berhalter,3,Jamal Musiala,doc-32-chunk-001
+deepseek,Gregg Berhalter,4,Matt Crocker,doc-39-chunk-000
+deepseek,Gregg Berhalter,5,Emma Hayes,doc-39-chunk-001
+deepseek,New York Red Bulls,1,Chicago Fire,doc-37-chunk-002
+deepseek,New York Red Bulls,2,Carlos Coronel,doc-33-chunk-000 doc-33-chunk-001
+deepseek,College Football Playoff,1,Michigan Wolverines,doc-48-chunk-000
+deepseek,College Football Playoff,2,Ohio State Buckeyes,doc-45-chunk-000
+deepseek,College Football Playoff,3,University of Washington,doc-34-chunk-000
+deepseek,Ohio State,1,Michigan State,doc-34-chunk-001
+deepseek,Ohio State,2,Alabama Crimson Tide,doc-45-chunk-001
+deepseek,Lowe,1,Rangers,doc-43-chunk-001
+deepseek,Lowe,2,Jamaica,doc-35-chunk-002
+deepseek,Kamal Miller,1,Canada,doc-35-chunk-002
+deepseek,Kamal Miller,2,Inter Miami,doc-37-chunk-002
+deepseek,Cristiano Ronaldo,1,Erling Haaland,doc-44-chunk-001
+deepseek,Cristiano Ronaldo,2,Romelu Lukaku,doc-44-chunk-001
+deepseek,Cristiano Ronaldo,3,Harry Kane,doc-44-chunk-001
+deepseek,Cristiano Ronaldo,4,Aleksandar Mitrovic,doc-44-chunk-001
+deepseek,Olympics,1,USWNT,doc-39-chunk-002
+deepseek,Olympics,2,Juve,doc-44-chunk-001
+deepseek,Matt Rhule,1,Carolina Panthers,doc-41-chunk-003
+deepseek,Matt Rhule,2,David Tepper,doc-40-chunk-000
+deepseek,Thomas Brown,1,Carolina Panthers,doc-42-chunk-004
+deepseek,Thomas Brown,2,Chuba Hubbard,doc-42-chunk-004
+deepseek,Thomas Brown,3,Frank Reich,doc-40-chunk-000
+deepseek,Thomas Brown,4,Adam Thielen,doc-42-chunk-004
+deepseek,Adam Thielen,1,Carolina Panthers,doc-40-chunk-000
+deepseek,Adam Thielen,2,Thomas Brown,doc-42-chunk-004
+deepseek,BetMGM,1,Kentucky Sports Betting,doc-49-chunk-000
+deepseek,Joe Burrow,1,Cincinnati Bengals,doc-41-chunk-002 doc-49-chunk-002
+deepseek,Josh Allen,1,Denver Broncos,doc-42-chunk-001
+deepseek,Josh Allen,2,Buffalo Bills,doc-41-chunk-003 doc-41-chunk-004
+deepseek,Ja'Marr Chase,1,Cincinnati Bengals,doc-49-chunk-002
+deepseek,Ja'Marr Chase,2,Steelers,doc-42-chunk-006
+deepseek,Louisville Cardinals,1,Lamar Jackson,doc-49-chunk-001 doc-49-chunk-002
+deepseek,Louisville Cardinals,2,Florida State Seminoles,doc-45-chunk-000
+deepseek,Louisville Cardinals,3,Kentucky,doc-49-chunk-001
+deepseek,Louisville Cardinals,4,ACC,doc-49-chunk-002
+deepseek,Georgia,1,Alabama Crimson Tide,doc-45-chunk-001
+deepseek,Georgia,2,Wolverines,doc-48-chunk-001

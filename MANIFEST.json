@@ -1,0 +1,12 @@
+{
+ "partA/graphs.csv": 2,
+ "partA/articles.csv": 50,
+ "partA/nodes.csv": 841,
+ "partA/node_chunks.csv": 2935,
+ "partA/extractions.csv": 7313,
+ "partA/relations.csv": 5748,
+ "partA/shown_contexts.csv": 3087,
+ "partA/shown_relations.csv": 2935,
+ "partA/typeblind_relabel.csv": 278,
+ "partA/human_check2.csv": 60
+}

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this resource, please cite it as below."
+type: dataset
+title: "KGE-DIAG: A Diagnostic Resource for Node Admission and Identity in LLM-Constructed Knowledge Graphs"
+version: "0.5"
+doi: 10.5281/zenodo.25247057
+license:
+  - CC-BY-4.0
+  - MIT
+authors:
+  - family-names: Zhang
+    given-names: Henry
+  - family-names: Zheng
+    given-names: Anthony
+  - family-names: Zhu
+    given-names: Richard
+  - family-names: Sakhnini
+    given-names: Jacob
+  - family-names: Telemaco
+    given-names: Ulisses
+  - family-names: Gao
+    given-names: Thomas
+keywords:
+  - knowledge graph construction
+  - entity resolution
+  - large language models
+  - GraphRAG
+  - data quality

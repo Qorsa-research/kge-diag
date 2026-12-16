@@ -1,0 +1,6 @@
+# Python 3.12. reproduce.py needs none of these (standard library only).
+# Build and labelling scripts:
+lightrag-hku==1.5.7
+networkx==3.7
+numpy==2.5.4
+httpx==0.28.1

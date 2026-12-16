@@ -1,0 +1,61 @@
+build,node,group,group_pool,identity_human2,admission_human2,seconds
+deepseek,Carolina Panthers,approx_context_clean_deepseek,55,SAME,SPC,10
+deepseek,Chicago Fire,in_both_graphs,185,SAME,SPC,10
+deepseek,Green Bay Packers,approx_context_clean_deepseek,55,SAME,SPC,10
+deepseek,Josh Allen,merge_flagged,36,SAME,SPC,10
+deepseek,Los Angeles Rams,approx_context_clean_deepseek,55,SAME,SPC,10
+deepseek,Lowe,merge_flagged,36,HOMONYM,SPC,10
+deepseek,Mauricio Pochettino,in_both_graphs,185,SAME,SPC,5
+deepseek,Minnesota Vikings,approx_context_clean_deepseek,55,SAME,SPC,5
+deepseek,Olympics,merge_flagged,36,SAME,SPC,5
+deepseek,T.J. Hockenson,in_both_graphs,185,SAME,SPC,10
+qwen,AP Top 25,abstract_type_admissible,11,SAME,SPC,10
+qwen,Carabao Cup,abstract_type_admissible,11,SAME,SPC,10
+qwen,Chicago Fire,in_both_graphs,185,SAME,SPC,10
+qwen,Cleveland Guardians,approx_context_clean_qwen,47,SAME,SPC,5
+qwen,Copa America 2024,abstract_type_admissible,11,SAME,SPC,5
+qwen,Counter-attack,generic_abstract_type,69,GENERIC,GEN,5
+qwen,Denver Broncos,approx_context_clean_qwen,47,SAME,SPC,5
+qwen,Desmond Ridder,approx_context_clean_qwen,47,SAME,SPC,10
+qwen,Field,merge_flagged,36,GENERIC,GEN,5
+qwen,Fourth Quarter,generic_abstract_type,69,GENERIC,GEN,30
+qwen,Game,merge_flagged,36,GENERIC,GEN,5
+qwen,Game Score,generic_abstract_type,69,GENERIC,GEN,10
+qwen,Georgia,merge_flagged,36,MIXED,SPC,10
+qwen,Germany,merge_flagged,36,METONYMY,SPC,10
+qwen,Hail Mary,generic_abstract_type,69,GENERIC,GEN,10
+qwen,Hamstring Injury,generic_other_type,15,GENERIC,GEN,10
+qwen,Houston,merge_flagged,36,SAME,SPC,20
+qwen,James,merge_flagged,36,HOMONYM,SPC,10
+qwen,Lineup,generic_abstract_type,69,GENERIC,GEN,5
+qwen,Lowe,merge_flagged,36,HOMONYM,SPC,10
+qwen,Mauricio Pochettino,in_both_graphs,185,SAME,SPC,5
+qwen,Monday Night Football,abstract_type_admissible,11,SAME,SPC,6
+qwen,Penalty Area,generic_other_type,15,GENERIC,GEN,10
+qwen,Rain,generic_other_type,15,GENERIC,GEN,5
+qwen,Rugby World Cup,abstract_type_admissible,11,SAME,SPC,20
+qwen,Rushing Defense,generic_abstract_type,69,GENERIC,GEN,5
+qwen,Sack,generic_abstract_type,69,GENERIC,GEN,20
+qwen,Spread,generic_abstract_type,69,GENERIC,GEN,10
+qwen,Starting Lineup,generic_other_type,15,GENERIC,GEN,10
+qwen,Sunday Night Football,abstract_type_admissible,11,SAME,SPC,5
+qwen,Super Bowl,abstract_type_admissible,11,SAME,SPC,10
+qwen,T.J. Hockenson,in_both_graphs,185,SAME,SPC,5
+qwen,Tampa Bay Buccaneers,approx_context_clean_qwen,47,SAME,SPC,10
+qwen,Team performance,generic_abstract_type,69,GENERIC,GEN,10
+qwen,Timeout,generic_abstract_type,69,GENERIC,GEN,10
+qwen,Washington,merge_flagged,36,MIXED,SPC,60
+qwen,World Cup,merge_flagged,36,MIXED,SPC,5
+qwen,World Series,abstract_type_admissible,11,SAME,SPC,10
+qwen,affect,relation_only,36,ARTIFACT,CLS,5
+qwen,allows,relation_only,36,GENERIC,CLS,60
+qwen,broadcasts,relation_only,36,GENERIC,GEN,5
+qwen,includes,relation_only,36,ARTIFACT,CLS,5
+qwen,is involved in,relation_only,36,ARTIFACT,CLS,10
+qwen,is scored by,relation_only,36,ARTIFACT,CLS,5
+qwen,is used by,relation_only,36,ARTIFACT,CLS,5
+qwen,is used to,relation_only,36,ARTIFACT,CLS,5
+qwen,plays for,relation_only,36,ARTIFACT,CLS,10
+qwen,replaces,relation_only,36,ARTIFACT,CLS,5
+qwen,scores,relation_only,36,GENERIC,GEN,10
+qwen,uses,relation_only,36,ARTIFACT,CLS,5
