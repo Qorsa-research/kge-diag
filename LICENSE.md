@@ -2,8 +2,8 @@
 
 | What | Licence |
 |---|---|
-| Code | MIT (text below) |
-| Data and all documentation (`partA/`, `README.md`) | Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/legalcode |
+| Code (`scripts/`) | MIT (text below) |
+| Data and all documentation (everything outside `scripts/`) | Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/legalcode |
 
 The data refers to MultiHop-RAG articles by URL and hash only; the articles belong to their publishers and are not included.
 

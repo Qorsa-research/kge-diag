@@ -2,8 +2,6 @@
 
 Open items for this repository, most urgent first.
 
-- [ ] Sign-off for the open release, then make the repository public.
-- [ ] Publish the Zenodo record. Its DOI (10.5281/zenodo.25247057) is reserved and in `README.md`, and resolves once the record is published.
 - [x] `CITATION.cff` (v0.5).
 - [ ] Add the paper link.
 - [x] Human labels for the 30-item subset of the Part A sample, with agreement figures (v0.2).

@@ -4,7 +4,7 @@
 The other scripts rebuild the pipeline from the source datasets.
 
 Python 3.12; pinned packages are in `../requirements.txt`. Every script writes under its own
-`out/` folder and reads nothing from the released CSV files: the pipeline starts from the source datasets.
+`out/` folder. Only `reproduce.py` and `human2_score.py` read the released CSV files; the rest start from the source dataset.
 Model calls use temperature 0 and a fixed seed. Scripts marked (calls) send requests to a model.
 
 ## What you must supply
