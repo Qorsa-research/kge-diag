@@ -233,11 +233,13 @@ def main():
     frag = [r for r in tgt if ro[norm(r["target"])]["admission_opus"] in FRAGMENT]
     F["relation-only trace"] = (len(ro), len({norm(r["target"]) for r in tgt}), sum(norm(r["source"]) in ro for r in P), len(tgt),
                                 len(frag), sum(r["field4_is_entity_record"] == "1" for r in frag), sum(r["source_is_entity_record"] == "1" for r in frag))
+    F["fragment records, source and next field both entity names"] = sum(r["source_is_entity_record"] == "1" and r["field4_is_entity_record"] == "1" for r in frag)
     t = F["relation-only trace"]
     print(f"- All {t[0]} nodes have the builder's fallback type and no entity record. {t[1]} of them are the target of a parsed relation "
           f"record ({t[3]} records in all); they are the source of {t[2]}.")
     print(f"- Behind the {sum(r['admission_opus'] in FRAGMENT for r in ro.values())} clause-fragment or junk nodes: {t[4]} relation records. "
-          f"The source is an emitted entity name in {t[6]}; the field after the target (the keywords slot) is one in {t[5]}.")
+          f"The source is an emitted entity name in {t[6]}; the field after the target (the keywords slot) is one in {t[5]}; "
+          f"both in {F['fragment records, source and next field both entity names']}.")
     pf = [r for r in tgt if norm(r["target"]) == "plays for"]
     F["plays for"] = (len(pf), len({r["article_id"] for r in pf}), sum(r["field4_is_entity_record"] == "1" for r in pf))
     print(f"- Example, \"plays for\": target of {F['plays for'][0]} records in {F['plays for'][1]} articles; the next field is an emitted entity name in {F['plays for'][2]}.")
@@ -245,7 +247,8 @@ def main():
         pb = [r for r in R if r["build"] == b]
         ok = [r for r in pb if r["parsed_as_relation"] == "1"]
         F["relations", b] = (len(pb), len(ok), sum(r["target_is_entity_record"] == "0" for r in ok), sum(r["source_is_entity_record"] == "0" for r in ok))
-        print(f"- {b}, whole graph: {F['relations', b][0]} relation records, {F['relations', b][1]} parsed with five fields; "
+        print(f"- {b}, whole graph: {F['relations', b][0]} relation records, {F['relations', b][1]} parsed with five fields "
+              f"(the builder uses no other; {F['relations', b][0] - F['relations', b][1]} are left out of the comparison); "
               f"target not an emitted entity name in {pct(F['relations', b][2], F['relations', b][1])}, source in {pct(F['relations', b][3], F['relations', b][1])}.")
 
     print("\n## 12. \"Created only as a relation endpoint\" used as a filter (qwen graph, Opus labels)\n")
@@ -318,7 +321,7 @@ def main():
     assert F["names per article"] == (72.2, 42.1)
     assert F["builder", "opus"] == (123, 139, 141) and F["builder", "gpt"] == (40, 42, 42) and F["surface", "gpt"] == (22, 23, 42)
     assert (F["auroc", "degree", "admission"], F["auroc", "degree", "identity"], F["auroc", "n_articles", "admission"], F["auroc", "n_articles", "identity"]) == (0.51, 0.5, 0.57, 0.62)
-    assert len(E) == 7313 and len(R) == 5748
+    assert len(E) == 7313 and len(R) == 5748 and F["fragment records, source and next field both entity names"] == 129
     assert F["relation-only trace"] == (44, 44, 0, 219, 207, 131, 202) and F["plays for"] == (25, 4, 25)
     assert F["Opus vs DeepSeek", "deepseek"][:2] == (312, 311) and F["Opus vs DeepSeek", "qwen, exact context"][-1] == 0.72
     assert F["relations", "qwen"] == (3449, 3228, 1152, 37) and F["relations", "deepseek"] == (2299, 2299, 7, 3)

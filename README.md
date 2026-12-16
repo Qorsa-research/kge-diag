@@ -41,15 +41,16 @@ from the same 50 sports articles of MultiHop-RAG, once with Qwen3-4B (`build = q
 thing. LightRAG's default prompt is broader (it offers types such as event, concept and method), so a violation of
 this policy is not always an extraction error. An admitted node must have a name fit to identify one particular
 referent. Clause fragments and junk (`CLS`, `JNK`) are malformed extraction outputs, which an entity-centric graph
-does not hold as nodes; kinds, roles and references (`GEN`, `ROLE`, `REF`) are legitimate concepts that an
-instance-centric policy excludes. The scheme has no label for insufficient evidence.
+does not hold as nodes; kinds, roles and references (`GEN`, `ROLE`, `REF`) are policy-dependent violations:
+they violate this policy but may be wanted in a graph built for another purpose. The scheme has no label for insufficient evidence.
 
 **Labels.** `admission_*`: SPC (a specific entity, admissible), GEN, ROLE, CLS, REF, JNK. `identity_*`: SAME,
 HOMONYM, MIXED, METONYMY, GENERIC, ARTIFACT. GENERIC and ARTIFACT restate an admission violation, so identity is
 informative only for admissible nodes. The instructions define each label.
 
 **Annotators. The labels are model-made diagnostic annotations, not gold.**
-- `*_deepseek`: DeepSeek-V4-Flash, one call per node, all 841 nodes, December 2026. On the `deepseek` build it is also the extractor.
+- `*_deepseek`: DeepSeek-V4-Flash, one call per node, all 841 nodes, December 2026 (1,056 calls in all: 841 labels,
+  175 relabels of the nodes first shown an article with no context, and 40 smoke-test calls). On the `deepseek` build it is also the extractor.
 - `*_opus`: Claude Opus 5.5 (`claude-opus-5-5`), all 841 nodes in nine batches, blind to the build and to other labels.
 - `*_gpt`: GPT 6.2 on a stratified sample of 145 nodes (`sample_id` set). `stratum`, `stratum_N`, `stratum_n` and
   `sampling_p` give the design; the strata are build by DeepSeek identity group. Sampling seed 20261211.

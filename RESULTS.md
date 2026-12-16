@@ -123,10 +123,10 @@ Merges found on the qwen graph: exact context 19 of 418 (4.5%); approximate cont
 ## 11. Relation records behind the nodes made only by the relation step (qwen graph)
 
 - All 44 nodes have the builder's fallback type and no entity record. 44 of them are the target of a parsed relation record (219 records in all); they are the source of 0.
-- Behind the 40 clause-fragment or junk nodes: 207 relation records. The source is an emitted entity name in 202; the field after the target (the keywords slot) is one in 131.
+- Behind the 40 clause-fragment or junk nodes: 207 relation records. The source is an emitted entity name in 202; the field after the target (the keywords slot) is one in 131; both in 129.
 - Example, "plays for": target of 25 records in 4 articles; the next field is an emitted entity name in 25.
-- qwen, whole graph: 3449 relation records, 3228 parsed with five fields; target not an emitted entity name in 1152 of 3228 (35.7%), source in 37 of 3228 (1.1%).
-- deepseek, whole graph: 2299 relation records, 2299 parsed with five fields; target not an emitted entity name in 7 of 2299 (0.3%), source in 3 of 2299 (0.1%).
+- qwen, whole graph: 3449 relation records, 3228 parsed with five fields (the builder uses no other; 221 are left out of the comparison); target not an emitted entity name in 1152 of 3228 (35.7%), source in 37 of 3228 (1.1%).
+- deepseek, whole graph: 2299 relation records, 2299 parsed with five fields (the builder uses no other; 0 are left out of the comparison); target not an emitted entity name in 7 of 2299 (0.3%), source in 3 of 2299 (0.1%).
 
 ## 12. "Created only as a relation endpoint" used as a filter (qwen graph, Opus labels)
 
