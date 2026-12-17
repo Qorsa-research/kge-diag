@@ -1,7 +1,7 @@
 # KGE-DIAG v0.5
 
 A diagnostic resource for node admission and identity in knowledge graphs built by language models.
-Archive: https://doi.org/10.5281/zenodo.25247057. Paper: to be added. Licences: see `LICENSE.md` (data and documentation CC BY 4.0, code MIT).
+Archive: https://doi.org/10.5281/zenodo.25247057. Repository and issue tracker (report errors there): https://github.com/Qorsa-research/kge-diag. Paper: to be added. Licences: see `LICENSE.md` (data and documentation CC BY 4.0, code MIT).
 
 **What the labels are.** Model-made diagnostic annotations with small human checks, not gold. The admission labels are
 the better-supported part: they are consistent across three model annotators, two human checks and a relabel with the

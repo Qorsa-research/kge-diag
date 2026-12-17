@@ -4,6 +4,8 @@ type: dataset
 title: "KGE-DIAG: A Diagnostic Resource for Node Admission and Identity in LLM-Constructed Knowledge Graphs"
 version: "0.5"
 doi: 10.5281/zenodo.25247057
+date-released: 2026-12-17
+repository-code: "https://github.com/Qorsa-research/kge-diag"
 license:
   - CC-BY-4.0
   - MIT
